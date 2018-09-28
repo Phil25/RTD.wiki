@@ -3,7 +3,7 @@ Object oriented wrapper for perk management.
 ## Methods
 Name | Description 
 -|-
-RTDPerk | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
+[RTDPerk](#RTDPerk-) | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
 GetName | Gets name of the perk.
 SetName | Sets name of the perk.
 SetGood | Sets whether the perk is good.
@@ -35,3 +35,24 @@ WeaponClasses | Retrieves ArrayList of weapon classes the perk is applicable to.
 Tags | Retrieves ArrayList of perk's tags.
 Enabled | Retrieves or sets whether the perk is enabled.
 External | Retrieves or sets whether the perk should call an external function.
+
+***
+***
+
+# RTDPerk [^](#methods)
+Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
+
+RTDPerk methodmap would most of the times be obtained through other natives or passed as an argument in a forward. You probably don't want to call this constructor at all.
+
+For creating perks, use RTD2_ObtainPerk().
+For finding perks, use RTD2_FindPerk() and RTD2_FindPerks().
+
+RTDPerk is a cell under the hood, therefor doesn't need to be freed with delete or CloseHandle().
+```c++
+public RTDPerk(const char[] sToken)
+```
+### Parameters
+* `const char[] sToken` — Token to bind the ID of.
+> Returns RTDPerk object.
+
+> This doesn't create a new perk.
