@@ -24,8 +24,8 @@ Name | Description
 Name | Description
 -|-
 [RTD2_ObtainPerk](#rtd2_obtainperk-) | Gets a perk by token, or registers one if not found.
-[RTD2_IsRegOpen](#rtd2_isregopen-) | Returns whether perks can be registered.
 [RTD2_DisableModulePerks](#rtd2_disablemoduleperks-) | Disables all the perks that were registered by the plugin this native is called from, and sets all overriden core perks back to the default state.
+[RTD2_IsRegOpen](#rtd2_isregopen-) | Returns whether perks can be registered.
 [RTD2_CanPlayerBeHurt](#rtd2_canplayerbehurt-) | A miscellaneous native which returns whether the client can be hurt.
 
 ## Used by RTDPerk Class [^](#contents)
@@ -153,3 +153,56 @@ RTDPerkList RTD2_FindPerks(const char[] sQuery="")
 ### Parameters
 * `const char[] sQuery` — Query to search by.
 > Returns [RTDPerkList](https://github.com/Phil25/RTD/wiki/rtdperklist-class) object.
+
+***
+***
+
+## RTD2_ObtainPerk [^](#external-perk-management-)
+Gets a perk by token, or registers one if not found.
+> Perks cannot be unregistered, disable them instead.
+
+> If a perk is registered, a new ID is automatically assigned.
+
+> This sets External to true on that perk.
+```c++
+RTDPerk RTD2_ObtainPerk(const char[] sToken)
+```
+### Parameters
+* `const char[] sToken` — Unique token used for addressing the perk.
+> Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+
+***
+
+## RTD2_DisableModulePerks [^](#external-perk-management-)
+Disables all the perks that were registered by the plugin this native is called from, and sets all overriden core perks back to the default state.
+> If registering perks, this must be called in the OnPluginEnd. This will make sure perks registered by the module will be properly disposed on clients who currently are using them, by calling the RTDCall function that disables them.
+```c++
+void RTD2_DisableModulePerks()
+```
+### No parameters
+> No return.
+
+***
+
+## RTD2_IsRegOpen [^](#external-perk-management-)
+Registering a perk via external plugin is possible only after all the core ones were registered. You can register new perks in OnPluginStart() when this native returns true (if late-loaded). Otherwise, register them in the RTD2_OnRegOpen() forward.
+```c++
+bool RTD2_IsRegOpen()
+```
+### No parameters
+> Returns true if registering is open, false otherwise.
+
+***
+
+## RTD2_CanPlayerBeHurt [^](#external-perk-management-)
+A miscellaneous native which returns whether the client can be hurt.
+> Optionally, hurt by whom.
+
+> It is adived to use this as it checks if the client is in Friendly Mode.
+```c++
+bool RTD2_CanPlayerBeHurt(int client, int by=0)
+```
+### Parameters
+* `int client` — Can this client be hurt...
+* `int by` — ...by this client?
+> Returns true `client` can be hurt under the conditions, false otherwise.
