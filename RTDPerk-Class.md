@@ -4,8 +4,8 @@ Object oriented wrapper for perk management.
 Name | Description 
 -|-
 [RTDPerk](#rtdperk-) | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
-GetName | Gets name of the perk.
-SetName | Sets name of the perk.
+[GetName](#getname-) | Gets name of the perk.
+[SetName](#setname-) | Sets name of the perk.
 SetGood | Sets whether the perk is good.
 GetSound | Gets sound path of the perk.
 SetSound | Sets sound path of the perk.
@@ -55,4 +55,25 @@ public RTDPerk(const char[] sToken)
 * `const char[] sToken` — Token to bind the ID of.
 > Returns RTDPerk object.
 
-> This doesn't create a new perk.
+***
+
+# GetName [^](#methods)
+Get name of the perk.
+```c++
+public void GetName(char[] sBuffer, int iBufferLen)
+```
+### Parameters
+* `char[] sBuffer` — Buffer to store the value.
+* `int iBufferLen` — Maximum size of string buffer.
+> No return.
+
+***
+
+# SetName [^](#methods)
+Set name of the perk.
+```c++
+public void SetName(char[] sName)
+```
+### Parameters
+* `char[] sName` — String to set the name to.
+> Returns same RTDPerk object.
