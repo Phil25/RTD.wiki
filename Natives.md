@@ -1,5 +1,9 @@
-## Contents
+### Contents
 * [Client-Perk Interaction](#client-perk-interaction-)
+* [Perk Queries](#perk-queries-)
+* [External Perk Management](#external-perk-management-)
+* [Used by RTDPerk Class](#used-by-rtdperk-class-)
+* [Deprecated](#deprecated-)
 
 ## Client-Perk Interaction [^](#contents)
 Name | Description
@@ -10,13 +14,13 @@ RTD2_Force | Forces a perk on a player.
 RTD2_Roll | Rolls a perk with given data.
 RTD2_Remove | Removes current perk from the client.
 
-## Perk Queries
+## Perk Queries [^](#contents)
 Name | Description
 -|-
 RTD2_FindPerk | Finds a perk by token or ID, where token is prioritized.
 RTD2_FindPerks | Finds perks by token, ID or tags.
 
-## External Perk Management
+## External Perk Management [^](#contents)
 Name | Description
 -|-
 RTD2_ObtainPerk | Gets a perk by token, or registers one if not found.
@@ -24,7 +28,7 @@ RTD2_IsRegOpen | Returns whether perks can be registered.
 RTD2_DisableModulePerks | Disables all the perks that were registered by the plugin this native is called from, and sets all overriden core perks back to the default state.
 RTD2_CanPlayerBeHurt | A miscellaneous native which returns whether the client can be hurt.
 
-## Used by RTDPerk Class
+## Used by RTDPerk Class [^](#contents)
 Instead of using any of these, you should prefer the ones provided by [RTDPerk Class](https://github.com/Phil25/RTD/wiki/rtdperk-class) instead.
 
 Name | Description
@@ -40,7 +44,7 @@ RTD2_GetPerkPrefString | Gets perk setting of type char[].
 RTD2_SetPerkPref | Sets perk property of type char[].
 RTD2_Format | Format specific perk properties into a buffer.
 
-## Deprecated
+## Deprecated [^](#contents)
 Do not use these ever or your computer will explode.
 
 Name | Description | Replaced By
