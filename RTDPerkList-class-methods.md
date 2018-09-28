@@ -1,1 +1,0 @@
-RTDPerkList class methods
