@@ -10,6 +10,7 @@ Name | Description
 [GetSound](#getsound-) | Gets sound path of the perk.
 [SetSound](#setsound-) | Sets sound path of the perk.
 [GetToken](#gettoken-) | Gets token of the perk.
+[SetTime](#settime-) | Sets custom time of the perk.
 [SetClasses](#setclasses-) | Sets class flags the perk is applicable to.
 [SetWeaponClasses](#setweaponclasses-) | Sets weapon classes the perk is applicable to.
 [SetTags](#settags-) | Set search tags of the perk.
