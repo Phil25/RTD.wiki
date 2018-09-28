@@ -1,4 +1,3 @@
-# RTDPerk class
 Object oriented wrapper for perk management.
 
 ## Methods
