@@ -30,7 +30,7 @@ Name | Description
 -|-
 Valid | Check if the perk is valid.
 Good | Retrieves or sets whether the perk is good.
-Time | Sets custom time of the perk.
+Time | Retrieves or sets custom time of the perk.
 Classes | Retrieves perk class flags.
 WeaponClasses | Retrieves ArrayList of weapon classes the perk is applicable to.
 Tags | Retrieves ArrayList of perk's tags.
