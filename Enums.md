@@ -1,5 +1,3 @@
-# Enums
-
 ## RTDPerkProp [➚](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc#L85-L97)
 Used to identify RTDPerk properties when getting or setting them. When using the [RTDPerk class](https://github.com/Phil25/RTD/wiki/rtdperk-class) methods you don't need to use those.
 ```
