@@ -229,3 +229,85 @@ public RTDPerk SetPref(const char[] sKey, const char[] sValue)
 * `const char[] sKey` — Setting's key.
 * `const char[] sValue` — Value to set the setting to.
 > Returns same RTDPerk object.
+
+***
+
+# GetInternalCall [^](#methods)
+Get internal call function name assigned to the perk.
+```c++
+public void GetInternalCall(char[] sBuffer, int iBufferLen)
+```
+### Parameters
+* `char[] sBuffer` — Buffer to store the value.
+* `int iBufferLen` — Maximum size of string buffer.
+> No return.
+
+***
+
+# SetInternalCall [^](#methods)
+Set internal call of the perk.
+```c++
+public RTDPerk SetInternalCall(const char[] sName)
+```
+### Parameters
+* `const char[] sName` — Name of the function to call during perk's execution.
+> Returns same RTDPerk object.
+
+***
+
+# SetEnabled [^](#methods)
+Sets whether the perk is enabled.
+> Prefer to use `Enabled` property if not chaining methods.
+
+> Perk is automatically enabled on registration.
+```c++
+public RTDPerk SetEnabled(bool bEnabled)
+```
+### Parameters
+* `bool bEnabled` — Value to determine whether the perk is enabled.
+> Returns same RTDPerk object.
+
+***
+
+# SetExternal [^](#methods)
+Sets whether the perk should call an external function.
+> Prefer to use `External` property if not chaining methods.
+
+> Perk is automatically set to call an external function on registration.
+```c++
+public RTDPerk SetExternal(bool bExternal)
+```
+### Parameters
+* `bool bExternal` — Value to determine whether the perk should call an external function.
+> Returns same RTDPerk object.
+
+***
+
+# SetCall [^](#methods)
+Set external call of the perk.
+> This also sets Enable and External to true.
+```c++
+public RTDPerk SetCall(RTDCall func)
+```
+### Parameters
+* `bool bExternal` — [RTDCall](https://github.com/Phil25/RTD/wiki/definitions#rtdcall) callback function.
+> Returns same RTDPerk object.
+
+***
+
+# Format [^](#methods)
+Format specific perk properties into a buffer.
+
+Available specifiers: $Id$, $Name, $Good$, $Sound$, $Token$, $Time$, $Tags$, $Class$, $WeaponClass$, $Settings$
+
+> Format example: "Perk: $Id$ - $Name$"
+
+> Mind the capitalization.
+```c++
+public RTDPerk Format(char[] sBuffer, int iBufferLen, const char[] sFormat)
+```
+### Parameters
+* `char[] sBuffer` — Buffer to store the result in.
+* `int iBufferLen` — Length of the buffer.
+* `const char[] sFormat` — Formatting rules.
+> Returns same RTDPerk object.
