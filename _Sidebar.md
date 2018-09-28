@@ -8,3 +8,4 @@
 	* [RTDPerkList class](https://github.com/Phil25/RTD/wiki/rtdperklist-class)
 	* [Natives](https://github.com/Phil25/RTD/wiki/natives)
 	* [Forwards](https://github.com/Phil25/RTD/wiki/forwards)
+	* [Examples](https://github.com/Phil25/RTD/wiki/examples)
