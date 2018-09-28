@@ -88,7 +88,7 @@ int RTD2_GetClientPerkTime(int client)
 ## RTD2_Force [^](#client-interaction-)
 Forces a perk on a player.
 ```c++
-int RTD2_Force(int client, const char[] sQuery, int iTime=-1, int iInitiator=0)
+RTDForceResult RTD2_Force(int client, const char[] sQuery, int iTime=-1, int iInitiator=0)
 ```
 ### Parameters
 * `int client` — Client index.
@@ -119,10 +119,37 @@ RTDPerk RTD2_Roll(int client, int iRollFlags=ROLLFLAG_NONE, const char[] sFilter
 Removes current perk from the client.
 > [RTDPerk.Valid](https://github.com/Phil25/RTD/wiki/rtdperk-class#valid-) is false if client was not in roll.
 ```c++
-int RTD2_Remove(int client, RTDRemoveReason reason=RTDRemove_WearOff, const char[] sReason="")
+RTDPerk RTD2_Remove(int client, RTDRemoveReason reason=RTDRemove_WearOff, const char[] sReason="")
 ```
 ### Parameters
 * `int client` — Client index.
 * `RTDRemoveReason reason` — [RTDRemoveReason](https://github.com/Phil25/RTD/wiki/enums#rtdremovereason-) enum.
 * `const char[] sReason` — Print custom message if reason=RTDRemove_Custom.
 > Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+
+***
+***
+
+## RTD2_FindPerk [^](#perk-queries-)
+Finds a perk by token or ID, where token is prioritized.
+> [RTDPerk.Valid](https://github.com/Phil25/RTD/wiki/rtdperk-class#valid-) is false if no perk was found.
+```c++
+RTDPerk RTD2_FindPerk(const char[] sQuery="")
+```
+### Parameters
+* `const char[] sQuery` — Query to search by.
+> Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+
+***
+
+## RTD2_FindPerks [^](#perk-queries-)
+Finds perks by token, ID or tags.
+> Will never be null, but might be empty.
+
+> Must be freed via delete or CloseHandle().
+```c++
+RTDPerkList RTD2_FindPerks(const char[] sQuery="")
+```
+### Parameters
+* `const char[] sQuery` — Query to search by.
+> Returns [RTDPerkList](https://github.com/Phil25/RTD/wiki/rtdperklist-class) object.
