@@ -8,41 +8,41 @@
 ## Client-Perk Interaction [^](#contents)
 Name | Description
 -|-
-RTD2_GetClientPerk | Returns player's current RTDPerk. Can be used to check if the player is in roll.
-RTD2_GetClientPerkTime | Returns time in seconds the player has left to the perk end.
-RTD2_Force | Forces a perk on a player.
-RTD2_Roll | Rolls a perk with given data.
-RTD2_Remove | Removes current perk from the client.
+[RTD2_GetClientPerk](#rtd2_getclientperk-) | Returns player's current RTDPerk. Can be used to check if the player is in roll.
+[RTD2_GetClientPerkTime](#rtd2_getclientperktime-) | Returns time in seconds the player has left to the perk end.
+[RTD2_Force](#rtd2_force-) | Forces a perk on a player.
+[RTD2_Roll](#rtd2_roll-) | Rolls a perk with given data.
+[RTD2_Remove](#rtd2_remove-) | Removes current perk from the client.
 
 ## Perk Queries [^](#contents)
 Name | Description
 -|-
-RTD2_FindPerk | Finds a perk by token or ID, where token is prioritized.
-RTD2_FindPerks | Finds perks by token, ID or tags.
+[RTD2_FindPerk](#rtd2_findperk-) | Finds a perk by token or ID, where token is prioritized.
+[RTD2_FindPerks](#rtd2_findperks-) | Finds perks by token, ID or tags.
 
 ## External Perk Management [^](#contents)
 Name | Description
 -|-
-RTD2_ObtainPerk | Gets a perk by token, or registers one if not found.
-RTD2_IsRegOpen | Returns whether perks can be registered.
-RTD2_DisableModulePerks | Disables all the perks that were registered by the plugin this native is called from, and sets all overriden core perks back to the default state.
-RTD2_CanPlayerBeHurt | A miscellaneous native which returns whether the client can be hurt.
+[RTD2_ObtainPerk](#rtd2_obtainperk-) | Gets a perk by token, or registers one if not found.
+[RTD2_IsRegOpen](#rtd2_isregopen-) | Returns whether perks can be registered.
+[RTD2_DisableModulePerks](#rtd2_disablemoduleperks-) | Disables all the perks that were registered by the plugin this native is called from, and sets all overriden core perks back to the default state.
+[RTD2_CanPlayerBeHurt](#rtd2_canplayerbehurt-) | A miscellaneous native which returns whether the client can be hurt.
 
 ## Used by RTDPerk Class [^](#contents)
 Instead of using any of these, you should prefer the ones provided by [RTDPerk Class](https://github.com/Phil25/RTD/wiki/rtdperk-class) instead.
 
 Name | Description
 -|-
-RTD2_GetPerkAny | Gets perk property of type any or Handle.
-RTD2_SetPerkAny | Sets perk property of type any.
-RTD2_GetPerkString | Gets perk property of type char[].
-RTD2_SetPerkString | Sets perk property of type char[].
-RTD2_SetPerkCall | Set the function to call when perk should operate on client.
-RTD2_GetPerkPrefCell | Gets perk setting of type cell.
-RTD2_GetPerkPrefFloat | Gets perk setting of type float.
-RTD2_GetPerkPrefString | Gets perk setting of type char[].
-RTD2_SetPerkPref | Sets perk property of type char[].
-RTD2_Format | Format specific perk properties into a buffer.
+[RTD2_GetPerkAny](#rtd2_getperkany-) | Gets perk property of type any or Handle.
+[RTD2_SetPerkAny](#rtd2_setperkany-) | Sets perk property of type any.
+[RTD2_GetPerkString](#rtd2_getperkstring-) | Gets perk property of type char[].
+[RTD2_SetPerkString](#rtd2_setperkstring-) | Sets perk property of type char[].
+[RTD2_SetPerkCall](#rtd2_setperkcall-) | Set the function to call when perk should operate on client.
+[RTD2_GetPerkPrefCell](#rtd2_getperkprefcell-) | Gets perk setting of type cell.
+[RTD2_GetPerkPrefFloat](#rtd2_getperkpreffloat-) | Gets perk setting of type float.
+[RTD2_GetPerkPrefString](#rtd2_getperkprefstring-) | Gets perk setting of type char[].
+[RTD2_SetPerkPref](#rtd2_setperkpref-) | Sets perk property of type char[].
+[RTD2_Format](#rtd2_format-) | Format specific perk properties into a buffer.
 
 ## Deprecated [^](#contents)
 Do not use these ever or your computer will explode.
