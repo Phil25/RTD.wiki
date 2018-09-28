@@ -25,16 +25,16 @@ Name | Description
 [Format](#format-) | Formats specific perk properties into a buffer.
 
 ## Properties
-Name | Description 
--|-
-Valid | Check if the perk is valid.
-Good | Retrieves or sets whether the perk is good.
-Time | Retrieves or sets custom time of the perk.
-Classes | Retrieves perk class flags.
-WeaponClasses | Retrieves ArrayList of weapon classes the perk is applicable to.
-Tags | Retrieves ArrayList of perk's tags.
-Enabled | Retrieves or sets whether the perk is enabled.
-External | Retrieves or sets whether the perk should call an external function.
+Name | Type | Description 
+-|-|-
+[Valid](#valid-) | bool | Check if the perk is valid.
+[Good](#good-) | bool | Retrieves or sets whether the perk is good.
+[Time](#time-) | int | Retrieves or sets custom time of the perk.
+[Classes](#classes-) | int | Retrieves perk class flags.
+[WeaponClasses](#weaponclasses-) | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList) | Retrieves ArrayList of weapon classes the perk is applicable to.
+[Tags](#tags-) | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList) | Retrieves ArrayList of perk's tags.
+[Enabled](#enabled-) | bool | Retrieves or sets whether the perk is enabled.
+[External](#external-) | bool | Retrieves or sets whether the perk should call an external function.
 
 ***
 ***
