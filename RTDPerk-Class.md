@@ -311,3 +311,22 @@ public RTDPerk Format(char[] sBuffer, int iBufferLen, const char[] sFormat)
 * `int iBufferLen` — Length of the buffer.
 * `const char[] sFormat` — Formatting rules.
 > Returns same RTDPerk object.
+### Example Usage
+```c++
+char sBuffer[1024];
+RTD2_ObtainPerk("myperktoken")
+    .SetName("Super Perk")
+    .SetGood(true)
+    .SetPref("damage", "5.0")
+    .SetPref("rate", "2.0")
+    .SetTags("my,super,perk,whatever")
+    .Format(sBuffer, sizeof(sBuffer), "$Token$: $Name$\nGood: $Good$\nSettings: $Settings$\nTags: $Tags$ ");
+PrintToServer(sBuffer)
+```
+Will print:
+```
+myperktoken: Super Perk
+Good: true
+Settings: {damage: 5.00, rate: 2.00}
+Tags: [my, super, perk, whatever]
+```
