@@ -3,20 +3,61 @@
 * [Regular](#regular-)
 * [External Perk Management](#external-perk-management-)
 
-## Action Type
+## Action Type [^](#contents)
 Name | Description
 -|-
-RTD2_CanRollDice | Called to determine if the player can use the dice mod.
-RTD2_CanForcePerk | Called when a perk is about to be forced by an admin on a target.
-RTD2_CanRemovePerk | Called when a perk is about to be removed by an admin from a target.
+[RTD2_CanRollDice](#rtd2_canrolldice-) | Called to determine if the player can use the dice mod.
+[RTD2_CanForcePerk](#rtd2_canforceperk-) | Called when a perk is about to be forced by an admin on a target.
+[RTD2_CanRemovePerk](#rtd2_canremoveperk-) | Called when a perk is about to be removed by an admin from a target.
 
-## Regular
+## Regular [^](#contents)
 Name | Description
 -|-
-RTD2_Rolled | Called when a perk has just been activated on a player.
-RTD2_Removed | Called when a perk has just been removed from a player.
+[RTD2_Rolled](#rtd2_rolled-) | Called when a perk has just been activated on a player.
+[RTD2_Removed](#rtd2_removed-) | Called when a perk has just been removed from a player.
 
-## External Perk Management
+## External Perk Management [^](#contents)
 Name | Description
 -|-
-RTD2_OnRegOpen | Called when RTD is ready handle perk registration.
+[RTD2_OnRegOpen](#rtd2_onregopen-) | Called when RTD is ready handle perk registration.
+
+***
+***
+
+## RTD2_CanRollDice [^](#action-type-)
+Called every client roll to determine if the they can use the dice mod.
+> `sm_forcertd` command and `RTD2_Force` native do not call this.
+```c++
+Action RTD2_CanRollDice(int client)
+```
+### Parameters
+* `int client` — Client index.
+> Return Plugin_Continue to allow, anything else denies access.
+
+***
+
+## RTD2_CanForcePerk [^](#action-type-)
+Called when a perk is about to be forced by an admin (client) on a target (iTarget).
+> Called only by `sm_forcertd` command and `RTD2_Force` native.
+```c++
+Action RTD2_CanForcePerk(int client, int iTarget, RTDPerk perk)
+```
+### Parameters
+* `int client` — Admin client index.
+* `int iTarget` — Target client index.
+* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object being forced..
+> Return Plugin_Continue to allow, anything else denies the force.
+
+***
+
+## RTD2_CanRemovePerk [^](#action-type-)
+Called when a perk is about to be removed by an admin (client) from a target (iTarget).
+> Called only by `sm_removertd` command and `RTD2_Remove` native.
+```c++
+Action RTD2_CanRemovePerk(int client, int iTarget, RTDPerk perk)
+```
+### Parameters
+* `int client` — Admin client index.
+* `int iTarget` — Target client index.
+* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object being forced.
+> Return Plugin_Continue to allow, anything else denies the removal.
