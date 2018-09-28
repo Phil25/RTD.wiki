@@ -1,11 +1,11 @@
 ### Contents
-* [Client-Perk Interaction](#client-perk-interaction-)
+* [Client Interaction](#client-interaction-)
 * [Perk Queries](#perk-queries-)
 * [External Perk Management](#external-perk-management-)
 * [Used by RTDPerk Class](#used-by-rtdperk-class-)
 * [Deprecated](#deprecated-)
 
-## Client-Perk Interaction [^](#contents)
+## Client Interaction [^](#contents)
 Name | Description
 -|-
 [RTD2_GetClientPerk](#rtd2_getclientperk-) | Returns player's current RTDPerk. Can be used to check if the player is in roll.
