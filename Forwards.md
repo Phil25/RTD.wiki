@@ -61,3 +61,28 @@ Action RTD2_CanRemovePerk(int client, int iTarget, RTDPerk perk)
 * `int iTarget` — Target client index.
 * `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object being forced.
 > Return Plugin_Continue to allow, anything else denies the removal.
+
+***
+***
+
+## RTD2_Rolled [^](#regular-)
+Called when a perk has just been activated on a player.
+```c++
+void RTD2_Rolled(int client, RTDPerk perk, int iDuration)
+```
+### Parameters
+* `int client` — Client index.
+* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+* `int iDuration` — Duration in seconds, -1 if perk has no timer.
+
+***
+
+## RTD2_Removed [^](#regular-)
+Called when a perk has just been removed from a player.
+```c++
+void RTD2_Removed(int client, RTDPerk perk, RTDRemoveReason reason)
+```
+### Parameters
+* `int client` — Client index.
+* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+* `RTDRemoveReason reason` — [RTDRemoveReason](https://github.com/Phil25/RTD/wiki/enums#rtdremovereason-) enum.
