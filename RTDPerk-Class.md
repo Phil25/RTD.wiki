@@ -7,22 +7,22 @@ Name | Description
 [GetName](#getname-) | Gets name of the perk.
 [SetName](#setname-) | Sets name of the perk.
 [SetGood](#setgood-) | Sets whether the perk is good.
-GetSound | Gets sound path of the perk.
-SetSound | Sets sound path of the perk.
-GetToken | Gets token of the perk.
-SetClasses | Sets class flags the perk is applicable to.
-SetWeaponClasses | Sets weapon classes the perk is applicable to.
-SetTags | Set search tags of the perk.
-GetPrefCell | Gets perk setting of type cell.
-GetPrefFloat | Gets perk setting of type float.
-GetPrefString | Gets perk setting of type char[].
-SetPref | Sets settings of the perk.
-GetInternalCall | Get internal call function name assigned to the perk.
-SetInternalCall | Set internal call of the perk.
-SetEnabled | Sets whether the perk is enabled
-SetExternal | Sets whether the perk should call an external function.
-SetCall | Sets external call of the perk.
-Format | Formats specific perk properties into a buffer.
+[GetSound](#getsound-) | Gets sound path of the perk.
+[SetSound](#setsound-) | Sets sound path of the perk.
+[GetToken](#gettoken-) | Gets token of the perk.
+[SetClasses](#setclasses-) | Sets class flags the perk is applicable to.
+[SetWeaponClasses](#setweaponclasses-) | Sets weapon classes the perk is applicable to.
+[SetTags](#settags-) | Set search tags of the perk.
+[GetPrefCell](#getprefcell-) | Gets perk setting of type cell.
+[GetPrefFloat](#getpreffloat-) | Gets perk setting of type float.
+[GetPrefString](#getprefstring-) | Gets perk setting of type char[].
+[SetPref](#setpref-) | Sets settings of the perk.
+[GetInternalCall](#getinternalcall-) | Get internal call function name assigned to the perk.
+[SetInternalCall](#setinternalcall-) | Set internal call of the perk.
+[SetEnabled](#setenabled-) | Sets whether the perk is enabled
+[SetExternal](#setexternal-) | Sets whether the perk should call an external function.
+[SetCall](#setcall-) | Sets external call of the perk.
+[Format](#format-) | Formats specific perk properties into a buffer.
 
 ## Properties
 Name | Description 
