@@ -377,6 +377,8 @@ Setter | No
 # WeaponClasses [^](#properties)
 Retrieves ArrayList of weapon classes the perk is applicable to.
 > This is never null and is not cloned.
+
+> `WeaponClasses` is an array of strings of blocksize 127.
 ### Usage
 Type | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList)
 -|-
@@ -388,6 +390,8 @@ Setter | No
 # Tags [^](#properties)
 Retrieves ArrayList of perk's tags.
 > This is never null and is not cloned.
+
+> `Tags` is an array of strings of blocksize 32.
 ### UsageRetrieves or sets whether the perk is enabled
 Type | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList)
 -|-
