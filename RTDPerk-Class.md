@@ -6,7 +6,7 @@ Name | Description
 [RTDPerk](#rtdperk-) | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
 [GetName](#getname-) | Gets name of the perk.
 [SetName](#setname-) | Sets name of the perk.
-SetGood | Sets whether the perk is good.
+[SetGood](#setgood-) | Sets whether the perk is good.
 GetSound | Gets sound path of the perk.
 SetSound | Sets sound path of the perk.
 GetToken | Gets token of the perk.
@@ -76,4 +76,16 @@ public void SetName(char[] sName)
 ```
 ### Parameters
 * `char[] sName` — String to set the name to.
+> Returns same RTDPerk object.
+
+***
+
+# SetGood [^](#methods)
+Sets whether the perk is good.
+> Prefer to use `Good` property if not chaining methods.
+```c++
+public void SetGood(bool bGood)
+```
+### Parameters
+* `bool bGood` — Value to determine whether the perk is good.
 > Returns same RTDPerk object.
