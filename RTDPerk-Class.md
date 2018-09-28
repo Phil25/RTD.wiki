@@ -3,7 +3,7 @@ Object oriented wrapper for perk management.
 ## Methods
 Name | Description 
 -|-
-[RTDPerk](#RTDPerk-) | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
+[RTDPerk](#rtdperk-) | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
 GetName | Gets name of the perk.
 SetName | Sets name of the perk.
 SetGood | Sets whether the perk is good.
