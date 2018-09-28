@@ -1,1 +1,38 @@
-RTDPerk class
+# RTDPerk class
+Object oriented wrapper for perk management.
+
+## Methods
+Name | Description 
+-|-
+RTDPerk | Specifies a perk. The perk is defined by the perk's ID. Defines getters and setters for accessing all of the perk's properties.
+GetName | Gets name of the perk.
+SetName | Sets name of the perk.
+SetGood | Sets whether the perk is good.
+GetSound | Gets sound path of the perk.
+SetSound | Sets sound path of the perk.
+GetToken | Gets token of the perk.
+SetClasses | Sets class flags the perk is applicable to.
+SetWeaponClasses | Sets weapon classes the perk is applicable to.
+SetTags | Set search tags of the perk.
+GetPrefCell | Gets perk setting of type cell.
+GetPrefFloat | Gets perk setting of type float.
+GetPrefString | Gets perk setting of type char[].
+SetPref | Sets settings of the perk.
+GetInternalCall | Get internal call function name assigned to the perk.
+SetInternalCall | Set internal call of the perk.
+SetEnabled | Sets whether the perk is enabled
+SetExternal | Sets whether the perk should call an external function.
+SetCall | Sets external call of the perk.
+Format | Formats specific perk properties into a buffer.
+
+## Properties
+Name | Description 
+-|-
+Valid | Check if the perk is valid.
+Good | Retrieves or sets whether the perk is good.
+Time | Sets custom time of the perk.
+Classes | Retrieves perk class flags.
+WeaponClasses | Retrieves ArrayList of weapon classes the perk is applicable to.
+Tags | Retrieves ArrayList of perk's tags.
+Enabled | Retrieves or sets whether the perk is enabled.
+External | Retrieves or sets whether the perk should call an external function.
