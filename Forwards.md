@@ -38,7 +38,7 @@ Action RTD2_CanRollDice(int client)
 
 ## RTD2_CanForcePerk [^](#action-type-)
 Called when a perk is about to be forced by an admin (client) on a target (iTarget).
-> Called only by `sm_forcertd` command and `RTD2_Force` native.
+> Called **only** by `sm_forcertd` command and `RTD2_Force` native.
 ```c++
 Action RTD2_CanForcePerk(int client, int iTarget, RTDPerk perk)
 ```
@@ -52,7 +52,7 @@ Action RTD2_CanForcePerk(int client, int iTarget, RTDPerk perk)
 
 ## RTD2_CanRemovePerk [^](#action-type-)
 Called when a perk is about to be removed by an admin (client) from a target (iTarget).
-> Called only by `sm_removertd` command and `RTD2_Remove` native.
+> Called **only** by `sm_removertd` command and `RTD2_Remove` native.
 ```c++
 Action RTD2_CanRemovePerk(int client, int iTarget, RTDPerk perk)
 ```
@@ -86,3 +86,14 @@ void RTD2_Removed(int client, RTDPerk perk, RTDRemoveReason reason)
 * `int client` — Client index.
 * `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
 * `RTDRemoveReason reason` — [RTDRemoveReason](https://github.com/Phil25/RTD/wiki/enums#rtdremovereason-) enum.
+
+***
+***
+
+## RTD2_OnRegOpen [^](#external-perk-management-)
+Called when the plugin is ready to handle external perk registration.
+> If your module registers any, RTD2_ObtainPerk() should **always** be executed in this forward
+```c++
+void RTD2_OnRegOpen()
+```
+### No parameters
