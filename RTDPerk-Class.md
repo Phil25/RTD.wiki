@@ -95,7 +95,7 @@ public void SetGood(bool bGood)
 # GetSound [^](#methods)
 Get sound path of the perk.
 ```c++
-public void GetName(char[] sBuffer, int iBufferLen)
+public void GetSound(char[] sBuffer, int iBufferLen)
 ```
 ### Parameters
 * `char[] sBuffer` — Buffer to store the value.
@@ -107,8 +107,76 @@ public void GetName(char[] sBuffer, int iBufferLen)
 # SetSound [^](#methods)
 Set sound path of the perk.
 ```c++
-public void SetName(const char[] sSound)
+public void SetSound(const char[] sSound)
 ```
 ### Parameters
 * `const char[] sSound` — String to set the sound path to.
+> Returns same RTDPerk object.
+
+***
+
+# GetToken [^](#methods)
+Get token of the perk.
+```c++
+public void GetToken(char[] sBuffer, int iBufferLen)
+```
+### Parameters
+* `char[] sBuffer` — Buffer to store the value.
+* `int iBufferLen` — Maximum size of string buffer.
+> No return.
+
+***
+
+# SetTime [^](#methods)
+Sets custom time of the perk.
+> Prefer to use `Time` property if not chaining methods.
+```c++
+public void SetTime(int iTime)
+```
+### Parameters
+* `int iTime` — Value to set the time to.
+> Returns same RTDPerk object.
+
+***
+
+# SetClasses [^](#methods)
+Set class flags the perk is applicable to.
+> This string is parsed the same way its config equivalent is.
+```c++
+public void SetClasses(const char[] sClasses)
+```
+### Parameters
+* `const char[] sClasses` — String with digits representing classes.
+> Returns same RTDPerk object.
+
+***
+
+# SetWeaponClasses [^](#methods)
+Set weapon classes the perk is applicable to.
+> Prefer the property if not chaining methods. Manually pushing classes is faster.
+
+> This string is parsed the same way its config equivalent is.
+
+> This will destroy and create the Weapon Classes ArrayList Handle.
+```c++
+public void SetWeaponClasses(const char[] sWeaponClasses)
+```
+### Parameters
+* `const char[] sWeaponClasses` — String representing weapon classes or parts of them, separated by comma.
+> Returns same RTDPerk object.
+
+***
+
+# SetTags [^](#methods)
+Set search tags of the perk.
+> Prefer the property if not chaining methods. Manually pushing tags is faster.
+
+> This string is parsed the same way its config equivalent is.
+
+> This will destroy and create the Tags ArrayList Handle.
+```c++
+public void SetTags(const char[] sTags)
+```
+### Parameters
+* `const char[] sTags` — String representing tags, separated by comma.
 > Returns same RTDPerk object.
