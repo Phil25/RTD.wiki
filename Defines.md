@@ -1,5 +1,3 @@
-# Defines
-
 ## ROLLFLAG [➚](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc#L69-L74)
 Used during rolls for selecting perks for clients.
 ```
