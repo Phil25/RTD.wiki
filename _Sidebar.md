@@ -3,7 +3,6 @@
 	* [Defines](https://github.com/Phil25/RTD/wiki/defines)
 	* [Enums](https://github.com/Phil25/RTD/wiki/enums)
 	* [RTDPerk class](https://github.com/Phil25/RTD/wiki/rtdperk-class)
-		* [Methods](https://github.com/Phil25/RTD/wiki/rtdperk-class-methods)
-		* [Properties](https://github.com/Phil25/RTD/wiki/rtdperk-class-properties)
+	* [RTDPerkList class](https://github.com/Phil25/RTD/wiki/rtdperklist-class)
 	* [Natives](https://github.com/Phil25/RTD/wiki/natives)
 	* [Forwards](https://github.com/Phil25/RTD/wiki/forwards)
