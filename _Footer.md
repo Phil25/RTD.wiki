@@ -1,0 +1,1 @@
+[[Home](https://github.com/Phil25/RTD/wiki) | [AlliedModder's Thread](https://forums.alliedmods.net/showthread.php?t=278579) | [Full Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)]
