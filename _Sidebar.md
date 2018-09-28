@@ -1,4 +1,6 @@
 * [Home](https://github.com/Phil25/RTD/wiki)
+* [Perk List](https://github.com/Phil25/RTD/wiki/perk-list)
+	* [Detailed](https://github.com/Phil25/RTD/wiki/detailed-perk-list)
 * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
 	* [Defines](https://github.com/Phil25/RTD/wiki/defines)
 	* [Enums](https://github.com/Phil25/RTD/wiki/enums)
