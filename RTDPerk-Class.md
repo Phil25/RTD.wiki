@@ -72,10 +72,10 @@ public void GetName(char[] sBuffer, int iBufferLen)
 # SetName [^](#methods)
 Set name of the perk.
 ```c++
-public void SetName(char[] sName)
+public void SetName(const char[] sName)
 ```
 ### Parameters
-* `char[] sName` — String to set the name to.
+* `const char[] sName` — String to set the name to.
 > Returns same RTDPerk object.
 
 ***
@@ -88,4 +88,27 @@ public void SetGood(bool bGood)
 ```
 ### Parameters
 * `bool bGood` — Value to determine whether the perk is good.
+> Returns same RTDPerk object.
+
+***
+
+# GetSound [^](#methods)
+Get sound path of the perk.
+```c++
+public void GetName(char[] sBuffer, int iBufferLen)
+```
+### Parameters
+* `char[] sBuffer` — Buffer to store the value.
+* `int iBufferLen` — Maximum size of string buffer.
+> No return.
+
+***
+
+# SetSound [^](#methods)
+Set sound path of the perk.
+```c++
+public void SetName(const char[] sSound)
+```
+### Parameters
+* `const char[] sSound` — String to set the sound path to.
 > Returns same RTDPerk object.
