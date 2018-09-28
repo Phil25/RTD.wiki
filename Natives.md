@@ -58,3 +58,57 @@ RTD2_RegisterPerk | Registers a perk from a different plugin to the core. | RTD2
 RTD2_SetPerkByToken | Enables/disables perk by token. | RTD2_SetPerk*
 RTD2_SetPerkById | Enables/disables perk by ID. | RTD2_SetPerk*
 RTD2_DefaultCorePerk | Set back perk's call to default one. | RTD2_SetPerk*
+
+***
+***
+
+## RTD2_GetClientPerk [^](#client-interaction-)
+Returns player's current RTDPerk. Can be used to check if the player is in roll.
+> [RTDPerk.Valid](https://github.com/Phil25/RTD/wiki/rtdperk-class#valid-) is false if client was not in roll.
+```c++
+RTDPerk RTD2_GetClientPerk(int client)
+```
+### Parameters
+* `int client` — Client index.
+> Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
+
+***
+
+## RTD2_GetClientPerkTime [^](#client-interaction-)
+Returns time in seconds the player has left to the perk end.
+```c++
+int RTD2_GetClientPerkTime(int client)
+```
+### Parameters
+* `int client` — Client index.
+> Returns time in seconds if client is using RTD, -1 otherwise.
+
+***
+
+## RTD2_Force [^](#client-interaction-)
+Forces a perk on a player.
+```c++
+int RTD2_Force(int client, const char[] sQuery, int iTime=-1, int iInitiator=0)
+```
+### Parameters
+* `int client` — Client index.
+* `const char[] sQuery` — Query string, containing id, token or a tag. If invalid a roll will occur.
+* `int iTime` — Custom perk's time. -1 = use default.
+* `int iInitiator` — Entity which initiated forcing the perk.
+> Returns [RTDForceResult](https://github.com/Phil25/RTD/wiki/enums#rtdforceresult-) enum value.
+
+***
+
+## RTD2_Roll [^](#client-interaction-)
+Rolls a perk with given data.
+> This does **not** apply the perk to the client.
+
+> [RTDPerk.Valid](https://github.com/Phil25/RTD/wiki/rtdperk-class#valid-) is false if no applicable perks are found.
+```c++
+RTDPerk RTD2_Roll(int client, int iRollFlags=ROLLFLAG_NONE, const char[] sFilter="")
+```
+### Parameters
+* `int client` — Client index.
+* `int iRollFlags` — [Roll flag definitions](https://github.com/Phil25/RTD/wiki/definitions#rollflag-).
+* `const char[] sFilter` — Query by which to filter the applicable perks.
+> Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
