@@ -330,3 +330,86 @@ Good: true
 Settings: {damage: 5.00, rate: 2.00}
 Tags: [my, super, perk, whatever]
 ```
+
+***
+***
+
+# Valid [^](#properties)
+Check if the perk is valid. This should be called after RTD2_FindPerk().
+### Usage
+Type | bool
+-|-
+Getter | Yes
+Setter | No
+
+***
+
+# Good [^](#properties)
+Retrieves or sets whether the perk is good.
+### Usage
+Type | bool
+-|-
+Getter | Yes
+Setter | Yes
+
+***
+
+# Time [^](#properties)
+Retrieves or sets custom time of the perk.
+### Usage
+Type | int
+-|-
+Getter | Yes
+Setter | Yes
+
+***
+
+# Classes [^](#properties)
+Retrieves perk class flags.
+### Usage
+Type | int
+-|-
+Getter | Yes
+Setter | No
+
+***
+
+# WeaponClasses [^](#properties)
+Retrieves ArrayList of weapon classes the perk is applicable to.
+> This is never null and is not cloned.
+### Usage
+Type | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList)
+-|-
+Getter | Yes
+Setter | No
+
+***
+
+# Tags [^](#properties)
+Retrieves ArrayList of perk's tags.
+> This is never null and is not cloned.
+### UsageRetrieves or sets whether the perk is enabled
+Type | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList)
+-|-
+Getter | Yes
+Setter | No
+
+***
+
+# Enabled [^](#properties)
+Retrieves or sets whether the perk is enabled.
+### Usage
+Type | bool
+-|-
+Getter | Yes
+Setter | Yes
+
+***
+
+# External [^](#properties)
+Retrieves or sets whether the perk should call an external function.
+### Usage
+Type | bool
+-|-
+Getter | Yes
+Setter | Yes
