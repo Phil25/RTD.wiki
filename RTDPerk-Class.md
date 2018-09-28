@@ -72,7 +72,7 @@ public void GetName(char[] sBuffer, int iBufferLen)
 # SetName [^](#methods)
 Set name of the perk.
 ```c++
-public void SetName(const char[] sName)
+public RTDPerk SetName(const char[] sName)
 ```
 ### Parameters
 * `const char[] sName` — String to set the name to.
@@ -84,7 +84,7 @@ public void SetName(const char[] sName)
 Sets whether the perk is good.
 > Prefer to use `Good` property if not chaining methods.
 ```c++
-public void SetGood(bool bGood)
+public RTDPerk SetGood(bool bGood)
 ```
 ### Parameters
 * `bool bGood` — Value to determine whether the perk is good.
@@ -107,7 +107,7 @@ public void GetSound(char[] sBuffer, int iBufferLen)
 # SetSound [^](#methods)
 Set sound path of the perk.
 ```c++
-public void SetSound(const char[] sSound)
+public RTDPerk SetSound(const char[] sSound)
 ```
 ### Parameters
 * `const char[] sSound` — String to set the sound path to.
@@ -131,7 +131,7 @@ public void GetToken(char[] sBuffer, int iBufferLen)
 Sets custom time of the perk.
 > Prefer to use `Time` property if not chaining methods.
 ```c++
-public void SetTime(int iTime)
+public RTDPerk SetTime(int iTime)
 ```
 ### Parameters
 * `int iTime` — Value to set the time to.
@@ -143,7 +143,7 @@ public void SetTime(int iTime)
 Set class flags the perk is applicable to.
 > This string is parsed the same way its config equivalent is.
 ```c++
-public void SetClasses(const char[] sClasses)
+public RTDPerk SetClasses(const char[] sClasses)
 ```
 ### Parameters
 * `const char[] sClasses` — String with digits representing classes.
@@ -159,7 +159,7 @@ Set weapon classes the perk is applicable to.
 
 > This will destroy and create the Weapon Classes ArrayList Handle.
 ```c++
-public void SetWeaponClasses(const char[] sWeaponClasses)
+public RTDPerk SetWeaponClasses(const char[] sWeaponClasses)
 ```
 ### Parameters
 * `const char[] sWeaponClasses` — String representing weapon classes or parts of them, separated by comma.
@@ -175,8 +175,57 @@ Set search tags of the perk.
 
 > This will destroy and create the Tags ArrayList Handle.
 ```c++
-public void SetTags(const char[] sTags)
+public RTDPerk SetTags(const char[] sTags)
 ```
 ### Parameters
 * `const char[] sTags` — String representing tags, separated by comma.
+> Returns same RTDPerk object.
+
+***
+
+# GetPrefCell [^](#methods)
+Gets perk setting of type cell.
+> This is just a wrapper for rounding the float type setting.
+```c++
+public int GetPrefCell(const char[] sKey)
+```
+### Parameters
+* `const char[] sKey` — Setting's key.
+> Setting's value.
+
+***
+
+# GetPrefFloat [^](#methods)
+Gets perk setting of type float.
+```c++
+public float GetPrefFloat(const char[] sKey)
+```
+### Parameters
+* `const char[] sKey` — Setting's key.
+> Setting's value.
+
+***
+
+# GetPrefString [^](#methods)
+Gets perk setting of type char[].
+```c++
+public void GetPrefString(const char[] sKey, char[] sBuffer, int iBufferLen)
+```
+### Parameters
+* `const char[] sKey` — Setting's key.
+* `char[] sBuffer` — char[] buffer to store the result in.
+* `int iBufferLen` — Length of the buffer.
+> No return.
+
+***
+
+# SetPref [^](#methods)
+Sets setting of the perk.
+> This will silently fail if `sKey` is prefixed with `m_`.
+```c++
+public RTDPerk SetPref(const char[] sKey, const char[] sValue)
+```
+### Parameters
+* `const char[] sKey` — Setting's key.
+* `const char[] sValue` — Value to set the setting to.
 > Returns same RTDPerk object.
