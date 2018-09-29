@@ -2,6 +2,22 @@
 Version | Release Date
 -|-
 [2.0.0](#200-) | In pre-release
+-|-
+[1.02](#102-) | 5 May 2016
+[1.01](#101-) | 27 Apr 2016
+[1.0](#10-) | 27 Apr 2016
+-|-
+[0.99](#099-) | 24 Apr 2016
+[0.98](#098-) | 22 Apr 2016
+[0.97](#097-) | 6 Apr 2016
+[0.96](#096-) | 3 Apr 2016
+[0.95](#095-) | 26 Mar 2016
+[0.94](#094-) | 12 Mar 2016
+[0.93](#093-) | 2 Mar 2016
+[0.92](#092-) | 7 Feb 2016
+[0.911](#0911-) | 5 Feb 2016
+[0.91](#091-) | 4 Feb 2016
+[0.9](#09-) | 3 Feb 2016
 
 ***
 ***
@@ -46,3 +62,90 @@ Version | Release Date
 * [Devs] Redesigned the API:
 	* View [[this page|updating-from-before-v2.0.0]] for list of deprecated natives.
 	* View [[API Documentation|api-documentation]] for references and examples.
+
+***
+
+# 1.02 [^](#contents)
+> ### 5 May 2016
+* Fixed sm_rtd2_team not working correctly.
+* ATTENTION: Functionality of this ConVar is now inverted: 1 - only BLU, 2 - only RED. 0 will still allow both teams.
+* Added a ConVar for controlling chat messages: sm_rtd2_chat:
+	* This is a binary ConVar, you need to add/subtract values to edit it.
+	* 1 - RTD ad at round start
+	* 2 - Perk applications for rollers
+	* 4 - Perk applications for others
+	* 8 - Perk removals for rollers
+	* 16 - Perk removals for others
+	* 32 - Reasons for being unable to roll
+	* EXAMPLE: "42" Show applications and removals for the roller only and also display reasons for being unable to roll. (2 + 8 + 32)
+	* EXAMPLE: "62" Show all the messages, except the ad. (2 + 4 + 8 + 16 + 32)
+
+***
+
+# 1.02 [^](#contents)
+> ### 5 May 2016
+
+***
+
+# 1.01 [^](#contents)
+> ### 27 Apr 2016
+
+***
+
+# 1.0 [^](#contents)
+> ### 27 Apr 2016
+
+***
+
+# 0.99 [^](#contents)
+> ### 24 Apr 2016
+
+***
+
+# 0.98 [^](#contents)
+> ### 22 Apr 2016
+
+***
+
+# 0.97 [^](#contents)
+> ### 6 Apr 2016
+
+***
+
+# 0.96 [^](#contents)
+> ### 3 Apr 2016
+
+***
+
+# 0.95 [^](#contents)
+> ### 26 Mar 2016
+
+***
+
+# 0.94 [^](#contents)
+> ### 12 Mar 2016
+
+***
+
+# 0.93 [^](#contents)
+> ### 2 Mar 2016
+
+***
+
+# 0.92 [^](#contents)
+> ### 7 Feb 2016
+
+***
+
+# 0.911 [^](#contents)
+> ### 5 Feb 2016
+
+***
+
+# 0.91 [^](#contents)
+> ### 4 Feb 2016
+
+***
+
+# 0.9 [^](#contents)
+> ### 3 Feb 2016
