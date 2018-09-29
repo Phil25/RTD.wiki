@@ -82,43 +82,114 @@ Version | Release Date
 
 ***
 
-# 1.02 [^](#contents)
-> ### 5 May 2016
-
-***
-
 # 1.01 [^](#contents)
 > ### 27 Apr 2016
+* Changed `sm_effects` to `sm_perks` for it not to interfere with [Effects by avi9526](https://forums.alliedmods.net/showthread.php?t=230384).
+* `sm_perks` which previously was used for perk seach-up is now `sm_rtdsearch`; `sm_rtds` remains unchanged.
 
 ***
 
 # 1.0 [^](#contents)
 > ### 27 Apr 2016
+* This version takes care of all absent features.
+* New ConVars:
+	* `sm_rtd2_log` - Enable/disable logging (disabled by default)
+	* `sm_rtd2_insetup` - Enable/disable whether players can roll in Setup (disabled by default)
+	* `sm_rtd2_showtime` - Enable/disable displaying how long the perk was applied for (disabled by default)
+	* `sm_rtd2_respawnstuck` - Enable/disable player respawning when detected stuck (enabled by default)
+* It's now impossible to roll in Waiting For Players.
+* An ad is displayed each round start.
+* Added an in-game menu with perk descriptions:
+	* Accessible via `sm_effects`.
+* Added Swedish translations (by MeepShake).
+* Added German translations (by Fames [GER]).
+* All phrases are now translatable.
+* Fixed Fast Hands exploit when you could pick up the enchanced weapons of the dead player.
+* Fixed Big Head not changing voice scale in some cases.
+* Updated language files with new file: rtd2_perks.phrases.txt
 
 ***
 
 # 0.99 [^](#contents)
 > ### 24 Apr 2016
+* Fixed not being able to use sm_forcertd when not being in roll yourself.
+* Added RTD2_CanForcePerk & RTD2_CanRemovePerk forwards:
+	* You can block perk forcing and removing regarding on the admin, the target and the perk.
+	* Return Plugin_Continue to allow, everything else blocks.
+* Added ConVar for automatic plugin reloading when new update is installed: sm_rtd2_reloadupdate:
+	* Default setting is 1,
+	* if 0, the plugin will not reload itself while a new RTD update is downloaded and installed.
+* Fixed sm_updatertd not working when ConVar sm_rtd2_autoupdate is set to false.
+* Changes to Spawn Sentry & Spawn Dispenser:
+	* You can spawn multiple buildings depending on your config (added 3rd option to 'settings'),
+	* Perks end when buildings are set to stay and you spawned all of them,
+	* Displaying in chat how many buildings you have placed / have left to place (English only).
 
 ***
 
 # 0.98 [^](#contents)
 > ### 22 Apr 2016
+* Added description for commands.
+* Changed the default flag for `sm_reloadrtd` from ROOT to CONFIG.
+* Added [Updater](https://forums.alliedmods.net/showthread.php?t=169095) support:
+	* The plugin can now update automatically adding new perks and features.
+	* Added ConVar to whether or not the plugin should be automatically updating: `sm_rtd2_autoupdate`
+	* Added a command for checking for updates: `sm_updatertd`:
+		* Command will work regardless of the `sm_rtd2_autoupdate` ConVar.
+		* The command is on a 1 hour cooldown (limited by Updater).
+	* Installing Updater is optional.
+* 6 new perks added:
+	* **Strong Recoil** - It's difficult to aim your weapons whilst firing.
+	* **Cursed** - Inverts movement, borrowed from [Curse by Farbror Godis](https://forums.alliedmods.net/showthread.php?p=2402076).
+	* **Extra Throwables** - Grants additional throwables, such as Jarates, Milks, Sandman Balls, Sandviches, etc.
+	* **PowerPlay** - Sets PowerPlay on the roller.
+	* **Explosive Arrows** - Huntsman arrows and crossbow bolts explode on touch.
+	* **Incline Problem** - Makes it difficult for the roller to climb stairs and other inclines.
 
 ***
 
 # 0.97 [^](#contents)
 > ### 6 Apr 2016
+* More descriptive and straightforward perk disabling feedback.
+* Now throws an error if 2 perks have the same token.
+* Support for adding custom perks via other plugins.
+* Other plugins can now override core perks' functionality.
 
 ***
 
 # 0.96 [^](#contents)
 > ### 3 Apr 2016
+* More optimized config parsing.
+* Fixed server crash upon editing many perks with custom sounds.
+* Fixed **Team Criticals** ending its effect when there are two players with that perk, in some situations.
+* **Team Criticals**'s beam is smooth and better looking.
+* More optimized **Team Criticals**'s beam handling.
+* Fixed sm_rtd2_duration ConVar being set to 5 seconds by default.
+* Fixed **Flying**'s incorrect behaviour when the perk ended forcefully and noclip was selected.
+* Updated Timebomb's effects and added some new ones.
+* 2 new perks added:
+	* **Fire Timebomb** - Arms with a timebomb which ignites players upon exploading.
+	* **Fire Breath** - Shoots fireballs upon voicecommands.
 
 ***
 
 # 0.95 [^](#contents)
 > ### 26 Mar 2016
+* Added ConVar for restricting teams: `sm_rtd2_team`.
+* More optimized ConVar handling.
+* More optimized perk tags handling.
+* Fixed **Full Übercharge** ending its effect on the Medic prematurely.
+* **Timebomb** now ends when any other perk would end, regardless of it not having a timer.
+* **Lucky Sandvich** now grants a single critical attack.
+* Added "weapons" key to the config file:
+	* Used to restrict perks to currently held weapons' classes.
+	* Seperated by a comma, spaces are removed.
+	* Due to the weapon classes string being long, it checks if the strings contain themself.
+	* Example: "weapons" "rocketl" will make the perk only be applicable to players holding a rocket launcher.
+	* Currently limits Homing Projectiles.
+* 2 new perks added:
+	* **No Gravity** - Disables (almost) roller's gravity.
+	* **Team Criticals** - Grants Crits to the roller and nearby teammates.
 
 ***
 
