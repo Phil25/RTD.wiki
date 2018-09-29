@@ -1,5 +1,5 @@
 > # You may skip this if you're not customizing perks in any way.
-> ### If you have any questions, go ahead ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
+> ### If you have any questions, go ahead and ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
 
 # Contents
 * [Configuration Changelist](#configuration-changelist-)
