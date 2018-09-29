@@ -7,6 +7,8 @@ Your custom perk config might not be compatible with version 2.0.0 and above. Pl
 * [Configuration Changelist](#configuration-changelist-)
 * [TL;DR](#tldr-)
 * [Examples](#examples-)
+	* [Setting Flying's mode to 0](#setting-flyings-mode-to-0-)
+	* [Disabling Fast Hands' increased reload rate](#disabling-fast-hands-increased-reload-rate-)
 
 # Configuration Changelist [^](#contents)
 * Perks are now identified by token, not by ID
@@ -65,7 +67,7 @@ Your custom perk config might not be compatible with version 2.0.0 and above. Pl
 * Timebomb & Fire Timebomb are now timed perks instead of instant ones. Their time property manages the legacy ticks setting.
 
 # Examples [^](#contents)
-### Setting Flying's mode to 0
+### Setting Flying's mode to 0 [^](#contents)
 * ***OLD***
 ```
 "4" // flying's ID
@@ -79,7 +81,25 @@ Your custom perk config might not be compatible with version 2.0.0 and above. Pl
 {
     "settings" // setting subsection
     {
-        "mode"    "0" // set modeto 0
+        "mode"    "0" // set mode to 0
+    }
+}
+```
+### Disabling Fast Hands' increased reload rate [^](#contents)
+* ***OLD***: Override `settings`, keep attack speed default, while changing the reload speed
+```
+"43"
+{
+    "settings"    "2.0, 1.0"
+}
+```
+* ***NEW***: Override `reload` field only.
+```
+"fasthands"
+{
+    "settings"
+    {
+        "reload"    "1"
     }
 }
 ```
