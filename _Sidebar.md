@@ -9,3 +9,6 @@
 	* [Natives](https://github.com/Phil25/RTD/wiki/natives)
 	* [Forwards](https://github.com/Phil25/RTD/wiki/forwards)
 	* **[Examples](https://github.com/Phil25/RTD/wiki/examples)**
+* Other
+	* [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579)
+	* [Updater Plugin](https://forums.alliedmods.net/showthread.php?t=169095)
