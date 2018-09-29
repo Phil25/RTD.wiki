@@ -35,14 +35,14 @@ Version | Release Date
 	* **sm\_rtd2\_repeat\_player** — How many perks are **not** allowed to repeat, per player.
 	* **sm\_rtd2\_repeat\_perk** — How many perks are **not** allowed to repeat, globally.
 * 8 new perks added:
-	* **Spring Shoes** - Uncontrollable jumping.
-	* **Lag** - I'm sorry for making this.
-	* **Drug Bullets** - Give your enemies a little bit of juice.
-	* **Long Melee** - Hit enemies from much further away.
-	* **Hat Throw** - Finally a good use for hats.
-	* **Madaras Whistle** - Summon an alligator under yourself.
-	* **Sickness** - Violent coughing.
-	* **Wasted Roll** - You guessed it.
+	* **Spring Shoes** — Uncontrollable jumping.
+	* **Lag** — I'm sorry for making this.
+	* **Drug Bullets** — Give your enemies a little bit of juice.
+	* **Long Melee** — Hit enemies from much further away.
+	* **Hat Throw** — Finally a good use for hats.
+	* **Madaras Whistle** — Summon an alligator under yourself.
+	* **Sickness** — Violent coughing.
+	* **Wasted Roll** — You guessed it.
 * [Devs] Redesigned the API:
 	* View [[this page|updating-from-before-v2.0.0]] for list of deprecated natives.
 	* View [[API Documentation|api-documentation]] for references and examples.
