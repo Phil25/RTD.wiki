@@ -64,6 +64,7 @@ Version | Release Date
 	* View [[API Documentation|api-documentation]] for references and examples.
 
 ***
+***
 
 # 1.02 [^](#contents)
 > ### 5 May 2016
@@ -108,6 +109,7 @@ Version | Release Date
 * Fixed Big Head not changing voice scale in some cases.
 * Updated language files with new file: rtd2_perks.phrases.txt
 
+***
 ***
 
 # 0.99 [^](#contents)
@@ -195,28 +197,89 @@ Version | Release Date
 
 # 0.94 [^](#contents)
 > ### 12 Mar 2016
+* Tided up the code a fair amount.
+* Added quite a bit of new stocks to speed up perk development.
+* Friendly support (only [[TF2] Friendly Mode](https://forums.alliedmods.net/showthread.php?t=213205) or [Friendly Simple](https://forums.alliedmods.net/showthread.php?p=2358678)):
+	* Damaging perks (**Timebomb**, **Deadly Voice**) no longer damage Friendly players.
+	* Homing Projectiles doesn't make projectiles follow Friendly players.
+* Different, more stable way of managing group rolls:
+	* Teams no longer being printed, amount of applications/removals is instead.
+	* When there are mutliple perks to be rolled, it prints who rolled which, just as before.
+* Updated the default config:
+	* Enriched perks' tags.
+	* Added perk tokens to tags.
+	* Added 'notimer' to instant perks' tags (such as Lucky Sandvich).
+	* Fixed Scary Bullets having infiniteammo as its token.
+* The <perk address> parameter in `sm_forcertd` is read also as a tag string:
+	* Use | (vertical line) seperate tags, just like in "tags" of the config.
+	* If more then one perk is available it will be rolled on each client speratly.
+	* Examples:
+		* `sm_forcertd @all fast` - roll either **Fast Hands** or **Increased Speed** on all players (only ones having the 'fast' tag).
+		* `sm_forcertd @all fast|timebomb` - roll either **Fast Hands**, **Increased Speed** or **Timebomb** on all players.
+		* `sm_forcertd @all good` - roll only perks with 'good' in their tags on all players.
+		* `sm_forcertd @red bad|infinite` - roll perks with 'bad' or 'infinite' in their tags on red players (bad perks + **Infinite Ammo**, **Infinite Cloak**, etc).
+		* `sm_forcertd <player> good|notimer` - roll a good perk on a player or ones which don't have a timer (i.e. **Lucky Sandvich**).
+* Fixed `sm_forcertd` ending its perk(s) instantly sometimes.
+* Fixed not being able to build the specified building during **Spawn Sentry**/**Dispenser** rolls as Engineer.
+* Fixed being able to cancel Funny Feeling by zooming out of a Sniper Rifle.
+* Fixed **Timebomb** still willing to go off after roller's death.
+* Fixed **Timebomb**'s bomb not appearing when roller is Pyro or Engineer.
+* Fixed damaging perks (**Timebomb**, **Deadly Voice**) dealing damage through walls.
+* Fixed **Scary Bullets** scaring the attacker when dealing damage to self.
+* 2 new perks added:
+	* **Outline** - Outlines the roller making them visible through walls.
+	* **Vital** - Increases roller's max health.
 
 ***
 
 # 0.93 [^](#contents)
 > ### 2 Mar 2016
+* Chat is no longer getting spammed when forcing a roll on multiple players.
+* Now passing client's serial to timers instead of client index to avoid potential misbehavior.
 
 ***
 
 # 0.92 [^](#contents)
 > ### 7 Feb 2016
+* 2 new perks added:
+	* **Suffocation** - Can't breathe in air.
+	* **Fast Hands** - Increases attack and reload speed.
+* There are 2 config files now:
+	* `rtd2_perks.default.cfg`
+	* `rtd2_perks.custom.cfg`
+* If you wish to override a value, you should do it in `rtd2_perks.custom.cfg`.
+* Made **Drugged** perk look smoother.
+* Fixed **Earthquake** to be per player only.
 
 ***
 
 # 0.911 [^](#contents)
 > ### 5 Feb 2016
+* Fixed an error when trying to remove a perk from a client not using RTD with the `RTD2_RemovePerk()` native.
+* Got rid of some debug code from Extra Ammo. (sorry for that)
+* Fixed an error in Powerful Hits when damage is being caused by world.
 
 ***
 
 # 0.91 [^](#contents)
 > ### 4 Feb 2016
+* 2 new perks added:
+	* **Necro Mash** (entirely from [Pelipoika's Necro-masher](https://forums.alliedmods.net/showthread.php?p=2300875))
+	* **Extra Ammo** - Multiplies player's clip and ammunition values by the specified multiplier.
+* Timebomb:
+	* Set as an instant perk, time is now managed by the settings string.
+	* Added beeps and near-detonate sound.
+	* The HalloweenBomb condition is no longer used. It is being faked instead.
+	* Post-explosion damage dealt is now being displayed. (English only)
+* Added 5 ConVars:
+	* `sm_rtd2_accessflags` - Admin flags which are required to use RTD. If blank, all is assumed.
+	* `sm_rtd2_triggers` - Chat triggers which will initiate rolls, seperated by comma.
+	* `sm_rtd2_showtriggers` - 0/1 - Should the chat triggers be shown once they're typed?
+	* `sm_rtd2_timerpos_x` - 0.0-1.0 - The X position of the perk HUD timer display. -1.0 to center.
+	* `sm_rtd2_timerpos_y` - 0.0-1.0 - The Y position of the perk HUD timer display. -1.0 to center.
 
 ***
 
 # 0.9 [^](#contents)
 > ### 3 Feb 2016
+* Initial release.
