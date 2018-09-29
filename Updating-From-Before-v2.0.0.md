@@ -1,6 +1,8 @@
 > # You may skip this if you're not customizing perks in any way.
 > ### If you have any questions, go ahead and ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
 
+Your custom perk config might not be compatible with version 2.0.0 and above. Please review the below changes and update what's necessary.
+
 # Contents
 * [Configuration Changelist](#configuration-changelist-)
 * [TL;DR](#tldr-)
@@ -13,9 +15,9 @@
 	* ID is still present, cannot be changed.
 	* ID is added automatically, by the order the perks appear in.
 
-* `"settings"` is not longer a single value.
+* `"settings"` is no longer a single value.
 	* Each setting has its own name.
-	* Setting are split into subfields.
+	* Settings is split into subfields.
 		* ex. Fast Hands: instead of `"settings" "2.0, 2.0"`, it is now:
 		```
 		"settings"
@@ -37,14 +39,6 @@
 		* Putting a 0 anywhere along with other digits doesn't cut it anymore.
 
 * `"tags"` are now separated by comma, just like weapon classes.
-
-* Added new field: `"call"`.
-	* Used to specify which internal function to call during perk's execution.
-	* For example, you can make Godmode call Increased Speed instead.
-	* You can supply different settings to the same call.
-	* You may edit the default config file to add a new perk using a defined call.
-		* Editing default config is still **not advised**.
-		* Support for adding new perks with config alone may be added in the future.
 
 * Removed cvars: sm\_rtd2\_repeat & sm\_rtd2\_repeatgreat
 * Added cvars: sm\_rtd2\_repeat\_player & sm\_rtd2\_repeat\_perk
