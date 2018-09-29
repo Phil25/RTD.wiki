@@ -2,6 +2,7 @@
 * [Perk List](https://github.com/Phil25/RTD/wiki/perk-list)
 	* [Detailed](https://github.com/Phil25/RTD/wiki/detailed-perk-list)
 * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
+	* [Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)
 	* [Definitions](https://github.com/Phil25/RTD/wiki/definitions)
 	* [Enums](https://github.com/Phil25/RTD/wiki/enums)
 	* [RTDPerk class](https://github.com/Phil25/RTD/wiki/rtdperk-class)
