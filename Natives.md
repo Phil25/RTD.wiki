@@ -205,4 +205,4 @@ bool RTD2_CanPlayerBeHurt(int client, int by=0)
 ### Parameters
 * `int client` — Can this client be hurt...
 * `int by` — ...by this client?
-> Returns true `client` can be hurt under the conditions, false otherwise.
+> Returns true if `client` can be hurt under the conditions, false otherwise.
