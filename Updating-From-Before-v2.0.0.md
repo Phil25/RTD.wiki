@@ -1,7 +1,5 @@
 > # You may skip this if you're not customizing perks in any way.
-> ### If you have any questions, go ahead and ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
-
-Your custom perk config might not be compatible with version 2.0.0 and above. Please review the below configuration changes and update what's necessary.
+> ### Your custom perk config might not be compatible with version 2.0.0 and above. Please review the below configuration changes and update what's necessary. If you have any questions or problems, go ahead and ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
 
 # Contents
 * [Configuration Changelist](#configuration-changelist-)
