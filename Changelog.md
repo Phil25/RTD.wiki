@@ -1,5 +1,5 @@
 # Contents
-Version | Date
+Version | Release Date
 -|-
 [2.0.0](#200-) | In pre-release
 
