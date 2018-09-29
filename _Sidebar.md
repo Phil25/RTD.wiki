@@ -1,5 +1,5 @@
 * [Home](https://github.com/Phil25/RTD/wiki)
-* Updating From Before v2.0.0](https://github.com/Phil25/RTD/wiki/updating-from-before-v2.0.0)
+* [Updating From Before v2.0.0](https://github.com/Phil25/RTD/wiki/updating-from-before-v2.0.0)
 * [Perk List](https://github.com/Phil25/RTD/wiki/perk-list)
 	* [Detailed](https://github.com/Phil25/RTD/wiki/detailed-perk-list)
 * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
