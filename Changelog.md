@@ -8,14 +8,16 @@ Version | Date
 
 # 2.0.0 [^](#contents)
 > ### Pre-release
-* Major rework of the internals.
-	* Easy on memory (compared to previous versions)
+* **Requires SourceMod 1.9 or above**.
+	* View latest stable snapshots [here](http://www.sourcemod.net/downloads.php?branch=stable).
+* Major rework of the internals:
+	* Easy on memory (compared to previous versions).
 	* Optimized various algorithms throughout the plugin.
 	* Easier to maintain and update.
-* New config structure
+* **IMPORTANT** — New config structure:
 	* Makes previous versions' custom configs **not compatible**.
 	* View [[this page|updating-from-before-v2.0.0]] for non backwards compatible changes.
-* New field in the config — `call`
+* New field in the config — `call`:
 	* Used to specify which internal function to call during perk's execution.
 	* For example, you can make Godmode call Increased Speed instead.
 	* You may supply different settings to the same call.
@@ -35,6 +37,6 @@ Version | Date
 	* **Madaras Whistle** - Summon an alligator under yourself.
 	* **Sickness** - Violent coughing.
 	* **Wasted Roll** - You guessed it.
-* For developers: Redesigned the API
+* [Devs] Redesigned the API:
 	* View [[this page|updating-from-before-v2.0.0]] for list of deprecated natives.
 	* View [[API Documentation|api-documentation]] for references and examples.
