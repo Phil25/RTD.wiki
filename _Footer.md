@@ -1,1 +1,1 @@
-[[Home](https://github.com/Phil25/RTD/wiki) | [AlliedModder's Thread](https://forums.alliedmods.net/showthread.php?t=278579) | [Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)]
+[[Home](https://github.com/Phil25/RTD/wiki) | [AlliedModder's Thread](https://forums.alliedmods.net/showthread.php?t=278579) | [Default Config](https://github.com/Phil25/RTD/blob/master/configs/rtd2_perks.default.cfg) | [Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)]
