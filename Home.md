@@ -25,5 +25,3 @@ Roll The Dice (Revamped) is a rewrite of [pheadxdll's Roll The Dice](https://for
 * Other plugins can add their own perks and handle their effect themselves.
 * Other plugins can override an effect of any perk.
 * [Updater](https://forums.alliedmods.net/showthread.php?t=169095) support.
-
-# [Allied Modder's Thread](https://forums.alliedmods.net/showthread.php?t=278579)
