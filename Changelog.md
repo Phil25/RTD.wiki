@@ -23,6 +23,12 @@ Version | Release Date
 	* You may supply different settings to the same call.
 * Perks can be forced on bots.
 * Stripped `sm_forcertd` of the 4th parameter (override class restriction).
+* Edited `sm_rtds` & `sm_rtdsearch`:
+	* Limited to only a single word search as 1st argument.
+	* Added formatting rules as 2nd argument.
+		* Specify the way searched perks are displayed by supplying own specifiers.
+		* View [this](https://github.com/Phil25/RTD/wiki/rtdperk-class#format-) for example specifiers.
+		* Defaults to `"$Id$. $Name$"`.
 * Fixed **Tiny Mann** not changing voice scale in some cases.
 * Removed ConVars: **sm\_rtd2\_repeat** & **sm\_rtd2\_repeatgreat**
 * Added ConVars: 
