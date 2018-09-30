@@ -1,4 +1,8 @@
 # Contents
+* [Perk List](#perk-list-)
+* [Perk Ideas](#perk-ideas-)
+
+# Perk List [^](#contents)
 
 **ID** | **NAME** | **SHORT DESCRIPTION**
 -|-|-
@@ -67,11 +71,46 @@
 62 | _[Sickness](#sickness-)_ | DESCRIPTION
 63 | _[Wasted Roll](#wasted-roll-)_ | DESCRIPTION
 
+# Perk Ideas [^](#contents)
+Here be perk ideas contributed by me and community members.
+
+Name | Description
+-|-
+**Reward on Kill** | Drops a healthkit on kill
+_Force Crouch_ | Forces crouch
+_Ice Timebomb_ | Freezes roller and victims upon explosion
+**Proximity Snail** | Slow down nearby enemies
+**Super Jump** | Super jump with no falling damage
+**Health Teleport** | Teleports to random healthkit
+**Spawn Teleport** | Teleports to spawn
+_Tracer Bullets_ | Machina bullets on all weapons
+**Melee Backstab** | Backstab on any class
+_Negative Gravity_ | Negates roller's gravity
+**Knockback Bullets** | Increased knockback on attacks
+**Attractor Bullets** | Reversed knockback on attacks
+**Incendiary Bullets** | Ignite victims
+_Smite_ | Death by thunder
+**Kartify** | Puts you in a kart
+**EMP** | Disable sentries in range
+**Upgrade Canteen** | Upgrade all buildings
+**Always Headshot** | Every rifle hit is a headshot
+**Vacuum** | Reverse airblast force
+**Triple Shot** | Shoots 3 projectiles at once
+_Slow Rockets_ | Slows down rockets
+**Long Demo Charge** | Extend Demo charge
+**Backstab Immunity** | Immune to backstabs
+**Sentry Cloak** | Invisible to enemy sentries
+_Drunk Walk_ | Tilt view while walking
+_Limp_ | Increase/decrease walking speed
+_Hot Coals_ | Walking damage
+**Life Leech** | Heal from dealing damage
+_Weak Legs_ | Increases fall damage
+
 ***
 ***
 
-# Godmode [^](#contents)
+# Godmode [^](#perk-list-)
 
 ***
 
-# Explode [^](#contents)
+# Explode [^](#perk-list-)
