@@ -1,13 +1,46 @@
+# Contents
+* [Commands List](#commands-list-)
+* [sm_rtd](#sm_rtd-)
+* [sm_perks](#sm_perks-)
+* [sm_forcertd](#sm_forcertd-)
+* [sm_removertd](#sm_removertd-)
+* [sm_rtds, sm_rtdsearch](#sm_rtds-sm_rtdsearch-)
+* [sm_reloadrtd](#sm_reloadrtd-)
+* [sm_updatertd](#sm_updatertd-)
+
+# Commands List [^](#contents)
 \* — optional
 
-Command | Flag | Description | Parameters 
--|-|-|-
-`sm_rtd` | - | Used to roll. Roll is also triggered by typing rtd in chat. | - 
-`sm_perks` | - | Display a menu with descriptions of all core perks. | - 
-`sm_forcertd` | slay | Force perk on a player. | _\<player\> \<perk\>* \<duration\>*_
-└─────── | ⟶ | If _\<perk\>_ invalid or vague a roll is initiated. | |
-`sm_removertd` | slay | Remove perk from a player. | _\<player\> \<reason\>*_
-`sm_rtds` `sm_rtdsearch` | slay | Print perk IDs and names to your console. | _\<query\> \<format\>*_
-└─────── | ⟶ | _\<format\>_ defaults to `"$Id$. $Perk$"` | |
-`sm_reloadrtd` | config | Reload config files | -
-`sm_updatertd` | root | Checks and downloads RTD updates. Requires [Updater](https://forums.alliedmods.net/showthread.php?t=169095). | - |
+Command | Parameters | Flag
+-|-|-
+[`sm_rtd`](#sm_rtd-) | - | -
+[`sm_perks`](#sm_perks-) | - | -
+[`sm_forcertd`](#sm_forcertd-) | _\<player\> \<perk\>* \<duration\>*_ | slay 
+[`sm_removertd`](#sm_removertd-) | _\<player\> \<reason\>*_ | slay 
+[`sm_rtds` `sm_rtdsearch`](#sm_rtds-sm_rtdsearch-) | _\<query\> \<format\>*_ | slay 
+[`sm_reloadrtd`](#sm_reloadrtd-) | - | config 
+[`sm_updatertd`](#sm_updatertd-) | - | root 
+
+***
+***
+
+## sm_rtd [^](#commands-list-)
+Used to roll. Roll is also triggered by typing `rtd` in chat.
+
+## sm_perks [^](#commands-list-)
+Display a menu with descriptions of all core perks.
+
+## sm_forcertd [^](#commands-list-)
+Force perk on a player. If _\<perk\>_ not given, invalid or vague a roll is initiated.
+
+## sm_removertd [^](#commands-list-)
+Remove perk from a player.
+
+## sm_rtds, sm_rtdsearch [^](#commands-list-)
+Print perk IDs and names to your console. _\<format\>_ defaults to `"$Id$. $Perk$"`.
+
+## sm_reloadrtd [^](#commands-list-)
+Reload config files.
+
+## sm_updatertd [^](#commands-list-)
+Checks and downloads RTD updates. Does nothing without [Updater](https://forums.alliedmods.net/showthread.php?t=169095) installed.
