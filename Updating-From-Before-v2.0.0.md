@@ -40,10 +40,10 @@
 
 * `"tags"` are now separated by comma, just like weapon classes.
 
-* Removed cvars: sm\_rtd2\_repeat & sm\_rtd2\_repeatgreat
-* Added cvars: sm\_rtd2\_repeat\_player & sm\_rtd2\_repeat\_perk
+* Removed cvars: **sm\_rtd2\_repeat** & **sm\_rtd2\_repeatgreat**
+* Added cvars: **sm\_rtd2\_repeat\_player** & **sm\_rtd2\_repeat\_perk**
 
-* Made Timebomb and Fire Timebomb timed perks (were a bit hacked instant-type perks)
+* Made **Timebomb** and **Fire Timebomb** timed perks (were a bit hacked instant-type perks)
 	* Ticks setting is specified as their time.
 	* Time defaults to 10.
 	* Cannot be forcefully removed when the pre-explosion sound is going off.
