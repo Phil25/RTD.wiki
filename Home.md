@@ -22,7 +22,7 @@ Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forum
 * Improved perk addressing, with adding custom target strings to any perk.
 * HUD-based perk timer display, with ConVar-adjustable position.
 * Added `sm_rtd` command for players to be able to bind it.
-* The original version's "Legacy" mode can be limited to a number of players.
+* The original version's _Legacy_ mode can be limited to a number of players.
 * Setting how many times a perk is not allowed to repeat per player and globally.
 * Improved perk rolling algorithm.
 * Added `sm_removertd` command to force remove perks from anyone.
@@ -34,5 +34,5 @@ Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forum
 * Other plugins can override an effect of any perk.
 * [Updater](https://forums.alliedmods.net/showthread.php?t=169095) support.
 
-> ### Installation instructions or discussion → [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579)
-> ### Bug reporting or feature requests → [GitHub's Issue Tracker](https://github.com/Phil25/RTD/issues)
+## Installation instructions or discussion → [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579)
+## Bug reporting or feature requests → [GitHub's Issue Tracker](https://github.com/Phil25/RTD/issues)
