@@ -34,5 +34,5 @@ Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forum
 * Other plugins can override an effect of any perk.
 * [Updater](https://forums.alliedmods.net/showthread.php?t=169095) support.
 
-> ### Installation instructions or discussion → [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579).
+> ### Installation instructions or discussion → [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579)
 > ### Bug reporting or feature requests → [GitHub's Issue Tracker](https://github.com/Phil25/RTD/issues)
