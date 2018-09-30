@@ -147,7 +147,7 @@ toxic, gas, smoke, hurt, good
 
 # Lucky Sandvich [^](#perk-list-)
 ```diff
-+ 2.  luckysandvich
++ 2. luckysandvich
 ```
 ### Description
 Heals the roller up specified amount of health and guarantees the next attack to be a crit.
@@ -162,7 +162,7 @@ luckysandvich, lucky, sandvich, sandwich, health, instant, notimer, good
 
 # Increased Speed [^](#perk-list-)
 ```diff
-+ 3.  increasedspeed
++ 3. increasedspeed
 ```
 ### Description
 Increases roller's movement speed by specified multiplier.
@@ -177,7 +177,7 @@ increasedspeed, increased, speed, boost, fast, faster, good
 
 # Flying [^](#perk-list-)
 ```diff
-+ 4.  flying
++ 4. flying
 ```
 ### Description
 Turns on noclip or flying on roller.
@@ -193,7 +193,7 @@ flying, noclip, noclipping, fly, ghost, good
 
 # Low Gravity [^](#perk-list-)
 ```diff
-+ 5.  lowgravity
++ 5. lowgravity
 ```
 ### Description
 Sets roller's gravity to their default.
@@ -208,7 +208,7 @@ lowgravity, low, gravity, grav, jump, good
 
 # Full Übercharge [^](#perk-list-)
 ```diff
-+ 6.  fullubercharge
++ 6. fullubercharge
 ```
 ### Description
 Gives roller's MediGun infinite Übercharge for the perk's duration.
@@ -225,7 +225,7 @@ fullubercharge, full, ubercharge, uber, charge, max, maximum, medic, good
 
 # Invisibility [^](#perk-list-)
 ```diff
-+ 7.  invisibility
++ 7. invisibility
 ```
 ### Description
 Turns roller as transparent as specified alpha value.
@@ -240,7 +240,7 @@ invisibility, cloak, invis, transparent, good
 
 # Infinite Cloak [^](#perk-list-)
 ```diff
-+ 8.  infinitecloak
++ 8. infinitecloak
 ```
 ### Description
 Gives the roller infinite Cloak.
@@ -257,7 +257,7 @@ infinitecloak, inf, infinite, cloak, invis, invisibility, transparent, spy, good
 
 # Criticals [^](#perk-list-)
 ```diff
-+ 9.  criticals
++ 9. criticals
 ```
 ### Description
 Gives the roller Crits or MiniCrits.
@@ -273,7 +273,7 @@ criticals, crit, crits, critical, hit, hits, good
 
 # Infinite Ammo [^](#perk-list-)
 ```diff
-+ 10.  infiniteammo
++ 10. infiniteammo
 ```
 ### Description
 Gives the roller infinite ammo.
@@ -289,7 +289,7 @@ infiniteammo, inf, infinite, ammo, resupply, reload, good
 
 # Scary Bullets [^](#perk-list-)
 ```diff
-+ 11.  scarybullets
++ 11. scarybullets
 ```
 ### Description
 Roller's attack stuns the victim for specified amount of seconds.
@@ -304,7 +304,7 @@ scarybullets, scary, bullets, stun, spooky, good
 
 # Spawn Sentry [^](#perk-list-)
 ```diff
-+ 12.  spawnsentry
++ 12. spawnsentry
 ```
 ### Description
 Roller can spawn a Sentry Gun upon a voice command.
@@ -321,7 +321,7 @@ spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, 
 
 # Homing Projectiles [^](#perk-list-)
 ```diff
-+ 13.  homingprojectiles
++ 13. homingprojectiles
 ```
 ### Description
 Roller's rockets, flares, arrows, bolts and energy balls are locking onto enemies.
@@ -341,7 +341,7 @@ homingprojectiles, crits, crit, criticals, critical, homing, projectile, project
 
 # Full Rifle Charge [^](#perk-list-)
 ```diff
-+ 14.  fullriflecharge
++ 14. fullriflecharge
 ```
 ### Description
 Upon zooming in Sniper Rifles or Bows, the charge meter is filled up instantly.
@@ -358,7 +358,7 @@ fullriflecharge, instant, full, maximum, charge, rifle, sniper, good
 
 # Explode [^](#perk-list-)
 ```diff
-+ 15.  explode
+- 15. explode
 ```
 ### Description
 Fire up the `explode` command on the roller.
@@ -372,14 +372,13 @@ explode, blow, up, blowup, death, die, notimer, bad
 
 # Snail [^](#perk-list-)
 ```diff
-+ 1.  snail
+- 16. snail
 ```
 ### Description
-DESCRIPTION
+Multiplies roller's movement speed by the specified value.
 
 ### Settings
-	"settings"
-		"multiplier"	"0.4"
+* `"multiplier" "0.4"` — Movement speed multiplier.
 
 ### Tags
 snail, slow, slower, slowly, walk, bad
@@ -388,10 +387,10 @@ snail, slow, slower, slowly, walk, bad
 
 # Frozen [^](#perk-list-)
 ```diff
-+ 17.  frozen
+- 17. frozen
 ```
 ### Description
-DESCRIPTION
+Freezes the roller, leaving an ice statue. They are unable to move or attack.
 
 ### No settings
 
@@ -402,15 +401,17 @@ frozen, freeze, cold, ice, statue, stop, hold, bad
 
 # Timebomb [^](#perk-list-)
 ```diff
-+ 1.  timebomb
+- 18. timebomb
 ```
 ### Description
-DESCRIPTION
+Turns roller's head into a ticking bomb and explodes when the perk ends. The explosion deals damage in specified radius dealing specified amount of damage.
+
+### Time
+Defaults to **10**, specifies the amount of ticks before the bomb goes off.
 
 ### Settings
-	"settings"
-		"radius"		"512.0"
-		"damage"		"270.0"
+* `"radius" "512.0"` — Explosion radius.
+* `"damage" "270.0"` — Explosion damage.
 
 ### Tags
 timebomb, time, bomb, explode, death, die, notimer, bad
@@ -419,10 +420,10 @@ timebomb, time, bomb, explode, death, die, notimer, bad
 
 # Ignition [^](#perk-list-)
 ```diff
-+ 19.  ignition
+- 19. ignition
 ```
 ### Description
-DESCRIPTION
+Ignites the roller.
 
 ### No settings
 
@@ -433,14 +434,13 @@ ignition, spontaneous, combustion, fire, ignite, burn, burning, notimer, bad
 
 # Low Health [^](#perk-list-)
 ```diff
-+ 2.  lowhealth
+- 20. lowhealth
 ```
 ### Description
-DESCRIPTION
+Sets roller's health to the specified amount.
 
 ### Settings
-	"settings"
-		"health"		"7"
+* `"health" "7"` — Set rollers health to this amount.
 
 ### Tags
 lowhealth, low, health, notimer, bad
@@ -449,14 +449,13 @@ lowhealth, low, health, notimer, bad
 
 # Drugged [^](#perk-list-)
 ```diff
-+ 2.  drugged
+- 21. drugged
 ```
 ### Description
-DESCRIPTION
+Drugs the roller coloring his screen and punching the view.
 
 ### Settings
-	"settings"
-		"interval"		"1.0" // Interval with which overlay color changes
+* `"interval" "1.0"` — Interval with which overlay color changes.
 
 ### Tags
 drugged, abuse, narcotics, drug, drugs, bad
@@ -465,14 +464,13 @@ drugged, abuse, narcotics, drug, drugs, bad
 
 # Blind [^](#perk-list-)
 ```diff
-+ 2.  blind
+- 22. blind
 ```
 ### Description
-DESCRIPTION
+Blinds roller's screen by the specified alpha.
 
 ### Settings
-	"settings"
-		"alpha"			"255" // 0-255: 0 - transparent, 255 - full black
+* `"alpha" "255"` — 0-255, where 0 = transparent, 255 = full black
 
 ### Tags
 blind, blindness, black, screen, bad
@@ -481,14 +479,14 @@ blind, blindness, black, screen, bad
 
 # Strip to Melee [^](#perk-list-)
 ```diff
-+ 2.  striptomelee
+- 23. striptomelee
 ```
 ### Description
-DESCRIPTION
+Removes every roller's weapon except melee.
 
 ### Settings
-	"settings"
-		"fullhealth"	"1" // small bonus
+* `"fullhealth" "0"` — Roller's health stays same.
+* `"fullhealth" "1"` — Roller gets bonus of full health. _(default)_
 
 ### Tags
 striptomelee, strip, weapons, weapon, melee, only, notimer, bad
