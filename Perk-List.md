@@ -63,14 +63,14 @@
 53 | **[PowerPlay](#powerplay-)** | Sets PowerPlay on players
 54 | **[Explosive Arrows](#explosive-arrows-)** | Makes arrows and bolts explode on impact
 55 | _[Incline Problem](#incline-problem-)_ | Makes it difficult to go up inclines
-56 | _[Spring Shoes](#spring-shoes-)_ | DESCRIPTION
-57 | _[Lag](#lag-)_ | DESCRIPTION
-58 | **[Drug Bullets](#drug-bullets-)** | DESCRIPTION
-59 | **[Long Melee](#long-melee-)** | DESCRIPTION
-60 | **[Hat Throw](#hat-throw-)** | DESCRIPTION
-61 | **[Madaras Whistle](#madaras-whistle-)** | DESCRIPTION
-62 | _[Sickness](#sickness-)_ | DESCRIPTION
-63 | _[Wasted Roll](#wasted-roll-)_ | DESCRIPTION
+56 | _[Spring Shoes](#spring-shoes-)_ | Uncontrollable jumping
+57 | _[Lag](#lag-)_ | Must be the busy hour
+58 | **[Drug Bullets](#drug-bullets-)** | Drug enemy with your bullets
+59 | **[Long Melee](#long-melee-)** | Extends melee range
+60 | **[Hat Throw](#hat-throw-)** | Throw hats to damage enemies
+61 | **[Madaras Whistle](#madaras-whistle-)** | Summon an alligator under yourself
+62 | _[Sickness](#sickness-)_ | Violent coughing dealing damage
+63 | _[Wasted Roll](#wasted-roll-)_ | Roll is wasted
 
 # Perk Ideas [^](#contents)
 Here be perk ideas contributed by me and community members.
@@ -82,7 +82,7 @@ _Force Crouch_ | Forces crouch
 _Ice Timebomb_ | Freezes roller and victims upon explosion
 **Proximity Snail** | Slow down nearby enemies
 **Super Jump** | Super jump with no falling damage
-**Health Teleport** | Teleports to random healthkit
+**Health Teleport** | Teleports to random health kit
 **Spawn Teleport** | Teleports to spawn
 _Tracer Bullets_ | Machina bullets on all weapons
 **Melee Backstab** | Backstab on any class
@@ -115,7 +115,7 @@ _Weak Legs_ | Increases fall damage
 + 0. godmode
 ```
 ### Description
-The roller does not take any damage from others and deal damage to themself with a selected rule.
+The roller does not take any damage from others and deal damage to themselves with a selected rule.
 Sparks are floating around the roller to indicate godmode.
 
 ### Settings
