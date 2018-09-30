@@ -180,11 +180,11 @@ increasedspeed, increased, speed, boost, fast, faster, good
 + 4.  flying
 ```
 ### Description
-DESCRIPTION
+Turns on noclip or flying on roller.
 
 ### Settings
-	"settings"
-		"mode"			"1" // 0 - flying, 1 - noclip
+* `"mode" "0"` — Flying.
+* `"mode" "1"` — Noclip. _(default)_
 
 ### Tags
 flying, noclip, noclipping, fly, ghost, good
@@ -196,11 +196,10 @@ flying, noclip, noclipping, fly, ghost, good
 + 5.  lowgravity
 ```
 ### Description
-DESCRIPTION
+Sets roller's gravity to their default.
 
 ### Settings
-	"settings"
-		"multiplier"	"0.25"
+* `"multiplier" "0.25"` — gravity multiplier.
 
 ### Tags
 lowgravity, low, gravity, grav, jump, good
@@ -212,7 +211,10 @@ lowgravity, low, gravity, grav, jump, good
 + 6.  fullubercharge
 ```
 ### Description
-DESCRIPTION
+Gives roller's MediGun infinite Übercharge for the perk's duration.
+
+### Class limits
+Medic
 
 ### No settings
 
@@ -226,11 +228,10 @@ fullubercharge, full, ubercharge, uber, charge, max, maximum, medic, good
 + 7.  invisibility
 ```
 ### Description
-DESCRIPTION
+Turns roller as transparent as specified alpha value.
 
 ### Settings
-	"settings"
-		"alpha"			"0" // 0-255, where 0 - completly invisible, 255 - completly visible
+* `"alpha" "0"` — 0-255, where 0 = completely invisible, 255 = completely visible
 
 ### Tags
 invisibility, cloak, invis, transparent, good
@@ -242,7 +243,10 @@ invisibility, cloak, invis, transparent, good
 + 8.  infinitecloak
 ```
 ### Description
-DESCRIPTION
+Gives the roller infinite Cloak.
+
+### Class limits
+Spy
 
 ### No settings
 
@@ -256,11 +260,11 @@ infinitecloak, inf, infinite, cloak, invis, invisibility, transparent, spy, good
 + 9.  criticals
 ```
 ### Description
-DESCRIPTION
+Gives the roller Crits or MiniCrits.
 
 ### Settings
-	"settings"
-		"full"			"1" //0 - MiniCrits, 1 - FullCrits
+* `"full" "0"` — MiniCrits.
+* `"full" "1"` — FullCrits. _(default)_
 
 ### Tags
 criticals, crit, crits, critical, hit, hits, good
@@ -269,14 +273,14 @@ criticals, crit, crits, critical, hit, hits, good
 
 # Infinite Ammo [^](#perk-list-)
 ```diff
-+ 1.  infiniteammo
++ 10.  infiniteammo
 ```
 ### Description
-DESCRIPTION
+Gives the roller infinite ammo.
 
 ### Settings
-	"settings"
-		"reload"		"0" // 0 - no reload, 1 - still has to reload
+* `"reload" "0"` — No need to reload. _(default)_
+* `"reload" "1"` — Reloading required.
 
 ### Tags
 infiniteammo, inf, infinite, ammo, resupply, reload, good
@@ -285,14 +289,13 @@ infiniteammo, inf, infinite, ammo, resupply, reload, good
 
 # Scary Bullets [^](#perk-list-)
 ```diff
-+ 1.  scarybullets
++ 11.  scarybullets
 ```
 ### Description
-DESCRIPTION
+Roller's attack stuns the victim for specified amount of seconds.
 
 ### Settings
-	"settings"
-		"duration"		"3" // Stun duration
+* `"duration" "3"` — Stun duration.
 
 ### Tags
 scarybullets, scary, bullets, stun, spooky, good
@@ -301,16 +304,15 @@ scarybullets, scary, bullets, stun, spooky, good
 
 # Spawn Sentry [^](#perk-list-)
 ```diff
-+ 1.  spawnsentry
++ 12.  spawnsentry
 ```
 ### Description
-DESCRIPTION
+Roller can spawn a Sentry Gun upon a voice command.
 
 ### Settings
-	"settings"
-		"level"			"2" // sentry level
-		"keep"			"0" // keep sentry after perk's end
-		"amount"		"1" // how many sentries can be placed
+* `"level" "2"` — Sentry level, 0 = minisentry.
+* `"keep" "0"` — Keep sentry after perk's end.
+* `"amount" "1"` — Amount of sentries that can be placed.
 
 ### Tags
 spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, good
@@ -319,14 +321,18 @@ spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, 
 
 # Homing Projectiles [^](#perk-list-)
 ```diff
-+ 1.  homingprojectiles
++ 13.  homingprojectiles
 ```
 ### Description
-DESCRIPTION
+Roller's rockets, flares, arrows, bolts and energy balls are locking onto enemies.
+
+### Class limits
+Soldier, Pyro, Medic and Sniper - only ones which have eligible weapons.
 
 ### Settings
-	"settings"
-		"crits"			"0" // 0 = no Crits, 1 = MiniCrits, 2 = FullCrits
+* `"crits" "0"` — No Crits. _(default)_
+* `"crits" "1"` — MiniCrits.
+* `"crits" "2"` — FullCrits.
 
 ### Tags
 homingprojectiles, crits, crit, criticals, critical, homing, projectile, projectiles, rocket, flare, arrow, rockets, flares, arrows, good
@@ -338,7 +344,10 @@ homingprojectiles, crits, crit, criticals, critical, homing, projectile, project
 + 14.  fullriflecharge
 ```
 ### Description
-DESCRIPTION
+Upon zooming in Sniper Rifles or Bows, the charge meter is filled up instantly.
+
+### Class limits
+Sniper
 
 ### No settings
 
@@ -352,7 +361,7 @@ fullriflecharge, instant, full, maximum, charge, rifle, sniper, good
 + 15.  explode
 ```
 ### Description
-DESCRIPTION
+Fire up the `explode` command on the roller
 
 ### No settings
 
