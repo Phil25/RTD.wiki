@@ -361,7 +361,7 @@ fullriflecharge, instant, full, maximum, charge, rifle, sniper, good
 + 15.  explode
 ```
 ### Description
-Fire up the `explode` command on the roller
+Fire up the `explode` command on the roller.
 
 ### No settings
 
