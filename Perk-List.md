@@ -12,7 +12,7 @@
 3 | **[Increased Speed](#increased-speed-)** | Gives increased speed for a specified amount of time
 4 | **[Flying](#flying-)** | Gives noclip or flying for a specified amount of time
 5 | **[Low Gravity](#low-gravity-)** | Gives low gravity for a specified amount of time
-6 | **[Full Übercharge](#full-ubercharge-)** | Gives infinite ubercharge for a specified amount of time
+6 | **[Full Übercharge](#full-Übercharge-)** | Gives infinite ubercharge for a specified amount of time
 7 | **[Invisibility](#invisibility-)** | Gives invisibility for a specified amount of time
 8 | **[Infinite Cloak](#infinite-cloak-)** | Gives infinite cloak for a specified amount of time
 9 | **[Criticals](#criticals-)** | Gives crits for a specified amount of time
@@ -144,50 +144,15 @@ toxic, gas, smoke, hurt, good
 
 ***
 
-# Godmode [^](#perk-list-)
-```diff
-+ 0.  godmode
-```
-### Description
-DESCRIPTION
-
-### Settings
-	"settings"
-		"mode"			"0" //Self damage? -1 = no, 0 = pushback only (rjumps), 1 = yes
-
-### Tags
-godmode, god, mode, invincible, invulnerable, good
-
-***
-
-# Toxic [^](#perk-list-)
-```diff
-+ 1.  toxic
-```
-### Description
-DESCRIPTION
-
-### Settings
-	"settings"
-		"radius"		"128.0"
-		"interval"		"0.2"
-		"damage"		"20.0"
-
-### Tags
-toxic, gas, smoke, hurt, good
-
-***
-
 # Lucky Sandvich [^](#perk-list-)
 ```diff
 + 2.  luckysandvich
 ```
 ### Description
-DESCRIPTION
+Heals the roller up specified amount of health and guarantees the next attack to be a crit.
 
 ### Settings
-	"settings"
-		"amount"		"1000"
+* `"amount" "1000"` — Amount to heal.
 
 ### Tags
 luckysandvich, lucky, sandvich, sandwich, health, instant, notimer, good
@@ -199,11 +164,10 @@ luckysandvich, lucky, sandvich, sandwich, health, instant, notimer, good
 + 3.  increasedspeed
 ```
 ### Description
-DESCRIPTION
+Increases roller's movement speed by specified multiplier.
 
 ### Settings
-	"settings"
-		"multiplier"	"3"
+* `"multiplier" "3"` — Multiplier to increase the speed by.
 
 ### Tags
 increasedspeed, increased, speed, boost, fast, faster, good
