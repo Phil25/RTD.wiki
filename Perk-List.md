@@ -132,7 +132,7 @@ godmode, god, mode, invincible, invulnerable, good
 + 1. toxic
 ```
 ### Description
-The roller damages enemy players in specified radius, interval and damage
+The roller damages enemy players in specified radius, interval and damage.
 
 ### Settings
 * `"radius" "128.0"` — Toxic cloud radius.
