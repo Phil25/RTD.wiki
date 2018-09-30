@@ -2,6 +2,7 @@
 * [Updating From Before v2.0.0](https://github.com/Phil25/RTD/wiki/updating-from-before-v2.0.0)
 * [Perk List](https://github.com/Phil25/RTD/wiki/perk-list)
 * [Commands](https://github.com/Phil25/RTD/wiki/commands)
+* [Customizing Perks](https://github.com/Phil25/RTD/wiki/customizing-perks)
 * [Changelog](https://github.com/Phil25/RTD/wiki/changelog)
 * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
 	* [Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)
