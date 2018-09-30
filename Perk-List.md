@@ -47,7 +47,8 @@
 37 | _[Strong Gravity](#strong-gravity-)_ | Gives client strong gravity, careful on these steps!
 38 | _[Eye for an Eye](#eye-for-an-eye-)_ | All the damage dealt to others will also be dealt to the attacker
 39 | _[Weakened](#weakened-)_ | Incoming damage is more powerful
-40 | _[Necro Mash](#necro-mash-)_ | Smashes client with the necro hammer, source: https://forums.alliedmods.net/showthread.php?t=263444
+40 | _[Necro Mash](#necro-mash-)_ | Smashes client with the necro hammer, code from [Pelipoika's Necro-mashed!
+](https://forums.alliedmods.net/showthread.php?t=263444)
 41 | **[Extra Ammo](#extra-ammo-)** | Multiplies player's clip and ammunition values by the specified multiplier
 42 | _[Suffocation](#suffocation-)_ | Player cannot breathe in air
 43 | **[Fast Hands](#fast-hands-)** | Increases attack and reload speed
@@ -58,7 +59,7 @@
 48 | _[Fire Timebomb](#fire-timebomb-)_ | Timed bomb which exploades fire
 49 | **[Fire Breath](#fire-breath-)** | Shoots fireballs upon voice command
 50 | _[Strong Recoil](#strong-recoil-)_ | Can't hold your weapon properly while shooting
-51 | _[Cursed](#cursed-)_ | Inverts movement, code borrowed from: https://forums.alliedmods.net/showthread.php?p=2401008
+51 | _[Cursed](#cursed-)_ | Inverts movement, code from [Farbror Godis' Curse](https://forums.alliedmods.net/showthread.php?p=2401008)
 52 | **[Extra Throwables](#extra-throwables-)** | Gives extra throwables for Sandman, Cleaver, Wrap Assasin, Jars and Sandviches
 53 | **[PowerPlay](#powerplay-)** | Sets PowerPlay on players
 54 | **[Explosive Arrows](#explosive-arrows-)** | Makes arrows and bolts explode on impact
