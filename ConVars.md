@@ -7,7 +7,7 @@ Name | Values | Description
 ||
 ||| **Messages**
 **sm_rtd2_log** | 0/1 | Should the plugin's actions be logged.
-**sm_rtd2_chat** | binary | Which chat messages should be shown.
+**sm_rtd2_chat** | binary | Which chat messages should be shown. [How to use](#using-sm_rtd2_chat).
 **sm_rtd2_showtriggers** | 0/1 | Should the chat triggers be shown once they're typed?
 **sm_rtd2_showtime** | 0/1 | Should the duration the perk was applied for be displayed?
 ||
@@ -40,3 +40,16 @@ Name | Values | Description
 ||| **HUD position**
 **sm_rtd2_timerpos_x** | 0.0-1.0 | The X position of the perk HUD timer display. -1.0 to center.
 **sm_rtd2_timerpos_y** | 0.0-1.0 | The Y position of the perk HUD timer display. -1.0 to center.
+
+## Using sm_rtd2_chat
+* 1 — RTD ad at round start,
+* 2 — Perk applications for the roller,
+* 4 — Perk applications for others,
+* 8 — Perk removals for the roller,
+* 16 — Perk removals for others,
+* 32 — Reasons for being unable to roll.
+
+You must add/subtract the values to edit the functionality. For example:
+* `"63"` — enable all messages (1 + 2 + 4 + 8 + 16 + 32),
+* `"0"` — disable all messages,
+* `"46"` — display perk applications to all, removals to the rollers and the reasons for being unable to roll (2 + 4 + 8 + 32).
