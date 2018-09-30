@@ -47,8 +47,7 @@
 37 | _[Strong Gravity](#strong-gravity-)_ | Gives client strong gravity, careful on these steps!
 38 | _[Eye for an Eye](#eye-for-an-eye-)_ | All the damage dealt to others will also be dealt to the attacker
 39 | _[Weakened](#weakened-)_ | Incoming damage is more powerful
-40 | _[Necro Mash](#necro-mash-)_ | Smashes client with the necro hammer, code from [Pelipoika's Necro-mashed!
-](https://forums.alliedmods.net/showthread.php?t=263444)
+40 | _[Necro Mash](#necro-mash-)_ | Smashes client with the necro hammer, code from [Pelipoika's Necro-mashed](https://forums.alliedmods.net/showthread.php?t=263444)
 41 | **[Extra Ammo](#extra-ammo-)** | Multiplies player's clip and ammunition values by the specified multiplier
 42 | _[Suffocation](#suffocation-)_ | Player cannot breathe in air
 43 | **[Fast Hands](#fast-hands-)** | Increases attack and reload speed
