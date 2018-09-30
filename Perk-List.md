@@ -144,4 +144,1012 @@ toxic, gas, smoke, hurt, good
 
 ***
 
+# Godmode [^](#perk-list-)
+```diff
++ 0.  godmode
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"mode"			"0" //Self damage? -1 = no, 0 = pushback only (rjumps), 1 = yes
+
+### Tags
+godmode, god, mode, invincible, invulnerable, good
+
+***
+
+# Toxic [^](#perk-list-)
+```diff
++ 1.  toxic
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"radius"		"128.0"
+		"interval"		"0.2"
+		"damage"		"20.0"
+
+### Tags
+toxic, gas, smoke, hurt, good
+
+***
+
+# Lucky Sandvich [^](#perk-list-)
+```diff
++ 2.  luckysandvich
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"amount"		"1000"
+
+### Tags
+luckysandvich, lucky, sandvich, sandwich, health, instant, notimer, good
+
+***
+
+# Increased Speed [^](#perk-list-)
+```diff
++ 3.  increasedspeed
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"3"
+
+### Tags
+increasedspeed, increased, speed, boost, fast, faster, good
+
+***
+
+# Flying [^](#perk-list-)
+```diff
++ 4.  flying
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"mode"			"1" // 0 - flying, 1 - noclip
+
+### Tags
+flying, noclip, noclipping, fly, ghost, good
+
+***
+
+# Low Gravity [^](#perk-list-)
+```diff
++ 5.  lowgravity
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"0.25"
+
+### Tags
+lowgravity, low, gravity, grav, jump, good
+
+***
+
+# Full Übercharge [^](#perk-list-)
+```diff
++ 6.  fullubercharge
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+fullubercharge, full, ubercharge, uber, charge, max, maximum, medic, good
+
+***
+
+# Invisibility [^](#perk-list-)
+```diff
++ 7.  invisibility
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"alpha"			"0" // 0-255, where 0 - completly invisible, 255 - completly visible
+
+### Tags
+invisibility, cloak, invis, transparent, good
+
+***
+
+# Infinite Cloak [^](#perk-list-)
+```diff
++ 8.  infinitecloak
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+infinitecloak, inf, infinite, cloak, invis, invisibility, transparent, spy, good
+
+***
+
+# Criticals [^](#perk-list-)
+```diff
++ 9.  criticals
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"full"			"1" //0 - MiniCrits, 1 - FullCrits
+
+### Tags
+criticals, crit, crits, critical, hit, hits, good
+
+***
+
+# Infinite Ammo [^](#perk-list-)
+```diff
++ 1.  infiniteammo
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"reload"		"0" // 0 - no reload, 1 - still has to reload
+
+### Tags
+infiniteammo, inf, infinite, ammo, resupply, reload, good
+
+***
+
+# Scary Bullets [^](#perk-list-)
+```diff
++ 1.  scarybullets
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"duration"		"3" // Stun duration
+
+### Tags
+scarybullets, scary, bullets, stun, spooky, good
+
+***
+
+# Spawn Sentry [^](#perk-list-)
+```diff
++ 1.  spawnsentry
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"level"			"2" // sentry level
+		"keep"			"0" // keep sentry after perk's end
+		"amount"		"1" // how many sentries can be placed
+
+### Tags
+spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, good
+
+***
+
+# Homing Projectiles [^](#perk-list-)
+```diff
++ 1.  homingprojectiles
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"crits"			"0" // 0 = no Crits, 1 = MiniCrits, 2 = FullCrits
+
+### Tags
+homingprojectiles, crits, crit, criticals, critical, homing, projectile, projectiles, rocket, flare, arrow, rockets, flares, arrows, good
+
+***
+
+# Full Rifle Charge [^](#perk-list-)
+```diff
++ 14.  fullriflecharge
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+fullriflecharge, instant, full, maximum, charge, rifle, sniper, good
+
+***
+
 # Explode [^](#perk-list-)
+```diff
++ 15.  explode
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+explode, blow, up, blowup, death, die, notimer, bad
+
+***
+
+# Snail [^](#perk-list-)
+```diff
++ 1.  snail
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"0.4"
+
+### Tags
+snail, slow, slower, slowly, walk, bad
+
+***
+
+# Frozen [^](#perk-list-)
+```diff
++ 17.  frozen
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+frozen, freeze, cold, ice, statue, stop, hold, bad
+
+***
+
+# Timebomb [^](#perk-list-)
+```diff
++ 1.  timebomb
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"radius"		"512.0"
+		"damage"		"270.0"
+
+### Tags
+timebomb, time, bomb, explode, death, die, notimer, bad
+
+***
+
+# Ignition [^](#perk-list-)
+```diff
++ 19.  ignition
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+ignition, spontaneous, combustion, fire, ignite, burn, burning, notimer, bad
+
+***
+
+# Low Health [^](#perk-list-)
+```diff
++ 2.  lowhealth
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"health"		"7"
+
+### Tags
+lowhealth, low, health, notimer, bad
+
+***
+
+# Drugged [^](#perk-list-)
+```diff
++ 2.  drugged
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"interval"		"1.0" // Interval with which overlay color changes
+
+### Tags
+drugged, abuse, narcotics, drug, drugs, bad
+
+***
+
+# Blind [^](#perk-list-)
+```diff
++ 2.  blind
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"alpha"			"255" // 0-255: 0 - transparent, 255 - full black
+
+### Tags
+blind, blindness, black, screen, bad
+
+***
+
+# Strip to Melee [^](#perk-list-)
+```diff
++ 2.  striptomelee
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"fullhealth"	"1" // small bonus
+
+### Tags
+striptomelee, strip, weapons, weapon, melee, only, notimer, bad
+
+***
+
+# Beacon [^](#perk-list-)
+```diff
++ 2.  beacon
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"interval"		"0.5"
+		"radius"		"375.0" // no less than 10.0
+
+### Tags
+beacon, look, beep, blip, position, bad
+
+***
+
+# Forced Taunt [^](#perk-list-)
+```diff
++ 2.  forcedtaunt
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"interval"		"1.0" // after previous taunt's end
+
+### Tags
+forcedtaunt, force, forced, taunt, bad
+
+***
+
+# Monochromia [^](#perk-list-)
+```diff
++ 26.  monochromia
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+monochromia, black, white, nostalgia, monochromic, gray, screen, bad
+
+***
+
+# Earthquake [^](#perk-list-)
+```diff
++ 2.  earthquake
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"amplitude"		"25.0"
+		"frequency"		"25.0"
+
+### Tags
+earthquake, earth, quake, shake, ground, screen, bad
+
+***
+
+# Funny Feeling [^](#perk-list-)
+```diff
++ 2.  funnyfeeling
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"fov"			"160"
+
+### Tags
+funnyfeeling, funny, feeling, cow, moo, high, fov, screen, bad
+
+***
+
+# Bad Sauce [^](#perk-list-)
+```diff
++ 2.  badsauce
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"milk"			"0" // duration: -1 - disable, 0 - perk's duration, x - custom
+		"jarate"		"0" // as above
+		"bleed"			"5.0" // so below (I mean as above still)
+
+### Tags
+badsauce, hurt, mad, milk, bleed, piss, jarate, crits, mini, mincrits, sauce, bad
+
+***
+
+# Spawn Dispenser [^](#perk-list-)
+```diff
++ 3.  spawndispenser
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"level"			"3" // same stuff as Spawn Sentry here
+		"keep"			"1"
+		"amount"		"1"
+
+### Tags
+spawndispenser, instant, spawn, dispenser, health, heal, voice, voicecommand, command, good
+
+***
+
+# Infinite Double Jump [^](#perk-list-)
+```diff
++ 31.  infinitejump
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+infinitejump, infinitedoublejump, infinitejumps, infinitedoublejumps, inf, infinite, double, jumps, jump, scout, good
+
+***
+
+# Powerful Hits [^](#perk-list-)
+```diff
++ 3.  powerfulhits
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"3.0"
+
+### Tags
+powerfulhits, powerfulhit, power, powerful, hits, hit, damage, good
+
+***
+
+# Big Head [^](#perk-list-)
+```diff
++ 3.  bighead
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"scale"			"2.5"
+
+### Tags
+bighead, large, big, head, resize, bad
+
+***
+
+# Tiny Mann [^](#perk-list-)
+```diff
++ 3.  tinymann
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"scale"			"0.15"
+
+### Tags
+tinymann, tinyman, tiny, man, player, mann, resize, good
+
+***
+
+# Firework [^](#perk-list-)
+```diff
++ 3.  firework
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"force"			"4096" // Force to lauch player with
+
+### Tags
+firework, blow, blowup, up, fire, work, launch, explode, explosion, notimer, bad
+
+***
+
+# Deadly Voice [^](#perk-list-)
+```diff
++ 3.  deadlyvoice
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"rate"			"0.8"
+		"range"			"196.0"
+		"damage"		"72.0"
+
+### Tags
+deadly, voice, voicecommand, command, scream, shout, impact, damage, good
+
+***
+
+# Strong Gravity [^](#perk-list-)
+```diff
++ 3.  stronggravity
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"4"
+
+### Tags
+stronggravity, highgravity, high, strong, gravity, grav, jump, bad
+
+***
+
+# Eye for an Eye [^](#perk-list-)
+```diff
++ 38.  eyeforaneye
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+eyeforaneye, mirror, eye, for, an, reflect, damage, hit, bad
+
+***
+
+# Weakened [^](#perk-list-)
+```diff
++ 3.  weakened
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"2.5"
+
+### Tags
+weakened, weak, week, incoming, damage, hit, bad
+
+***
+
+# Necro Mash [^](#perk-list-)
+```diff
++ 40.  necromash
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+necromash, necro, mash, smash, merasmus, halloween, event, explode, notimer, bad
+
+***
+
+# Extra Ammo [^](#perk-list-)
+```diff
++ 4.  extraammo
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"5.0"
+
+### Tags
+extraammo, extra, ammo, ammunition, clip, capacity, notimer, good
+
+***
+
+# Suffocation [^](#perk-list-)
+```diff
++ 4.  suffocation
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"delay"			"12.0" // seconds before suffocation kicks in
+		"rate"			"1.0"
+		"damage"		"5"
+
+### Tags
+suffocation, drown, drowning, suffocate, breathing, breath, loss, lack, air, bad
+
+***
+
+# Fast Hands [^](#perk-list-)
+```diff
++ 4.  fasthands
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"attack"		"2.0" // multiplier for attack
+		"reload"		"2.0" // multiplier for reload
+
+### Tags
+fasthands, reload, attack, increase, speed, rate, fast, hands, good
+
+***
+
+# Outline [^](#perk-list-)
+```diff
++ 44.  outline
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+outline, out, line, wall, walls, hack, visible, bad
+
+***
+
+# Vital [^](#perk-list-)
+```diff
++ 4.  vital
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"health"		"300" // How much more health should the player have
+
+### Tags
+vital, increase, more, maximum, max, health, heal, life, good
+
+***
+
+# No Gravity [^](#perk-list-)
+```diff
++ 46.  nogravity
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+nogravity, no, gravity, disable, bad
+
+***
+
+# Team Criticals [^](#perk-list-)
+```diff
++ 4.  teamcriticals
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"range"			"270"
+		"crits"			"1" // 1 - full crits, 0 mini crits
+
+### Tags
+teamcriticals, team, criticals, crits, crit, critical, hit, hits, teammate, tammates, good
+
+***
+
+# Fire Timebomb [^](#perk-list-)
+```diff
++ 4.  firetimebomb
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"radius"		"512.0"
+
+### Tags
+firetimebomb, fire, time, bomb, explode, death, die, notimer, bad
+
+***
+
+# Fire Breath [^](#perk-list-)
+```diff
++ 4.  firebreath
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"rate"			"2.0"
+		"crit"			"0.05" // chance for a crit
+
+### Tags
+firebreath, fire, breath, breathe, ball, fireball, voice, voicecommand, command, shout, impact, damage, good
+
+***
+
+# Strong Recoil [^](#perk-list-)
+```diff
++ 50.  strongrecoil
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+strongrecoil, strong, recoil, weapon, shoot, shooting, hold, holding, bad
+
+***
+
+# Cursed [^](#perk-list-)
+```diff
++ 51.  cursed
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+cursed, curse, inv, invert, inverts, movement, walking, backwards, bad
+
+***
+
+# Extra Throwables [^](#perk-list-)
+```diff
++ 5.  extrathrowables
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"amount"		"20"
+
+### Tags
+extrathrowables, extra, throwables, sandman, cleaver, wrap, assassin, jar, sandvich, steak, scout, heavy, sniper, good
+
+***
+
+# PowerPlay [^](#perk-list-)
+```diff
++ 53.  powerplay
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+powerplay, power, play, ubercharge, uber, charge, valve, good
+
+***
+
+# Explosive Arrows [^](#perk-list-)
+```diff
++ 5.  explosivearrows
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"damage"		"100"
+		"radius"		"80"
+		"force"			"100"
+
+### Tags
+explosivearrows, explosive, arrow, arrows, bolt, bolts, impact, expload, explosion, huntsman, medic, sniper, good
+
+***
+
+# Incline Problem [^](#perk-list-)
+```diff
++ 55.  inclineproblem
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+inclineproblem, incline, slope, problem, stair, stairs, climbing, step, steps, bad
+
+***
+
+# Spring Shoes [^](#perk-list-)
+```diff
++ 56.  springshoes
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+springshoes, spring, shoes, jump, jumping, bounce, bouncing, hop, hopping, bad
+
+***
+
+# Lag [^](#perk-list-)
+```diff
++ 57.  lag
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+lag, lagging, internet, bad
+
+***
+
+# Drug Bullets [^](#perk-list-)
+```diff
++ 58.  drugbullets
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+drugbullets, drug, bullets, good
+
+***
+
+# Long Melee [^](#perk-list-)
+```diff
++ 5.  longmelee
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"multiplier"	"10"
+
+### Tags
+longmelee, long, melee, range, reach, good
+
+***
+
+# Hat Throw [^](#perk-list-)
+```diff
++ 6.  hatthrow
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"rate"			"2.0"
+		"speed"			"1100" // 1100 - rocket's speed
+		"damage"		"150"
+
+### Tags
+hatthrow, hat, throw, gibus, ghastly, cosmetic, good
+
+***
+
+# Madaras Whistle [^](#perk-list-)
+```diff
++ 6.  madaraswhistle
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"rate"			"2.0"
+		"delay"			"1.0" // delay before the attack
+		"range"			"100"
+		"damage"		"150" // int
+
+### Tags
+madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, bloodborne, good
+
+***
+
+# Sickness [^](#perk-list-)
+```diff
++ 6.  sickness
+```
+### Description
+DESCRIPTION
+
+### Settings
+	"settings"
+		"mindamage"		"5" // damage is randomized (mindamage, maxdamage)
+		"maxdamage"		"10"
+
+### Tags
+sickness, sick, cough, coughing, bad
+
+***
+
+# Wasted Roll [^](#perk-list-)
+```diff
++ 63.  wastedroll
+```
+### Description
+DESCRIPTION
+
+### No settings
+
+### Tags
+
+***
+wastedroll, waste, wasted, roll, noeffect, nothing, notimer, bad
