@@ -79,6 +79,7 @@ Here be perk ideas contributed by me and community members.
 
 Name | Description
 -|-
+**Mercs Die Twice** | Revive yourself on death
 **Reward on Kill** | Drops a healthkit on kill
 _Force Crouch_ | Forces crouch
 _Ice Timebomb_ | Freezes roller and victims upon explosion
