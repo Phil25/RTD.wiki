@@ -31,7 +31,7 @@
 	* Defining a setting of incorrect name does not yeild an error.
 		* Make sure you typed them in correctly.
 
-* `"class"` field is parsed differently.
+* `"class"` field is parsed differently, what you currently have should work.
 	* Doesn't count any other characters than digits.
 		* `"1, 2, 5, 8"` is the same as `"12 5 a8"`, or `"1258"`.
 		* `"1258"` means Scout, Soldier, Heavy and Medic.
@@ -62,7 +62,7 @@
 * `settings` is now a subsection per each perk. Check how it's handled in the default config to deal with it.
 * `class` is parsed more loosely but what you currently have should work.
 * `tags` are now separated by comma, not a vertical line.
-* Timebomb & Fire Timebomb are now timed perks instead of instant ones. Their time property manages the legacy ticks setting.
+* **Timebomb** & **Fire Timebomb** are now timed perks instead of instant ones. Their time property manages the legacy ticks setting.
 
 # Examples [^](#contents)
 ### Setting Flying's mode to 0 [^](#contents)
