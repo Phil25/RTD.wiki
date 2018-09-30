@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date
 -|-
-[2.0.0](#200-) | In pre-release
+[2.0.0](#200-) | 30 Sep 2018
 -|-
 [1.02](#102-) | 5 May 2016
 [1.01](#101-) | 27 Apr 2016
@@ -23,7 +23,7 @@ Version | Release Date
 ***
 
 # 2.0.0 [^](#contents)
-> ### Pre-release
+> ### 30 Sep 2018
 * **Requires SourceMod 1.9 or above**.
 	* View latest stable snapshots [here](http://www.sourcemod.net/downloads.php?branch=stable).
 * Major rework of the internals:
