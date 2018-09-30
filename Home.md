@@ -1,6 +1,7 @@
-> # DOWNLOAD [⤓]
+> # [DOWNLOAD [⤓]](https://github.com/Phil25/RTD/releases/latest)
 > * [[Updating from before v2.0.0|Updating-from-before-v2.0.0]]
 > * [Thread](https://forums.alliedmods.net/showthread.php?t=278579)
+> * [[Perk List|Perk-List]]
 > * [[Changelog|Changelog]]
 > * [[API Documentation|api-documentation]]
 
