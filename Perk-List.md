@@ -110,18 +110,37 @@ _Weak Legs_ | Increases fall damage
 ***
 
 # Godmode [^](#perk-list-)
-> ### 0. godmode
+```diff
++ 0. godmode
+```
 ### Description
 The roller does not take any damage from others and deal damage to themself with a selected rule.
 Sparks are floating around the roller to indicate godmode.
 
 ### Settings
 * `"mode" "-1"` — No self damage.
-* `"mode" "0"` — No self damage, but keep pushback for explosive jumping.
+* `"mode" "0"` — No self damage, but keep pushback for explosive jumping. _(default)_
 * `"mode" "1"` — Deal self damage normally.
 
 ### Tags
 godmode, god, mode, invincible, invulnerable, good
+
+***
+
+# Toxic [^](#perk-list-)
+```diff
++ 1. toxic
+```
+### Description
+The roller damages enemy players in specified radius, interval and damage
+
+### Settings
+* `"radius" "128.0"` — Toxic cloud radius.
+* `"interval" "0.2"` — Interval in seconds damaging occurs.
+* `"damage" "20.0"` — Amount of damage dealt.
+
+### Tags
+toxic, gas, smoke, hurt, good
 
 ***
 
