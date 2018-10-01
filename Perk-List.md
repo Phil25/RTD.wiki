@@ -498,15 +498,14 @@ striptomelee, strip, weapons, weapon, melee, only, notimer, bad
 
 # Beacon [^](#perk-list-)
 ```diff
-+ 2.  beacon
+- 24.  beacon
 ```
 ### Description
-DESCRIPTION
+Fire a circular beam with a sound from roller's location every interval, with a specified range.
 
 ### Settings
-	"settings"
-		"interval"		"0.5"
-		"radius"		"375.0" // no less than 10.0
+* `"interval" "0.5"` — Fire interval in seconds.
+* `"radius" "375.0"` — Radius, no less than 10.0.
 
 ### Tags
 beacon, look, beep, blip, position, bad
@@ -515,14 +514,14 @@ beacon, look, beep, blip, position, bad
 
 # Forced Taunt [^](#perk-list-)
 ```diff
-+ 2.  forcedtaunt
+- 25.  forcedtaunt
 ```
 ### Description
-DESCRIPTION
+Forces the roller to taunt with held item every interval.
+If roller is in air, they will taunt immediately after landing, unless the perk has ended.
 
 ### Settings
-	"settings"
-		"interval"		"1.0" // after previous taunt's end
+* `"interval" "1.0"` — Interval to taunt in seconds, after that last taunt's end.
 
 ### Tags
 forcedtaunt, force, forced, taunt, bad
@@ -531,10 +530,10 @@ forcedtaunt, force, forced, taunt, bad
 
 # Monochromia [^](#perk-list-)
 ```diff
-+ 26.  monochromia
+- 26.  monochromia
 ```
 ### Description
-DESCRIPTION
+Makes roller's vision black and white.
 
 ### No settings
 
@@ -545,15 +544,14 @@ monochromia, black, white, nostalgia, monochromic, gray, screen, bad
 
 # Earthquake [^](#perk-list-)
 ```diff
-+ 2.  earthquake
+- 27.  earthquake
 ```
 ### Description
-DESCRIPTION
+Shakes roller's screen with specified amplitude and frequency.
 
 ### Settings
-	"settings"
-		"amplitude"		"25.0"
-		"frequency"		"25.0"
+* `"amplitude" "25.0"` — Shake amplitude.
+* `"frequency" "25.0"` — Shake frequency.
 
 ### Tags
 earthquake, earth, quake, shake, ground, screen, bad
@@ -562,14 +560,13 @@ earthquake, earth, quake, shake, ground, screen, bad
 
 # Funny Feeling [^](#perk-list-)
 ```diff
-+ 2.  funnyfeeling
+- 28.  funnyfeeling
 ```
 ### Description
-DESCRIPTION
+Sets roller's field of view to the specified value.
 
 ### Settings
-	"settings"
-		"fov"			"160"
+* `"fov" "160"` — New FOV value.
 
 ### Tags
 funnyfeeling, funny, feeling, cow, moo, high, fov, screen, bad
@@ -578,16 +575,15 @@ funnyfeeling, funny, feeling, cow, moo, high, fov, screen, bad
 
 # Bad Sauce [^](#perk-list-)
 ```diff
-+ 2.  badsauce
+- 29.  badsauce
 ```
 ### Description
-DESCRIPTION
+Applies Milked, Jarated and Bleed effects to the roller for specified times.
 
 ### Settings
-	"settings"
-		"milk"			"0" // duration: -1 - disable, 0 - perk's duration, x - custom
-		"jarate"		"0" // as above
-		"bleed"			"5.0" // so below (I mean as above still)
+* `"milk" "0"` — duration: -1 - disable, 0 - perk's duration, x - custom
+* `"jarate" "0"` — as above
+* `"bleed" "5.0"` — so below (I mean as above still)
 
 ### Tags
 badsauce, hurt, mad, milk, bleed, piss, jarate, crits, mini, mincrits, sauce, bad
@@ -596,16 +592,15 @@ badsauce, hurt, mad, milk, bleed, piss, jarate, crits, mini, mincrits, sauce, ba
 
 # Spawn Dispenser [^](#perk-list-)
 ```diff
-+ 3.  spawndispenser
++ 30.  spawndispenser
 ```
 ### Description
-DESCRIPTION
+Spawns a friendly dispenser at roller's crosshair upon a voice command.
 
 ### Settings
-	"settings"
-		"level"			"3" // same stuff as Spawn Sentry here
-		"keep"			"1"
-		"amount"		"1"
+* `"level" "3" — same stuff as Spawn Sentry here
+* `"keep" "1"`
+* `"amount" "1"`
 
 ### Tags
 spawndispenser, instant, spawn, dispenser, health, heal, voice, voicecommand, command, good
