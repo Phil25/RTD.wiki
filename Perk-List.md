@@ -844,10 +844,10 @@ vital, increase, more, maximum, max, health, heal, life, good
 
 # No Gravity [^](#perk-list-)
 ```diff
-+ 46.  nogravity
+- 46.  nogravity
 ```
 ### Description
-DESCRIPTION
+Sets roller's gravity to a very small amount.
 
 ### No settings
 
@@ -858,15 +858,16 @@ nogravity, no, gravity, disable, bad
 
 # Team Criticals [^](#perk-list-)
 ```diff
-+ 4.  teamcriticals
++ 47.  teamcriticals
 ```
 ### Description
-DESCRIPTION
+Grants roller and his nearby teammates in the specified range Criticals.
+Cloaked and/or disguised spies are unaffected.
 
 ### Settings
-	"settings"
-		"range"			"270"
-		"crits"			"1" // 1 - full crits, 0 mini crits
+* `"range" "270"` — Effect's range.
+* `"crits" "0" — MiniCrits.
+* `"crits" "1" — Crits. _(default)_
 
 ### Tags
 teamcriticals, team, criticals, crits, crit, critical, hit, hits, teammate, tammates, good
@@ -875,14 +876,16 @@ teamcriticals, team, criticals, crits, crit, critical, hit, hits, teammate, tamm
 
 # Fire Timebomb [^](#perk-list-)
 ```diff
-+ 4.  firetimebomb
+- 48.  firetimebomb
 ```
 ### Description
-DESCRIPTION
+Turns roller's head into a ticking bomb and explodes when the perk ends. The explosion ignites players in specified radius dealing specified amount of damage.
+
+### Time
+Defaults to **10**, specifies the amount of ticks before the bomb goes off.
 
 ### Settings
-	"settings"
-		"radius"		"512.0"
+* `"radius" "512.0"` — Explosion radius.
 
 ### Tags
 firetimebomb, fire, time, bomb, explode, death, die, notimer, bad
@@ -891,15 +894,14 @@ firetimebomb, fire, time, bomb, explode, death, die, notimer, bad
 
 # Fire Breath [^](#perk-list-)
 ```diff
-+ 4.  firebreath
++ 49.  firebreath
 ```
 ### Description
-DESCRIPTION
+Roller shoots Halloween's fireballs upon voice commands with specified rate of fire.
 
 ### Settings
-	"settings"
-		"rate"			"2.0"
-		"crit"			"0.05" // chance for a crit
+* `"rate" "2.0" — Rate of fire.
+* `"crit" "0.05" — 0.0-1.0, chance for a critical fireball.
 
 ### Tags
 firebreath, fire, breath, breathe, ball, fireball, voice, voicecommand, command, shout, impact, damage, good
@@ -908,10 +910,10 @@ firebreath, fire, breath, breathe, ball, fireball, voice, voicecommand, command,
 
 # Strong Recoil [^](#perk-list-)
 ```diff
-+ 50.  strongrecoil
+- 50.  strongrecoil
 ```
 ### Description
-DESCRIPTION
+Makes it difficult for the roller to aim while firing a weapon.
 
 ### No settings
 
@@ -922,10 +924,11 @@ strongrecoil, strong, recoil, weapon, shoot, shooting, hold, holding, bad
 
 # Cursed [^](#perk-list-)
 ```diff
-+ 51.  cursed
+- 51.  cursed
 ```
 ### Description
-DESCRIPTION
+Inverts roller's movement.
+Functionality taken from [Curse by Farbror Godis](https://forums.alliedmods.net/showthread.php?p=2402076).
 
 ### No settings
 
@@ -936,14 +939,13 @@ cursed, curse, inv, invert, inverts, movement, walking, backwards, bad
 
 # Extra Throwables [^](#perk-list-)
 ```diff
-+ 5.  extrathrowables
++ 52.  extrathrowables
 ```
 ### Description
-DESCRIPTION
+Gives the specified amount of Sandman balls, Wrap Assassin balls, Flying Guillotines, Jarates or Sandviches.
 
 ### Settings
-	"settings"
-		"amount"		"20"
+* `"amount" "20"` — Amount of the item that should be given.
 
 ### Tags
 extrathrowables, extra, throwables, sandman, cleaver, wrap, assassin, jar, sandvich, steak, scout, heavy, sniper, good
@@ -955,7 +957,7 @@ extrathrowables, extra, throwables, sandman, cleaver, wrap, assassin, jar, sandv
 + 53.  powerplay
 ```
 ### Description
-DESCRIPTION
+Sets PowerPlay on the roller.
 
 ### No settings
 
@@ -966,16 +968,19 @@ powerplay, power, play, ubercharge, uber, charge, valve, good
 
 # Explosive Arrows [^](#perk-list-)
 ```diff
-+ 5.  explosivearrows
++ 54.  explosivearrows
 ```
 ### Description
-DESCRIPTION
+Makes roller's arrows and crossbow bolts explode upon impact.
+Explosions deal specified amount of damage, with radius and force.
+
+### Class limit
+Medic, Sniper
 
 ### Settings
-	"settings"
-		"damage"		"100"
-		"radius"		"80"
-		"force"			"100"
+* `"damage" "100"` — Explosion damage.
+* `"radius" "80"` — Explosion radius.
+* `"force" "100"` — Explosion force.
 
 ### Tags
 explosivearrows, explosive, arrow, arrows, bolt, bolts, impact, expload, explosion, huntsman, medic, sniper, good
@@ -984,10 +989,10 @@ explosivearrows, explosive, arrow, arrows, bolt, bolts, impact, expload, explosi
 
 # Incline Problem [^](#perk-list-)
 ```diff
-+ 55.  inclineproblem
+- 55.  inclineproblem
 ```
 ### Description
-DESCRIPTION
+Makes it difficult for the roller to go up inclines such as stairs or hills.
 
 ### No settings
 
@@ -998,10 +1003,10 @@ inclineproblem, incline, slope, problem, stair, stairs, climbing, step, steps, b
 
 # Spring Shoes [^](#perk-list-)
 ```diff
-+ 56.  springshoes
+- 56.  springshoes
 ```
 ### Description
-DESCRIPTION
+Causes the roller to uncontrollably jump in the air. Blocks manual jumping including double jump.
 
 ### No settings
 
@@ -1015,7 +1020,7 @@ springshoes, spring, shoes, jump, jumping, bounce, bouncing, hop, hopping, bad
 + 57.  lag
 ```
 ### Description
-DESCRIPTION
+Artificially lags the roller by teleporting them back every now and then.
 
 ### No settings
 
@@ -1029,7 +1034,7 @@ lag, lagging, internet, bad
 + 58.  drugbullets
 ```
 ### Description
-DESCRIPTION
+Roller's ranged damage additionally drugs the enemy by coloring their screen and punching their view.
 
 ### No settings
 
@@ -1040,14 +1045,13 @@ drugbullets, drug, bullets, good
 
 # Long Melee [^](#perk-list-)
 ```diff
-+ 5.  longmelee
++ 59.  longmelee
 ```
 ### Description
-DESCRIPTION
+Extends roller's melee range using TF2Attributes by the specified multiplier.
 
 ### Settings
-	"settings"
-		"multiplier"	"10"
+* `"multiplier" "10"` — Multiply the melee range by this amount.
 
 ### Tags
 longmelee, long, melee, range, reach, good
@@ -1056,16 +1060,15 @@ longmelee, long, melee, range, reach, good
 
 # Hat Throw [^](#perk-list-)
 ```diff
-+ 6.  hatthrow
++ 60.  hatthrow
 ```
 ### Description
-DESCRIPTION
+Toss a gibus upon a voice command with specified rate of fire. The hat flies straight forward with specified speed, dealing specified damage.
 
 ### Settings
-	"settings"
-		"rate"			"2.0"
-		"speed"			"1100" // 1100 - rocket's speed
-		"damage"		"150"
+* `"rate" "2.0"` — Rate of fire.
+* `"speed" "1100"` — Hat's speed (1100 = rocket's speed).
+* `"damage" "150"` — Hat's damage.
 
 ### Tags
 hatthrow, hat, throw, gibus, ghastly, cosmetic, good
@@ -1074,17 +1077,16 @@ hatthrow, hat, throw, gibus, ghastly, cosmetic, good
 
 # Madaras Whistle [^](#perk-list-)
 ```diff
-+ 6.  madaraswhistle
++ 61.  madaraswhistle
 ```
 ### Description
-DESCRIPTION
+Using voice commands, blow a whistle to summon an alligator underneath yourself within the specified delay. The summon deals damage to the roller and enemies if in the way. The roller should try to bait the enemies in the summon area stepping out of the way themselves, as demonstrated [here](https://youtu.be/ASo11Yx6yEc?t=1m32s).
 
 ### Settings
-	"settings"
-		"rate"			"2.0"
-		"delay"			"1.0" // delay before the attack
-		"range"			"100"
-		"damage"		"150" // int
+* `"rate" "2.0"` — Rate at which the whistle can be blown.
+* `"delay" "1.0"` — Delay before the alligator attack.
+* `"range" "100"` — Area of effect of the attack.
+* `"damage" "150"` — Damage being dealt to both enemies and the summoner.
 
 ### Tags
 madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, bloodborne, good
@@ -1093,15 +1095,14 @@ madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, blo
 
 # Sickness [^](#perk-list-)
 ```diff
-+ 6.  sickness
+- 62.  sickness
 ```
 ### Description
-DESCRIPTION
+Every random delay the roller coughs twice, dealing random damage to themselves between the specified minimal and maximal values.
 
 ### Settings
-	"settings"
-		"mindamage"		"5" // damage is randomized (mindamage, maxdamage)
-		"maxdamage"		"10"
+* `"mindamage" "5"` — Minimal amount of damage dealt each cough.
+* `"maxdamage" "10"` — Maximal amount of damage dealt each cough.
 
 ### Tags
 sickness, sick, cough, coughing, bad
@@ -1110,14 +1111,12 @@ sickness, sick, cough, coughing, bad
 
 # Wasted Roll [^](#perk-list-)
 ```diff
-+ 63.  wastedroll
+- 63.  wastedroll
 ```
 ### Description
-DESCRIPTION
+Wastes a roll. Does literally nothing.
 
 ### No settings
 
 ### Tags
-
-***
 wastedroll, waste, wasted, roll, noeffect, nothing, notimer, bad
