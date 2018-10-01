@@ -1,5 +1,3 @@
-> # This perk list is still WIP. Some things may be incomplete and/or prone to change.
-
 # Contents
 * [Default Config](https://github.com/Phil25/RTD/blob/master/configs/rtd2_perks.default.cfg)
 * [Perk List](#perk-list-)
