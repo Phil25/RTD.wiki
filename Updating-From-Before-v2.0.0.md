@@ -1,6 +1,8 @@
 > # You may skip this if you're not customizing perks in any way.
 > ### Your custom perk config might not be compatible with version 2.0.0 and above. Please review the below configuration changes and update what's necessary. If you have any questions or problems, go ahead and ask on the [AlliedModders thread](https://forums.alliedmods.net/showthread.php?t=278579).
 
+> **Before addressing the config**; Version 2.0.0 requires SourceMod 1.9 or higher. [View latest snapshots](http://www.sourcemod.net/downloads.php?branch=stable).
+
 # Contents
 * [Configuration Changelist](#configuration-changelist-)
 * [TL;DR](#tldr-)
