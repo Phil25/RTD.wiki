@@ -77,6 +77,7 @@ Here be perk ideas contributed by me and community members.
 
 Name | Description
 -|-
+**Ghostify** | Turn into a ghost
 **Mercs Die Twice** | Revive yourself on death
 **Reward on Kill** | Drops a healthkit on kill
 _Force Crouch_ | Forces crouch
