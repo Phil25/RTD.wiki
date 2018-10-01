@@ -5,13 +5,48 @@ Perk values are all set in **rtd2_perks.default.cfg**. However, to counter the r
 Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_perks.default.cfg** at the same position. View examples down below.
 
 # Contents
+* [Custom Config Template](#custom-config-template-)
 * [Config File Breakdown](#config-file-breakdown-)
 * [Config File Detailed Breakdown](#config-file-detailed-breakdown-)
-* [Custom Config Template](#custom-config-template-)
 * [Examples](#examples-)
 	* [Set Noclip to be flying only](#set-noclip-to-be-flying-only-)
 	* [Override Spawn Sentry settings and set its custom time](#override-spawn-sentry-settings-and-set-its-custom-time-)
 	* [Do both of the above](#do-both-of-the-above-)
+
+# Custom Config Template [^](#contents)
+```c++
+//Usage:
+//
+//"#"					// Perk's individual index for clearer identification. But can be anything.
+//{
+//	"name"		"Perk Name"	// The name that appears in chat or searchup.
+//	"good"		"1/0"		// Is the perk good? 1 and over - yes; 0 and below - no.
+//	"sound"		"sound_path"	// The path to the sound which is played on a client who rolls that perk.
+//	"token"		"perkname"	// Name with no caps, special symbols or spaces.
+//	"time"		"-1, 0, n"	// Custom time for the perk, set to -1 if it's not on timer, 0 if cvar standard, anything >0 is custom time
+//	"class"		"X"		// Limit to class(es): "0" -> all-class; "1"-"9" -> Scout to Spy respectively; "1,4,8" -> Scout, Demoman or Sniper. Repeats or numbers higher than 9 are not counted.
+//	"weapons"	"X,Y,Z,..."	// Limit to weapon classes. Roller's weapons' classes must CONTAIN X, Y or Z for the perk to be applied (not EQUAL). For an example, see Homing Projectiles(13).
+//	"settings"			// An optional value used for certain behavior in some perks. This MUST NOT exist when a perk doesn't have custom options.
+//	{
+//		"option1"	"value1"
+//		"..."		"..."
+//	}
+//	"tags"		"tag1, tag2"	// Tags used to find this perk via sm_rtds (perk searchup), separated by a comma.
+//	"call"		"Function_Name"	// Internal function's name to use when the perk is called
+//}
+
+//********** NOTE *********
+// This config will override any value at the same position in rtd2_perks.default.cfg
+//*************************
+
+// Edit the below by adding new sections. Basically, replicating rtd2_perks.default.cfg
+"Effects"
+{
+
+
+
+}
+```
 
 # Config File Breakdown [^](#contents)
 * `"name"` — Perk's name which appears in chat, HUD or searchup
@@ -65,41 +100,6 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 	* All perks have individual calls but you can change them to some other perk's call should you want to.
 	* You may have two of the same perks with different settings supplied.
 	* You will have to sacrifice a perk in order to do that, an option to add perks through the custom config file may be implemented in the future.
-
-# Custom Config Template [^](#contents)
-```c++
-//Usage:
-//
-//"#"					// Perk's individual index for clearer identification. But can be anything.
-//{
-//	"name"		"Perk Name"	// The name that appears in chat or searchup.
-//	"good"		"1/0"		// Is the perk good? 1 and over - yes; 0 and below - no.
-//	"sound"		"sound_path"	// The path to the sound which is played on a client who rolls that perk.
-//	"token"		"perkname"	// Name with no caps, special symbols or spaces.
-//	"time"		"-1, 0, n"	// Custom time for the perk, set to -1 if it's not on timer, 0 if cvar standard, anything >0 is custom time
-//	"class"		"X"		// Limit to class(es): "0" -> all-class; "1"-"9" -> Scout to Spy respectively; "1,4,8" -> Scout, Demoman or Sniper. Repeats or numbers higher than 9 are not counted.
-//	"weapons"	"X,Y,Z,..."	// Limit to weapon classes. Roller's weapons' classes must CONTAIN X, Y or Z for the perk to be applied (not EQUAL). For an example, see Homing Projectiles(13).
-//	"settings"			// An optional value used for certain behavior in some perks. This MUST NOT exist when a perk doesn't have custom options.
-//	{
-//		"option1"	"value1"
-//		"..."		"..."
-//	}
-//	"tags"		"tag1, tag2"	// Tags used to find this perk via sm_rtds (perk searchup), separated by a comma.
-//	"call"		"Function_Name"	// Internal function's name to use when the perk is called
-//}
-
-//********** NOTE *********
-// This config will override any value at the same position in rtd2_perks.default.cfg
-//*************************
-
-// Edit the below by adding new sections. Basically, replicating rtd2_perks.default.cfg
-"Effects"
-{
-
-
-
-}
-```
 
 # Examples [^](#contents)
 
