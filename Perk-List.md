@@ -581,9 +581,9 @@ funnyfeeling, funny, feeling, cow, moo, high, fov, screen, bad
 Applies Milked, Jarated and Bleed effects to the roller for specified times.
 
 ### Settings
-* `"milk" "0"` — duration: -1 - disable, 0 - perk's duration, x - custom
-* `"jarate" "0"` — as above
-* `"bleed" "5.0"` — so below (I mean as above still)
+* `"milk" "0"` — duration: -1 - disable, 0 - perk's duration, x - custom.
+* `"jarate" "0"` — as above.
+* `"bleed" "5.0"` — so below (I mean as above still).
 
 ### Tags
 badsauce, hurt, mad, milk, bleed, piss, jarate, crits, mini, mincrits, sauce, bad
@@ -598,7 +598,7 @@ badsauce, hurt, mad, milk, bleed, piss, jarate, crits, mini, mincrits, sauce, ba
 Spawns a friendly dispenser at roller's crosshair upon a voice command.
 
 ### Settings
-* `"level" "3" — same stuff as Spawn Sentry here
+* `"level" "3" — same stuff as Spawn Sentry here.
 * `"keep" "1"`
 * `"amount" "1"`
 
@@ -612,7 +612,10 @@ spawndispenser, instant, spawn, dispenser, health, heal, voice, voicecommand, co
 + 31.  infinitejump
 ```
 ### Description
-DESCRIPTION
+Double jump as much as you want.
+
+### Class limits
+Scout
 
 ### No settings
 
@@ -623,14 +626,13 @@ infinitejump, infinitedoublejump, infinitejumps, infinitedoublejumps, inf, infin
 
 # Powerful Hits [^](#perk-list-)
 ```diff
-+ 3.  powerfulhits
++ 32.  powerfulhits
 ```
 ### Description
-DESCRIPTION
+Multiplies damage dealt to enemy players by specified amount.
 
 ### Settings
-	"settings"
-		"multiplier"	"3.0"
+* `"multiplier" "3.0"` — Damage multiplier.
 
 ### Tags
 powerfulhits, powerfulhit, power, powerful, hits, hit, damage, good
@@ -639,14 +641,13 @@ powerfulhits, powerfulhit, power, powerful, hits, hit, damage, good
 
 # Big Head [^](#perk-list-)
 ```diff
-+ 3.  bighead
+- 33.  bighead
 ```
 ### Description
-DESCRIPTION
+Multiplies roller's head size by the specified scale.
 
 ### Settings
-	"settings"
-		"scale"			"2.5"
+* `"scale" "2.5"` — Head scale multiplier.
 
 ### Tags
 bighead, large, big, head, resize, bad
@@ -655,14 +656,13 @@ bighead, large, big, head, resize, bad
 
 # Tiny Mann [^](#perk-list-)
 ```diff
-+ 3.  tinymann
++ 34.  tinymann
 ```
 ### Description
-DESCRIPTION
+Multiplies roller's overall size by the specified scale.
 
 ### Settings
-	"settings"
-		"scale"			"0.15"
+* `"scale" "0.15"` — Scale multiplier.
 
 ### Tags
 tinymann, tinyman, tiny, man, player, mann, resize, good
@@ -671,14 +671,13 @@ tinymann, tinyman, tiny, man, player, mann, resize, good
 
 # Firework [^](#perk-list-)
 ```diff
-+ 3.  firework
+- 35.  firework
 ```
 ### Description
-DESCRIPTION
+Launches roller high in the air with a colorful trail and explodes them after half a second with the Detonator sound.
 
 ### Settings
-	"settings"
-		"force"			"4096" // Force to lauch player with
+* `"force" "4096"` — Force to launch the player with.
 
 ### Tags
 firework, blow, blowup, up, fire, work, launch, explode, explosion, notimer, bad
@@ -687,16 +686,15 @@ firework, blow, blowup, up, fire, work, launch, explode, explosion, notimer, bad
 
 # Deadly Voice [^](#perk-list-)
 ```diff
-+ 3.  deadlyvoice
++ 36.  deadlyvoice
 ```
 ### Description
-DESCRIPTION
+Makes roller's voice commands deal damage with specified minimal rate, radius and damage.
 
 ### Settings
-	"settings"
-		"rate"			"0.8"
-		"range"			"196.0"
-		"damage"		"72.0"
+* `"rate" "0.8"` — Minimal attack interval.
+* `"range" "196.0"` — Attack radius.
+* `"damage" "72.0"` — Attack damage.
 
 ### Tags
 deadly, voice, voicecommand, command, scream, shout, impact, damage, good
@@ -705,14 +703,13 @@ deadly, voice, voicecommand, command, scream, shout, impact, damage, good
 
 # Strong Gravity [^](#perk-list-)
 ```diff
-+ 3.  stronggravity
+- 37.  stronggravity
 ```
 ### Description
-DESCRIPTION
+Multiplies roller's gravity by the specified amount.
 
 ### Settings
-	"settings"
-		"multiplier"	"4"
+* `"multiplier" "4"` — Gravity multiplier.
 
 ### Tags
 stronggravity, highgravity, high, strong, gravity, grav, jump, bad
@@ -721,10 +718,11 @@ stronggravity, highgravity, high, strong, gravity, grav, jump, bad
 
 # Eye for an Eye [^](#perk-list-)
 ```diff
-+ 38.  eyeforaneye
+- 38.  eyeforaneye
 ```
 ### Description
-DESCRIPTION
+Mirrors roller's dealt damage.
+Hurts the roller with the same amount of damage the roller deals to others.
 
 ### No settings
 
@@ -735,14 +733,13 @@ eyeforaneye, mirror, eye, for, an, reflect, damage, hit, bad
 
 # Weakened [^](#perk-list-)
 ```diff
-+ 3.  weakened
+- 39.  weakened
 ```
 ### Description
-DESCRIPTION
+Multiplies incoming damage by the specified amount.
 
 ### Settings
-	"settings"
-		"multiplier"	"2.5"
+* `"multiplier" "2.5"` — Incoming damage multiplier.
 
 ### Tags
 weakened, weak, week, incoming, damage, hit, bad
@@ -751,10 +748,11 @@ weakened, weak, week, incoming, damage, hit, bad
 
 # Necro Mash [^](#perk-list-)
 ```diff
-+ 40.  necromash
+- 40.  necromash
 ```
 ### Description
-DESCRIPTION
+Tries to smash the roller with the Necro Hammer from Halloween's Doomsday.
+Check out the original, standalone plugin: [Necro-mashed!](https://forums.alliedmods.net/showthread.php?t=263444)
 
 ### No settings
 
@@ -765,14 +763,13 @@ necromash, necro, mash, smash, merasmus, halloween, event, explode, notimer, bad
 
 # Extra Ammo [^](#perk-list-)
 ```diff
-+ 4.  extraammo
++ 41.  extraammo
 ```
 ### Description
-DESCRIPTION
+Multiplies player's clip and ammunition by the specified amount
 
 ### Settings
-	"settings"
-		"multiplier"	"5.0"
+* `"multiplier" "5.0"` — Ammo multiplier.
 
 ### Tags
 extraammo, extra, ammo, ammunition, clip, capacity, notimer, good
@@ -781,16 +778,16 @@ extraammo, extra, ammo, ammunition, clip, capacity, notimer, good
 
 # Suffocation [^](#perk-list-)
 ```diff
-+ 4.  suffocation
+- 42.  suffocation
 ```
 ### Description
-DESCRIPTION
+Roller starts suffocating after the specified amount of seconds, being dealt damage at specified rate.
+Default values replicate staying in water too long (12 seconds of air, then 5 damage per 1 second).
 
 ### Settings
-	"settings"
-		"delay"			"12.0" // seconds before suffocation kicks in
-		"rate"			"1.0"
-		"damage"		"5"
+* `"delay" "12.0"` — Seconds before suffocation kicks in.
+* `"rate" "1.0"` — How often should damage be dealt (in seconds).
+* `"damage" "5"` — Amount of damage dealt.
 
 ### Tags
 suffocation, drown, drowning, suffocate, breathing, breath, loss, lack, air, bad
@@ -799,15 +796,15 @@ suffocation, drown, drowning, suffocate, breathing, breath, loss, lack, air, bad
 
 # Fast Hands [^](#perk-list-)
 ```diff
-+ 4.  fasthands
++ 43.  fasthands
 ```
 ### Description
-DESCRIPTION
+Increases attack and reload speed (with TF2Attributes).
+Be careful when setting the speeds to more than ~2 as it may cause unwanted effects.
 
 ### Settings
-	"settings"
-		"attack"		"2.0" // multiplier for attack
-		"reload"		"2.0" // multiplier for reload
+* `"attack" "2.0"` — Attack speed multiplier.
+* `"reload" "2.0"` — Reload speed multiplier.
 
 ### Tags
 fasthands, reload, attack, increase, speed, rate, fast, hands, good
@@ -816,10 +813,10 @@ fasthands, reload, attack, increase, speed, rate, fast, hands, good
 
 # Outline [^](#perk-list-)
 ```diff
-+ 44.  outline
+- 44.  outline
 ```
 ### Description
-DESCRIPTION
+Outlines the roller making them visible through walls for everybody.
 
 ### No settings
 
@@ -830,14 +827,15 @@ outline, out, line, wall, walls, hack, visible, bad
 
 # Vital [^](#perk-list-)
 ```diff
-+ 4.  vital
++ 45.  vital
 ```
 ### Description
-DESCRIPTION
+Increases roller's max health by the specified value.
+Heals the same amount as well.
+Uses TF2Attributes.
 
 ### Settings
-	"settings"
-		"health"		"300" // How much more health should the player have
+* `"health" "300"` — Increase max health by this value.
 
 ### Tags
 vital, increase, more, maximum, max, health, heal, life, good
