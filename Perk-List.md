@@ -77,8 +77,14 @@ Here be perk ideas contributed by me and community members.
 
 Name | Description
 -|-
+||
+|| **Halloween Update**
 **Ghostify** | Turn into a ghost
 **Mercs Die Twice** | Revive yourself on death
+**Bat Swarm** | Orbiting bat spell
+**Pumpkin Trail** | Throw an orb spawning friendly pumpkins along the way
+||
+|| **Other**
 **Reward on Kill** | Drops a healthkit on kill
 _Force Crouch_ | Forces crouch
 _Ice Timebomb_ | Freezes roller and victims upon explosion
