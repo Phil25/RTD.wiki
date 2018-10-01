@@ -1017,7 +1017,7 @@ springshoes, spring, shoes, jump, jumping, bounce, bouncing, hop, hopping, bad
 
 # Lag [^](#perk-list-)
 ```diff
-+ 57.  lag
+- 57.  lag
 ```
 ### Description
 Artificially lags the roller by teleporting them back every now and then.
