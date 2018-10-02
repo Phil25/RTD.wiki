@@ -83,6 +83,8 @@ Name | Description
 **Mercs Die Twice** | Revive yourself on death
 **Bat Swarm** | Orbiting bat spell
 **Pumpkin Trail** | Throw an orb spawning friendly pumpkins along the way
+_Hell's Reach_ | Slows you down and sinks you under the ground
+_Cursed Projectiles_ | If in air for too long, they turn back on you
 ||
 || **Other**
 **Reward on Kill** | Drops a healthkit on kill
