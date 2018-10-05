@@ -88,6 +88,7 @@ _Vampire_ | Loose health unless damaging enemies
 ||
 || **Other**
 **Mercs Die Twice** | Revive yourself on death
+**Wall Jump** | Can jump off walls
 **Reward on Kill** | Drops a healthkit on kill
 _Force Crouch_ | Forces crouch
 _Ice Timebomb_ | Freezes roller and victims upon explosion
