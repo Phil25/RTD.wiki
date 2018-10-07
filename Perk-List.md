@@ -133,6 +133,8 @@ Sparks are floating around the roller to indicate godmode.
 * `"mode" "-1"` — No self damage.
 * `"mode" "0"` — No self damage, but keep pushback for explosive jumping. _(default)_
 * `"mode" "1"` — Deal self damage normally.
+* `"uber" "0"` — Do not Übercharge player. _(default)_
+* `"uber" "1"` — Übercharge player. (interferes with MvM's Übercharge Canteen; helpful in custom gamemodes)
 
 ### Tags
 godmode, god, mode, invincible, invulnerable, good
@@ -1094,7 +1096,8 @@ Using voice commands, blow a whistle to summon an alligator underneath yourself 
 * `"rate" "2.0"` — Rate at which the whistle can be blown.
 * `"delay" "1.0"` — Delay before the alligator attack.
 * `"range" "100"` — Area of effect of the attack.
-* `"damage" "150"` — Damage being dealt to both enemies and the summoner.
+* `"damage" "150"` — Damage being dealt to enemies.
+* `"selfdamage" "150"` — Damage being dealt to the summoner.
 
 ### Tags
 madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, bloodborne, good
