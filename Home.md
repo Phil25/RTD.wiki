@@ -10,7 +10,7 @@
 
 # Roll The Dice Revamped
 
-Roll The Dice mod for Team Fortress 2. It allows players to "roll the dice" for one of 64 random effects, some good, some bad. The effect will be applied for its custom time to the player and removed afterwards.
+Roll The Dice mod for Team Fortress 2. It allows players to "roll the dice" for one of 66 random effects, some good, some bad. The effect will be applied for its custom time to the player and removed afterwards.
 
 Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forums.alliedmods.net/showthread.php?p=666222) with numerous features added, most notable of which are listed here:
 * **[Requires SourceMod 1.9 or higher](http://www.sourcemod.net/downloads.php?branch=stable)**.
@@ -21,7 +21,7 @@ Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forum
 * Adding custom initiation sound to any perk.
 * Setting custom time to any perk.
 * Possibility to interchange perks' call functions.
-* 29 new perks added, making up a total of 64 perks.
+* 31 new perks added, making up a total of 66 perks.
 * Built-in perk search-up, with display formatting.
 * Improved perk addressing, with adding custom target strings to any perk.
 * HUD-based perk timer display, with ConVar-adjustable position.
