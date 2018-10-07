@@ -1128,3 +1128,36 @@ Wastes a roll. Does literally nothing.
 
 ### Tags
 wastedroll, waste, wasted, roll, noeffect, nothing, notimer, bad
+
+***
+
+# Mercs Die Twice [^](#perk-list-)
+```diff
++ 64.  mercsdietwice
+```
+### Description
+Upon death, use a voice command to bring yourself back to life with set amount of seconds of invulnerability and a percentage of your max health regained. You can do it as many times as long as the perk is active. Video demonstration [here](https://youtu.be/e2tZyh4pwM0?t=152).
+
+### Settings
+* `"protection" "3.0"` — Seconds of Übercharge after resurrection.
+* `"health" "80"` — Percentage of max health after resurrection.
+
+### Tags
+mercsdietwice, mercs, merc, shadows, die, twice, revice, death, sekiro, good
+
+***
+
+# Drunk Walk [^](#perk-list-)
+```diff
+- 65.  drunkwalk
+```
+### Description
+When walking, your camera gets randomly shifted sideways. Walking speed randomly varies each step, based on the predefined values.
+
+### Settings
+* `"minspeed" "0.35"` — Minimum walking speed multiplier.
+* `"maxspeed" "1.8"` — Maximum walking speed multiplier.
+* `"turnangle" "15.0"` — Angle to rotate the player camera each step.
+
+### Tags
+drunkwalk, drunk, walk, limp, bad
