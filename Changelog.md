@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.1.0](#210-) | Upcoming
 [2.0.0](#200-) | 30 Sep 2018
 -|-
 [1.02](#102-) | 5 May 2016
@@ -20,6 +21,20 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.1.0 [^](#contents)
+> ### Upcoming
+* Added self damage setting for **Madaras Whistle**.
+* Added Übercharge setting to **Godmode**.
+* Switched effect in **Deadly Voice** to a less laggy one.
+* Fixed **Long Melee** breaking after resupply.
+* Code improvements.
+* 2 new perks added:
+	* **Mercs Die Twice** — Revive yourself after death.
+	* **Drunk Walk** — Don't go drinking and fighting.
+* **Translations changed**: Make sure to do at least _changelevel_ to reload the map and apply them.
+
 ***
 
 # 2.0.0 [^](#contents)
