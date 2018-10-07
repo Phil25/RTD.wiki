@@ -71,6 +71,8 @@
 61 | **[Madaras Whistle](#madaras-whistle-)** | Summon an alligator under yourself.
 62 | _[Sickness](#sickness-)_ | Violent coughing dealing damage.
 63 | _[Wasted Roll](#wasted-roll-)_ | Roll is wasted.
+64 | **[Mercs Die Twice](#mercs-die-twice-)** | Revive yourself after death.
+65 | _[Drunk Walk](#drunk-walk-)_ | Difficulty walking straight.
 
 # Perk Ideas [^](#contents)
 Here be perk ideas contributed by me and community members.
@@ -87,7 +89,6 @@ _Cursed Projectiles_ | If in air for too long, they turn back on you
 _Vampire_ | Loose health unless damaging enemies
 ||
 || **Other**
-**Mercs Die Twice** | Revive yourself on death
 **Wall Jump** | Can jump off walls
 **Reward on Kill** | Drops a healthkit on kill
 _Force Crouch_ | Forces crouch
@@ -113,8 +114,6 @@ _Slow Rockets_ | Slows down rockets
 **Long Demo Charge** | Extend Demo charge
 **Backstab Immunity** | Immune to backstabs
 **Sentry Cloak** | Invisible to enemy sentries
-_Drunk Walk_ | Tilt view while walking
-_Limp_ | Increase/decrease walking speed
 _Hot Coals_ | Walking damage
 **Life Leech** | Heal from dealing damage
 _Weak Legs_ | Increases fall damage
