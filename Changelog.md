@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date
 -|-
-[2.1.0](#210-) | Upcoming
+[2.1.0](#210-) | 7 Oct 2018
 [2.0.0](#200-) | 30 Sep 2018
 -|-
 [1.02](#102-) | 5 May 2016
@@ -24,7 +24,7 @@ Version | Release Date
 ***
 
 # 2.1.0 [^](#contents)
-> ### Upcoming
+> ### 7 Oct 2018
 * Added self damage setting for **Madaras Whistle**.
 * Added Übercharge setting to **Godmode**.
 * Switched effect in **Deadly Voice** to a less laggy one.
