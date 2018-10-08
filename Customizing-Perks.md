@@ -4,6 +4,8 @@ Perk values are all set in **rtd2_perks.default.cfg**. However, to counter the r
 
 Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_perks.default.cfg** at the same position. View examples down below.
 
+**rtd2_perks.custom.cfg** addresses the perks in a different way than **rtd2_perks.default.cfg**. **This is why you should never copy the contents of the default config file to the custom config file**.
+
 # Contents
 * [Custom Config Template](#custom-config-template-)
 * [Config File Breakdown](#config-file-breakdown-)
