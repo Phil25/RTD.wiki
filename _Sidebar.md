@@ -18,3 +18,4 @@
 	* [Allied Modders Thread](https://forums.alliedmods.net/showthread.php?t=278579)
 	* [Updater Plugin](https://forums.alliedmods.net/showthread.php?t=169095)
 	* [Original RTD](https://forums.alliedmods.net/showthread.php?p=666222)
+	* [Release Checklist](https://github.com/Phil25/RTD/wiki/release-checklist)
