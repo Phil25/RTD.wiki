@@ -19,7 +19,7 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 ```c++
 //Usage:
 //
-//"token"					// Perk's token used for identification.
+//"token"				// Perk's token used for identification.
 //{
 //	"name"		"Perk Name"	// The name that appears in chat or searchup.
 //	"good"		"1/0"		// Is the perk good? 1 and over - yes; 0 and below - no.
