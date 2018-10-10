@@ -71,7 +71,8 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 	* You can set this to your custom sounds if you'd like to.
 * `"token"`
 	* Perk's name without caps, special symbols or spaces.
-	* Main thing by which to address the perk, changing it will result in errors.
+	* Main thing by which to address the perk, changing it in the default config will result in errors.
+	* Impossible to edit in the custom config.
 * `"time"`
 	* Perk's duration. Valid values are:
 		* `-1` — The perk is instant (ex: Lucky Sandvich), therefor no timer will start. This could be an issue if a timed perk is set to -1 (because it will never end).
