@@ -19,12 +19,11 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 ```c++
 //Usage:
 //
-//"#"					// Perk's individual index for clearer identification. But can be anything.
+//"token"					// Perk's token used for identification.
 //{
 //	"name"		"Perk Name"	// The name that appears in chat or searchup.
 //	"good"		"1/0"		// Is the perk good? 1 and over - yes; 0 and below - no.
 //	"sound"		"sound_path"	// The path to the sound which is played on a client who rolls that perk.
-//	"token"		"perkname"	// Name with no caps, special symbols or spaces.
 //	"time"		"-1, 0, n"	// Custom time for the perk, set to -1 if it's not on timer, 0 if cvar standard, anything >0 is custom time
 //	"class"		"X"		// Limit to class(es): "0" -> all-class; "1"-"9" -> Scout to Spy respectively; "1,4,8" -> Scout, Demoman or Sniper. Repeats or numbers higher than 9 are not counted.
 //	"weapons"	"X,Y,Z,..."	// Limit to weapon classes. Roller's weapons' classes must CONTAIN X, Y or Z for the perk to be applied (not EQUAL). For an example, see Homing Projectiles(13).
