@@ -32,7 +32,7 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 //		"option1"	"value1"
 //		"..."		"..."
 //	}
-//	"tags"		"tag1, tag2"	// Tags used to find this perk via sm_rtds (perk searchup), separated by a comma.
+//	"tags"		"tag1, tag2"	// Tags used to find this perk via `sm_rtds` (perk searchup), separated by a comma.
 //	"call"		"Function_Name"	// Internal function's name to use when the perk is called
 //}
 
@@ -95,7 +95,7 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 	* If settings field is missing, the perk has no options.
 * `"tags"`
 	* Tags are single words, seperated by a comma.
-	* They are used to find perks when using sm_rtds (perk search-up).
+	* They are used to find perks when using `sm_rtds` (perk search-up).
 	* Spaces are escaped during processing.
 * `"call"`
 	* Cell defined which internal function to call when the perk is triggered.
