@@ -73,6 +73,12 @@
 63 | _[Wasted Roll](#wasted-roll-)_ | Roll is wasted.
 64 | **[Mercs Die Twice](#mercs-die-twice-)** | Revive yourself after death.
 65 | _[Drunk Walk](#drunk-walk-)_ | Difficulty walking straight.
+66 | _[Hell's Reach](#hells-reach-)_ | Get damaged from Hell itself.
+67 | _[Cursed Projectiles](#cursed-projectiles-)_ | Projectiles turn against you.
+68 | _[Vampire](#vampire-)_ | Deal damage to survive.
+69 | **[Bat Swarm](#bat-swarm-)** | Surround yourself with deadly bats.
+70 | **[Pumpkin Trail](#pumpkin-trail-)** | Direct a pumpkin attack at foes.
+71 | **[A Call Beyond](#a-call-beyond-)** | Unleash Hell from the nightmares.
 
 # Perk Ideas [^](#contents)
 Here be perk ideas contributed by me and community members.
@@ -82,11 +88,6 @@ Name | Description
 ||
 || **Halloween Update**
 **Ghostify** | Turn into a ghost
-**Bat Swarm** | Orbiting bat spell
-**Pumpkin Trail** | Throw an orb spawning friendly pumpkins along the way
-_Hell's Reach_ | Slows you down and sinks you under the ground
-_Cursed Projectiles_ | If in air for too long, they turn back on you
-_Vampire_ | Loose health unless damaging enemies
 ||
 || **Other**
 **Wall Jump** | Can jump off walls
@@ -1164,3 +1165,54 @@ When walking, your camera gets randomly shifted sideways. Walking speed randomly
 
 ### Tags
 drunkwalk, drunk, walk, limp, bad
+
+***
+
+# Hell's Reach [^](#perk-list-)
+```diff
+- 66.  hellsreach
+```
+### Description
+Gradually slows down movement speed. When almost fully stopped, player gets damaged periodically. Upon perk's end, if the player is still alive, they get launched which huge force in the air and ignited.
+
+### Settings
+* `"mindamage" "5"` — Minimal amount of damage dealt each periodic damaging.
+* `"maxdamage" "10"` — Maximal amount of damage dealt each periodic damaging.
+
+### Tags
+hellsreach, hells, hell, hell's, reach, halloween, ghost, ghosts, movement, halloween, bad
+
+***
+
+# Cursed Projectiles [^](#perk-list-)
+```diff
+- 67.  cursedprojectiles
+```
+### Description
+Upon firing a projectile, if they haven't hit a target in less than a specified amount, they get turned against the player.
+
+### Class limits
+Soldier, Pyro, Medic and Sniper - only ones which have eligible weapons.
+
+### Settings
+* `"delay" "1.0"` — Seconds before the projectile is turned.
+
+### Tags
+cursedprojectiles, cursed, projectiles, turning, homing, halloween, bad
+
+***
+
+# Vampire [^](#perk-list-)
+```diff
+- 68.  vampire
+```
+### Description
+Player rapidly looses health with each heartbeat. When the player damages an enemy, the effect briefly stops. Resumes after the specified amount.
+
+### Settings
+* `"mindamage" "1"` — Minimal amount of damage dealt each heartbeat.
+* `"maxdamage" "3"` — Maximal amount of damage dealt each heartbeat.
+* `"resistance" "3.0"` — Seconds of respite after damaging an enemy.
+
+### Tags
+vampire, heartbeat, heart, beat, hurt, damage, blood, halloween, bad
