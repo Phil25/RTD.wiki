@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.2.0](#220-) | 20 Oct 2018
 [2.1.0](#210-) | 7 Oct 2018
 [2.0.0](#200-) | 30 Sep 2018
 -|-
@@ -23,6 +24,22 @@ Version | Release Date
 ***
 ***
 
+# 2.2.0 [^](#contents)
+> ### 20 Oct 2018
+* Optimized **Homing Projectiles** more.
+* Added `halloweeen` tag to some perks.
+* Code restructuring.
+* 6 new Halloween perks added:
+	* **Hell's Reach** — Get damaged from Hell itself.
+	* **Cursed Projectiles** — Projectiles turn against you.
+	* **Vampire** — Deal damage to survive.
+	* **Bat Swarm** — Surround yourself with deadly bats.
+	* **Pumpkin Trail** — Direct a pumpkin attack at foes.
+	* **A Call Beyond** — Unleash Hell from the nightmares.
+* **Translations changed**: Type `sm_reload_translations` in server console to refresh them.
+
+***
+
 # 2.1.0 [^](#contents)
 > ### 7 Oct 2018
 * Added self damage setting for **Madaras Whistle**.
@@ -33,7 +50,7 @@ Version | Release Date
 * 2 new perks added:
 	* **Mercs Die Twice** — Revive yourself after death.
 	* **Drunk Walk** — Don't go drinking and fighting.
-* **Translations changed**: Make sure to do at least _changelevel_ to reload the map and apply them.
+* **Translations changed**: Type `sm_reload_translations` in server console to refresh them.
 
 ***
 
