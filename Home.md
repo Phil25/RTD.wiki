@@ -21,7 +21,7 @@ Roll The Dice Revamped is a rewrite of [pheadxdll's Roll The Dice](https://forum
 * Adding custom initiation sound to any perk.
 * Setting custom time to any perk.
 * Possibility to interchange perks' call functions.
-* 31 new perks added, making up a total of 66 perks.
+* 37 new perks added, making up a total of 72 perks.
 * Built-in perk search-up, with display formatting.
 * Improved perk addressing, with adding custom target strings to any perk.
 * HUD-based perk timer display, with ConVar-adjustable position.
