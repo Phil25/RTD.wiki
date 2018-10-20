@@ -312,7 +312,7 @@ Roller's attack stuns the victim for specified amount of seconds.
 * `"duration" "3"` — Stun duration.
 
 ### Tags
-scarybullets, scary, bullets, stun, spooky, good
+scarybullets, scary, bullets, stun, spooky, halloween, good
 
 ***
 
@@ -661,7 +661,7 @@ Multiplies roller's head size by the specified scale.
 * `"scale" "2.5"` — Head scale multiplier.
 
 ### Tags
-bighead, large, big, head, resize, bad
+bighead, large, big, head, resize, halloween, bad
 
 ***
 
@@ -1101,7 +1101,7 @@ Using voice commands, blow a whistle to summon an alligator underneath yourself 
 * `"selfdamage" "150"` — Damage being dealt to the summoner.
 
 ### Tags
-madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, bloodborne, good
+madaraswhistle, madaras, whistle, gator, alligator, croc, crocodile, summon, bloodborne, halloween, good
 
 ***
 
@@ -1216,3 +1216,55 @@ Player rapidly looses health with each heartbeat. When the player damages an ene
 
 ### Tags
 vampire, heartbeat, heart, beat, hurt, damage, blood, halloween, bad
+
+***
+
+# Bat Swarm [^](#perk-list-)
+```diff
++ 69.  batswarm
+```
+### Description
+Friendly bat spells are constantly spawning around the player and go off in random directions, with limited spawn rate and lifetime.
+
+### Settings
+* `"rate" "0.35"` — Rate at which new bat swarm spawns.
+* `"lifetime" "1.0"` — Bats' lifetime in seconds.
+* `"amount" "2"` — Amount of bat spells spawned per swarm.
+
+### Tags
+batswarm, bat, bats, swarm, swarming, spell, spells, halloween, good
+
+***
+
+# Pumpkin Trail [^](#perk-list-)
+```diff
++ 70.  pumpkintrail
+```
+### Description
+Upon a voice command, a trail of friendly pumpkins gets gradually spawned in front of the player. The trail does not extend beyond walls and pumpkins detonate automatically.
+
+### Settings
+* `"rate" "3.0"` — Rate of usage.
+* `"range" "150"` — Explosion range per pumpkin.
+* `"damage" "80.0"` — Explosion damage per pumpkin.
+* `"amount" "5"` — Amount of pumpkins per trail.
+
+### Tags
+pumpkintrail, pumpkin, trail, pumpkins, pumpking, pumpkings, voice, halloween, good
+
+***
+
+# A Call Beyond [^](#perk-list-)
+```diff
++ 71.  acallbeyond
+```
+### Description
+Summon semi-homing projectiles of another world. Video demonstration [here](https://www.youtube.com/watch?v=K4MeFdAmEcE).
+
+### Settings
+* `"rate" "3.0"` — Rate of fire.
+* `"damage" "40.0"` — Damage per projectile.
+* `"amount" "6"` — Amount of projectiles spawned per cast.
+
+### Tags
+acallbeyond, callbeyond, call, beyond, spell, bloodborne, voice, halloween, good
