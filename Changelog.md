@@ -27,7 +27,7 @@ Version | Release Date
 # 2.2.0 [^](#contents)
 > ### 20 Oct 2018
 * Optimized **Homing Projectiles** more.
-* Added `halloweeen` tag to some perks.
+* Added `halloween` tag to some perks.
 * Code restructuring.
 * 6 new Halloween perks added:
 	* **Hell's Reach** — Get damaged from Hell itself.
