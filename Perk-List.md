@@ -1268,3 +1268,32 @@ Summon semi-homing projectiles of another world. Video demonstration [here](http
 
 ### Tags
 acallbeyond, callbeyond, call, beyond, spell, bloodborne, voice, halloween, good
+
+***
+
+# Smite [^](#perk-list-)
+```diff
+- 72.  smite
+```
+### Description
+Get smite by thunder.
+
+### No settings
+
+### Tags
+smite, thunder, notimer, bad
+
+***
+
+# Overheal Bonus [^](#perk-list-)
+```diff
++ 73.  overhealbonus
+```
+### Description
+Boost overheal capacity of roller's MediGun.
+
+### Settings
+* `"scale" "5.0"` — Overheal bonus multiplier.
+
+### Tags
+overhealbonus, overheal, bonus, medic, healing, heal, good
