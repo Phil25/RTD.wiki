@@ -28,10 +28,15 @@ Version | Release Date
 # 2.3.0 [^](#contents)
 > ### upcoming
 * New ConVar `sm_rtd2_perk_description` - Show perk description to roller.
+* Increased name capacity to include Cyrillic symbols length.
+* Fixed **Team Criticals** error on 32-slot servers with SourceTV/Replay.
+* Fixed movement speed inconsistencies during revving/zooming in **Snail** & **Increased Speed**.
 * 2 new perks added:
 	* **Smite** — Get smite with a thunder.
 	* **Overheal Bonus** — Boosts MediGun overheal.
 * **Translations changed**: Type `sm_reload_translations` in server console to refresh them.
+* Include file syntax updates.
+* Made `updater`, `friendly` and `friendlysimple` compilation dependencies optional.
 
 ***
 
