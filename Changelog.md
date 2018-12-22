@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.0](#230-) | upcoming
 [2.2.0](#220-) | 20 Oct 2018
 [2.1.0](#210-) | 7 Oct 2018
 [2.0.0](#200-) | 30 Sep 2018
@@ -22,6 +23,16 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.0 [^](#contents)
+> ### upcoming
+* New ConVar `sm_rtd2_perk_description` - Show perk description to roller.
+* 2 new perks added:
+	* **Smite** — Get smite with a thunder.
+	* **Overheal Bonus** — Boosts MediGun overheal.
+* **Translations changed**: Type `sm_reload_translations` in server console to refresh them.
+
 ***
 
 # 2.2.0 [^](#contents)
