@@ -79,6 +79,8 @@
 69 | **[Bat Swarm](#bat-swarm-)** | Surround yourself with deadly bats.
 70 | **[Pumpkin Trail](#pumpkin-trail-)** | Direct a pumpkin attack at foes.
 71 | **[A Call Beyond](#a-call-beyond-)** | Unleash Hell from the nightmares.
+72 | __[Smite](#smite-)__ | Get smite by thunder.
+73 | **[Overheal Bonus](#overheal-bonus-)** | Boosts MediGun overheal.
 
 # Perk Ideas [^](#contents)
 Here be perk ideas contributed by me and community members.
