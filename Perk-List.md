@@ -1294,6 +1294,9 @@ smite, thunder, notimer, bad
 ### Description
 Boost overheal capacity of roller's MediGun.
 
+### Class limits
+Medic
+
 ### Settings
 * `"scale" "5.0"` — Overheal bonus multiplier.
 
