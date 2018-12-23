@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date
 -|-
-[2.3.0](#230-) | upcoming
+[2.3.0](#230-) | 23 Dec 2018
 [2.2.0](#220-) | 20 Oct 2018
 [2.1.0](#210-) | 7 Oct 2018
 [2.0.0](#200-) | 30 Sep 2018
@@ -26,7 +26,7 @@ Version | Release Date
 ***
 
 # 2.3.0 [^](#contents)
-> ### upcoming
+> ### 23 Dec 2018
 * Thanks [MAGNAT2645](https://github.com/MAGNAT2645) for changes:
 	* New ConVar `sm_rtd2_perk_description` - Show perk description to roller.
 	* Increased name capacity to include Cyrillic symbols length.
