@@ -394,7 +394,6 @@ Retrieves ArrayList of perk's tags.
 
 > `Tags` is an array of strings of blocksize 32.
 ### Usage
-Retrieves or sets whether the perk is enabled
 Type | [ArrayList](https://sm.alliedmods.net/new-api/adt_array/ArrayList)
 -|-
 Getter | Yes
