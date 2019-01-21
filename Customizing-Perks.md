@@ -93,6 +93,7 @@ Editing **rtd2_perks.custom.cfg** will override any values that are in **rtd2_pe
 * `"settings"`
 	* The settings field contains subfields of options per perk.
 	* If settings field is missing, the perk has no options.
+	* All settings are documented on the Perk List page.
 * `"tags"`
 	* Tags are single words, separated by a comma.
 	* They are used to find perks when using `sm_rtds` (perk search-up).
