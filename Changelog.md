@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.1](#231-) | 25 Mar 2019
 [2.3.0](#230-) | 23 Dec 2018
 [2.2.0](#220-) | 20 Oct 2018
 [2.1.0](#210-) | 7 Oct 2018
@@ -23,6 +24,14 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.1 [^](#contents)
+> ### 25 Mar 2019
+* Thanks [flolanger](https://github.com/flolanger) for changes:
+	* Fixed incorrect `sm_rtd2_team` description.
+* Fixed memory leak in function used by **Spawn Dispenser** & **Spawn Sentry**.
+
 ***
 
 # 2.3.0 [^](#contents)
