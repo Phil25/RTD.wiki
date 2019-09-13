@@ -10,6 +10,7 @@ Name | Values | Description
 **sm_rtd2_chat** | binary | Which chat messages should be shown. [How to use](#using-sm_rtd2_chat).
 **sm_rtd2_showtriggers** | 0/1 | Should the chat triggers be shown once they're typed?
 **sm_rtd2_showtime** | 0/1 | Should the duration the perk was applied for be displayed?
+**sm_rtd2_show_description** | 0/1 | Should the description of the perk be displayed?
 ||
 ||| **Perk application**
 **sm_rtd2_duration** | number | Default time for the perk to last. This value can be overridden for any perk in `rtd2_perks.custom.cfg`
