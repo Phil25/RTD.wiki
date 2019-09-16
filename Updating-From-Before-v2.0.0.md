@@ -64,6 +64,7 @@
 * `settings` is now a subsection per each perk. Check how it's handled in the default config to deal with it.
 * `class` is parsed more loosely but what you currently have should work.
 * `tags` are now separated by comma, not a vertical line.
+* Perks are no longer addressed by their unique tag, be mindful of your **sm_rtd2_disabled** ConVar.
 * **Timebomb** & **Fire Timebomb** are now timed perks instead of instant ones. Their time property manages the legacy ticks setting.
 
 # Examples [^](#contents)
