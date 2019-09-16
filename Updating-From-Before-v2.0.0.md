@@ -33,6 +33,8 @@
 	* Defining a setting of incorrect name does not yeild an error.
 		* Make sure you typed them in correctly.
 
+* Perks are no longer addressed by their unique tag, be mindful of your **sm_rtd2_disabled** ConVar.
+
 * `"class"` field is parsed differently, what you currently have should work.
 	* Doesn't count any other characters than digits.
 		* `"1, 2, 5, 8"` is the same as `"12 5 a8"`, or `"1258"`.
