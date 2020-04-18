@@ -299,7 +299,7 @@ public RTDPerk SetCall(RTDCall func)
 # Format [^](#methods)
 Format specific perk properties into a buffer.
 
-Available specifiers: $Id$, $Name, $Good$, $Sound$, $Token$, $Time$, $Tags$, $Class$, $WeaponClass$, $Settings$
+Available specifiers: `$Id$`, `$Name$`, `$Good$`, `$Sound$`, `$Token$`, `$Time$`, `$Tags$`, `$Class$`, `$WeaponClass$`, `$Settings$`.
 
 > Format example: "Perk: $Id$ - $Name$"
 
