@@ -5,6 +5,7 @@
 * [ConVars](https://github.com/Phil25/RTD/wiki/convars)
 * [Customizing Perks](https://github.com/Phil25/RTD/wiki/customizing-perks)
 * [Changelog](https://github.com/Phil25/RTD/wiki/changelog)
+* [Build Dependencies](https://github.com/Phil25/RTD/wiki/build-dependencies)
 * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
 	* [Include File](https://github.com/Phil25/RTD/blob/master/scripting/include/rtd2.inc)
 	* [Definitions](https://github.com/Phil25/RTD/wiki/definitions)
