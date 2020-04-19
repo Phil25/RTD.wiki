@@ -6,6 +6,7 @@
 > * [ConVars](https://github.com/Phil25/RTD/wiki/convars)
 > * [Customizing Perks](https://github.com/Phil25/RTD/wiki/customizing-perks)
 > * [Changelog](https://github.com/Phil25/RTD/wiki/changelog)
+> * [Build Dependencies](https://github.com/Phil25/RTD/wiki/build-dependencies)
 > * [API Documentation](https://github.com/Phil25/RTD/wiki/api-documentation)
 
 # Roll The Dice Revamped
