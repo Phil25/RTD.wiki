@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.2](#232-) | 3 May 2020
 [2.3.1](#231-) | 25 Mar 2019
 [2.3.0](#230-) | 23 Dec 2018
 [2.2.0](#220-) | 20 Oct 2018
@@ -24,6 +25,24 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.2 [^](#contents)
+> ### 3 May 2020
+* Requires SourceMod 1.10 or higher.
+* Thanks [Blueberryy](https://github.com/Blueberryy) for Russian translation.
+* Thanks [deluxghost](https://github.com/deluxghost) for Simplified Chinese translation.
+* Fixed compilation error and some warnings on SourcePawn 1.10 compiler.
+* Fixed compilation error with Updater missing (recommended to compile *with* Updater anyway).
+* Fixed **Toxic** dealing damage to players in **Godmode**. (#34)
+	* [RTD2_CanPlayerBeHurt](https://github.com/Phil25/RTD/wiki/natives#rtd2_canplayerbehurt-) native also properly handles players in **Godmode** now.
+* Fixed **Extra Throwables** not applying to Second Banana. (#36)
+* Using more obscure attributes for **Fast Hands** to be compatible with MvM. (#29)
+* Fixed **Full Übercharge** error on 32-slot servers with SourceTV/Replay.
+* Fixed perks and their timers not resetting on new round. (#37)
+* Added `RTDRemove_NoPrint` as a removal reason which does not print any message to the targeted player.
+* **Translations changed**: Type `sm_reload_translations` in server console to refresh them.
+
 ***
 
 # 2.3.1 [^](#contents)
