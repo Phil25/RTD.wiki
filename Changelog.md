@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.3](#233-) | 8 May 2021
 [2.3.2](#232-) | 3 May 2020
 [2.3.1](#231-) | 25 Mar 2019
 [2.3.0](#230-) | 23 Dec 2018
@@ -25,6 +26,14 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.3 [^](#contents)
+> ### 8 May 2021
+* Thanks [MAGNAT2645](https://github.com/MAGNAT2645) for decreasing `RTD2_MAX_PERK_NAME_LENGTH` (#40)
+* Thanks [Tiagoquix](https://github.com/Tiagoquix) for Brazilian Portuguese translation (#41)
+* Thanks [deluxghost](https://github.com/deluxghost) for Fix SChinese translation (#43)
+
 ***
 
 # 2.3.2 [^](#contents)
