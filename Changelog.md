@@ -30,10 +30,10 @@ Version | Release Date
 
 # 2.3.3 [^](#contents)
 > ### 8 May 2021
-* Recompiled in SourceMod compiler 1.10
-* Thanks [MAGNAT2645](https://github.com/MAGNAT2645) for decreasing `RTD2_MAX_PERK_NAME_LENGTH` (#40)
-* Thanks [Tiagoquix](https://github.com/Tiagoquix) for adding Brazilian Portuguese translation (#41)
-* Thanks [deluxghost](https://github.com/deluxghost) for fixing SChinese translation (#43)
+* Recompiled in SourceMod compiler 1.10.
+* Thanks [MAGNAT2645](https://github.com/MAGNAT2645) for decreasing `RTD2_MAX_PERK_NAME_LENGTH`. (#40)
+* Thanks [Tiagoquix](https://github.com/Tiagoquix) for adding Brazilian Portuguese translation. (#41)
+* Thanks [deluxghost](https://github.com/deluxghost) for fixing SChinese translation. (#43)
 
 ***
 
