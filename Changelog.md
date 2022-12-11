@@ -32,7 +32,7 @@ Version | Release Date
 
 # 2.3.5 [^](#contents)
 > ### 11 Dec 2022
-* Fix infinite recursion in `PerkList`.
+* Fixed infinite recursion in `PerkList`.
 
 ***
 
