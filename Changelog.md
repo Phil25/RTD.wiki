@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.5](#235-) | 11 Dec 2022
 [2.3.4](#234-) | 10 Dec 2022
 [2.3.3](#233-) | 8 May 2021
 [2.3.2](#232-) | 3 May 2020
@@ -27,6 +28,12 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.5 [^](#contents)
+> ### 11 Dec 2022
+* Fix infinite recursion in `PerkList`.
+
 ***
 
 # 2.3.4 [^](#contents)
