@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.3.6-pre1](#236-pre1-) | 27 Jul 2023
 [2.3.5](#235-) | 11 Dec 2022
 [2.3.4](#234-) | 10 Dec 2022
 [2.3.3](#233-) | 8 May 2021
@@ -28,6 +29,13 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.3.6-pre1 [^](#contents)
+> ### 27 Jul 2023
+* Experimental support for 100 player servers.
+* Compiled using SourceMod 1.11 compiler with 1.12's include files.
+
 ***
 
 # 2.3.5 [^](#contents)
