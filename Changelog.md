@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date
 -|-
+[2.4.0](#240-) | in development
 [2.3.6-pre1](#236-pre1-) | 27 Jul 2023
 [2.3.5](#235-) | 11 Dec 2022
 [2.3.4](#234-) | 10 Dec 2022
@@ -29,6 +30,16 @@ Version | Release Date
 [0.9](#09-) | 3 Feb 2016
 
 ***
+***
+
+# 2.4.0 [^](#contents)
+> ### in development
+* Support for 100 player servers.
+* Fixed **Full Übercharge** potential to break when another perk is rolled immediately after.
+* Loosened restrictions on some perks to allow use in Randomizer mode:
+	* **Full Übercharge** — needs a MediGun equipped instead of being a Medic.
+* Rewriting perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing) (full changelog once finished).
+
 ***
 
 # 2.3.6-pre1 [^](#contents)
