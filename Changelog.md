@@ -34,9 +34,10 @@ Version | Release Date
 
 # 2.4.0 [^](#contents)
 > ### in development
-* Support for 100 player servers.
+* Support for 64 player servers, untested support for 100 player servers.
 * **Full Übercharge**: fixed potential to break when another perk is rolled immediately after.
 * **Spawn Sentry** & **Spawn Dispenser**: limited the configurable amount to a maximum of 3.
+* **Monochromia**: No longer permanently strips the cheat flag from the `r_screenoverlay` command.
 * Loosened restrictions on some perks to allow usage in Randomizer mode:
 	* **Full Übercharge** — needs a MediGun equipped instead of being a Medic,
 	* **Homing Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
