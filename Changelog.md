@@ -42,8 +42,8 @@ Version | Release Date
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
 * **Mercs Die Twice**: fixed being able to actually die when the incoming damage matches current health rounded down.
 * Loosened restrictions on some perks to allow use in Randomizer mode:
-	* **Full Übercharge** — needs a MediGun equipped instead of being a Medic,
-	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
+	* **Full Übercharge** & **Overheal Bonus** — need a MediGun equipped instead of being a Medic,
+	* **Homing Projectiles** & **Cursed Projectiles** — need a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
 	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped instead of being a Sniper,
 	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
 * Rewriting perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing) (full changelog once finished).
