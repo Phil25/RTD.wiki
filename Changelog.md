@@ -40,6 +40,7 @@ Version | Release Date
 * **Monochromia**: no longer permanently strips the cheat flag from the `r_screenoverlay` command.
 * **Earthquake**: fixed continuing the effect after the perk was prematurely removed (command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
+* **Mercs Die Twice**: fixed being able to actually die when the incoming damage matches current health rounded down.
 * Loosened restrictions on some perks to allow usage in Randomizer mode:
 	* **Full Übercharge** — needs a MediGun equipped instead of being a Medic,
 	* **Homing Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
