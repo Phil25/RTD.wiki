@@ -35,11 +35,11 @@ Version | Release Date
 # 2.4.0 [^](#contents)
 > ### in development
 * Support for 64 player servers, untested support for 100 player servers.
-* **Full Übercharge**: fixed potential to break another perk when that perk is immediately applied after.
+* **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**: limited the configurable building amount to a maximum of 3.
 * **Monochromia**: no longer permanently strips the cheat flag from the `r_screenoverlay` command.
 * **Earthquake**: fixed continuing the effect after the perk was prematurely removed (command or player death).
-* **Bad Sauce**: perk is removed when visiting a Resupply Locker.
+* **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
 * Loosened restrictions on some perks to allow usage in Randomizer mode:
 	* **Full Übercharge** — needs a MediGun equipped instead of being a Medic,
 	* **Homing Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
