@@ -35,6 +35,7 @@ Version | Release Date
 # 2.4.0 [^](#contents)
 > ### in development
 * Support for 64 player servers, untested support for 100 player servers.
+* Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**: limited the configurable building amount to a maximum of 3.
 * **Monochromia**: no longer permanently strips the cheat flag from the `r_screenoverlay` command.
