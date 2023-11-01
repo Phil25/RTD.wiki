@@ -39,7 +39,7 @@ Version | Release Date
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**: limited the configurable building amount to a maximum of 3.
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
-* **Earthquake**: fixed continuing the effect after the perk was prematurely removed (command or player death).
+* **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
 * **Mercs Die Twice**: fixed being able to actually die when the incoming damage matches current health rounded down.
 * Loosened restrictions on some perks to allow use in Randomizer mode:
