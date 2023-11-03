@@ -35,6 +35,7 @@ Version | Release Date
 # 2.4.0 [^](#contents)
 > ### in development
 * Support for 64 player servers, untested support for 100 player servers.
+* Fixed being able to remove a perk by switching classes outside spawn room.
 * Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**:
