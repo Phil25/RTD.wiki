@@ -36,7 +36,10 @@ Version | Release Date
 > ### in development
 * Support for 64 player servers, untested support for 100 player servers.
 * Fixed being able to remove a perk by switching classes outside spawn room.
-* New config field: `nomedieval` — set to `1` to disable any perk in Medieval mode.
+* New config fields:
+	* `no_medieval` — set to `1` to disable any perk in Medieval mode.
+	* `limit_global` — limit active uses of any perk globally.
+	* `limit_team` — limit active uses of any perk per team.
 * Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**:
