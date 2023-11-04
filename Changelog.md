@@ -36,11 +36,13 @@ Version | Release Date
 > ### in development
 * Support for 64 player servers, untested support for 100 player servers.
 * Fixed being able to remove a perk by switching classes outside spawn room.
+* New config field: `nomedieval` — set to `1` to disable any perk in Medieval mode.
 * Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Spawn Sentry** & **Spawn Dispenser**:
 	* Limited the configurable building amount to a maximum of 3.
 	* Fixed not being able to spawn buildings on anything other than perfect flat ground.
+	* **Spawn Sentry**: disable in Medieval mode by default.
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
 * **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
