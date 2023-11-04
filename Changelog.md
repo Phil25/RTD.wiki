@@ -44,6 +44,7 @@ Version | Release Date
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
 * **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
+* **Drunk Walk**: perk now does nothing on Demoman.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
