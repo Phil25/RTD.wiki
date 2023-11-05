@@ -57,7 +57,7 @@ Version | Release Date
 * **Tiny Mann**:
 	* Increased default scale from 15% to 35% (barely enough not to enter enemy spawn on Dustbowl).
 	* Added speed boost.
-* **Lag**: Randomize teleport triggers.
+* **Lag**: Added randomization to teleport triggers.
 * **Drunk Walk**: perk now does nothing on Demoman.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
