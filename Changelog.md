@@ -85,11 +85,15 @@ Version | Release Date
 	* Can no longer capture objectives.
 * **Bat Swarm**:
 	* Now must be activated/deactivated via voice command.
-	* Activation requires to be frozen and vulnerable for 0.5 - 2.5 seconds.
+	* Activation requires to be frozen and vulnerable for 0.5 - 2.5 seconds (depending on remaining perk time).
 	* Added invulnerability while active.
 	* Reduced speed by 75% while active.
 	* Added knockback resistance (including explosive jumps) while active.
 	* Added 3s speed boost on deactivation.
+* **Blind**:
+	* No longer complete darkness, bright landmarks are ever so slightly visible.
+	* UI shows enemy locations.
+	* Damaging an enemy briefly unblinds.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
