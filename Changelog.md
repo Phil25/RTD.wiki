@@ -42,6 +42,7 @@ Version | Release Date
 	* `limit_team` — limit active uses of any perk per team.
 * Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
+* **Scary Bullets** & **Scary Bullets**: it now takes a minimum of 5 damage to trigger the effect (for reference, bleed and afterburn are 4).
 * **Timebomb** & **Fire Timebomb**:
 	* Slightly updated visuals.
 	* Added 25% resistance to all kinds of damage.
