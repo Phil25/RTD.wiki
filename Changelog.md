@@ -73,11 +73,16 @@ Version | Release Date
 	* Added speed boost.
 	* Added possibility to get knocked back.
 	* Attacking removes player friction for 1s resulting in more difficult controls and potential to get knocked back easier.
+	* Can no longer capture objectives.
 	* Additionally, for **Scout**:
 		* Removed any knockback whatsoever.
 		* Increased jump height by 25%.
 		* On hit get slowed down by 35%.
 	* Also, for **Heavy**: removed any knockback whatsoever.
+* **Godmode**:
+	* Upon attacking an enemy, that enemy is allowed to deal damage back.
+	* Added 400% damage resistance.
+	* Can no longer capture objectives.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
