@@ -54,6 +54,9 @@ Version | Release Date
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
 * **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
+* **Tiny Mann**:
+	* Increase default scale from 15% to 35% (barely enough not to enter enemy spawn on Dustbowl).
+	* Add speed boost.
 * **Drunk Walk**: perk now does nothing on Demoman.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
