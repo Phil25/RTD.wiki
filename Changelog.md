@@ -42,6 +42,10 @@ Version | Release Date
 	* `limit_team` — limit active uses of any perk per team.
 * Fixed leaking the handle for perk description menu on map change.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
+* **Timebomb** & **Fire Timebomb**:
+	* Slightly updated visuals.
+	* Added 25% resistance to all kinds of damage.
+	* Cannot die from headshots.
 * **Spawn Sentry** & **Spawn Dispenser**:
 	* Limited the configurable building amount to a maximum of 3.
 	* Fixed not being able to spawn buildings on anything other than perfect flat ground.
