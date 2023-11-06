@@ -65,31 +65,21 @@ Version | Release Date
 	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped instead of being a Sniper,
 	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
 * Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
-* Rewritten some perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing), below are the summaries.
+* Rewritten some perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing), below are **only summaries**, along with some bug fixes.
 * **PowerPlay**:
 	* Updated visuals.
-	* Replaced full invulnerability with 4000% damage resistance.
-	* Melee weapon is forcibly equipped.
-	* Added speed boost.
-	* Added possibility to get knocked back.
-	* Attacking removes player friction for 1s resulting in more difficult controls and potential to get knocked back easier.
-	* Can no longer capture objectives.
-	* Additionally, for **Scout**:
-		* Removed any knockback whatsoever.
-		* Increased jump height by 25%.
-		* On hit get slowed down by 35%.
-	* Also, for **Heavy**: removed any knockback whatsoever.
+	* Replaced full invulnerability with extremely high damage resistance.
+	* Rebalanced around melee combat with knockback as counter.
+	* On **Scout**: instead of knockback, the player is slowed down when taking damage.
+	* On **Heavy**: the player does not suffer from knockback whatsoever.
 * **Godmode**:
 	* Upon attacking an enemy, that enemy is allowed to deal damage back.
-	* Added 400% damage resistance.
+	* Added high damage resistance.
 	* Can no longer capture objectives.
 * **Bat Swarm**:
 	* Now must be activated/deactivated via voice command.
-	* Activation requires to be frozen and vulnerable for 0.5 - 2.5 seconds (depending on remaining perk time).
-	* Added invulnerability while active.
-	* Reduced speed by 75% while active.
-	* Added knockback resistance (including explosive jumps) while active.
-	* Added 3s speed boost on deactivation.
+	* Activation takes time and leaves the player exposed.
+	* When active, player becomes invulnerable but their movement speed is greatly reduced.
 * **Blind**:
 	* No longer complete darkness, bright landmarks are ever so slightly visible.
 	* UI shows enemy locations.
