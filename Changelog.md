@@ -84,6 +84,9 @@ Version | Release Date
 	* No longer complete darkness, bright landmarks are ever so slightly visible.
 	* UI shows enemy locations.
 	* Damaging an enemy briefly unblinds.
+* **Explode**:
+	* Instead of exploding straight away, the player is confined to a bomb which detonates when the perk ends.
+	* Player survives when the bomb is destroyed, either by them or other players.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
