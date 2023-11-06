@@ -100,8 +100,12 @@ Version | Release Date
 	* Reimplemented "flying" to behave like noclip without clipping through walls.
 * **Strip to Melee**:
 	* Player's weapons are packed into cases and flung in front of them.
-	* Destroying the cases gives that weapon back and restocks all ammo.
+	* Destroying a case gives its weapon back and restocks all ammo.
 	* Teammates can help destroy the cases to share the benefit.
+* **Frozen**
+	* Updated visuals, the player is frozen in place and does not move.
+	* Other players can break the ice statue to free the victim, with flamethrowers being particularly effective.
+	* Enemies contribute to breaking the statue, albeit damaging the victim in the process.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
