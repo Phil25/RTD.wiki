@@ -51,8 +51,8 @@ Version | Release Date
 	* Added 25% resistance to all kinds of damage.
 	* Cannot die from headshots.
 * **Spawn Sentry** & **Spawn Dispenser**:
+	* Fixed not being able to spawn buildings on anything other than perfectly flat ground.
 	* Limited the configurable building amount to a maximum of 3.
-	* Fixed not being able to spawn buildings on anything other than perfect flat ground.
 	* **Spawn Sentry**: disabled in Medieval mode by default.
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
 * **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
