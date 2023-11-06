@@ -61,7 +61,7 @@ Version | Release Date
 * **Drunk Walk**: perk now does nothing on Demoman.
 * Loosened restrictions on some perks to allow use in Randomizer mode:
 	* **Full Übercharge** & **Overheal Bonus** — needs a MediGun equipped instead of being a Medic,
-	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring being a Solider, Pyro, Medic or Sniper,
+	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring to be a Solider, Pyro, Medic or Sniper,
 	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped instead of being a Sniper,
 	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
 * Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
