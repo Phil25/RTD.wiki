@@ -112,11 +112,15 @@ Version | Release Date
 	* Increased movement speed.
 	* Cannot capture objectives.
 * **Team Criticals**:
-	* Updated visuals with an attempt to redirect enemy attention to the player.
+	* Updated visuals in an attempt to redirect enemy attention to the player.
 	* Marks for death.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
+	* After dying, the player must wait at least 3 seconds to revive.
+	* With each revival, less health is regained.
+	* Decreased the invulnerability period on revival.
+	* Cannot capture objectives while dead.
 
 ***
 
