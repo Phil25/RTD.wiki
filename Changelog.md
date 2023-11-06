@@ -111,6 +111,9 @@ Version | Release Date
 	* Player silhouette is briefly shown when bumping into enemies, attacking or taking damage.
 	* Increased movement speed.
 	* Cannot capture objectives.
+* **Team Criticals**:
+	* Updated visuals with an attempt to redirect enemy attention to the player.
+	* Marks for death.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
