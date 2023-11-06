@@ -93,7 +93,11 @@ Version | Release Date
 * **Smite**:
 	* Updated visuals.
 	* Instead of killing the player, the thunder does percentage of max health.
-	* For the duration of the perk, the player is randomly electrocuted for a split second, taking damage but also having crits.
+	* For the duration of the perk, the player is randomly electrocuted for a split second.
+	* During electrocution ticks, the player is granted crits.
+* **Flying**:
+	* Changed the default mode from "noclip" to "flying".
+	* Reimplemented "flying" to behave like noclip without clipping through walls.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
