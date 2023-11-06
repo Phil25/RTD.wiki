@@ -121,6 +121,10 @@ Version | Release Date
 	* With each revival, less health is regained.
 	* Decreased the invulnerability period on revival.
 	* Cannot capture objectives while dead.
+* **Low Gravity**:
+	* Reimplemented to increase jump height instead.
+	* Brief speed boost while jumping.
+	* No fall damage.
 
 ***
 
