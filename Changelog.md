@@ -75,7 +75,7 @@ Version | Release Date
 * **Godmode**:
 	* Upon attacking an enemy, that enemy is allowed to deal damage back.
 	* Added high damage resistance.
-	* Can no longer capture objectives.
+	* Cannot capture objectives.
 * **Bat Swarm**:
 	* Now must be activated/deactivated via voice command.
 	* Activation takes time and leaves the player exposed.
@@ -95,6 +95,7 @@ Version | Release Date
 	* Instead of killing the player, the thunder does percentage of max health.
 	* For the duration of the perk, the player is randomly electrocuted for a split second.
 	* During electrocution ticks, the player is granted crits.
+	* Taking damage increases electrocution frequency.
 * **Flying**:
 	* Changed the default mode from "noclip" to "flying".
 	* Reimplemented "flying" to behave like noclip without clipping through walls.
