@@ -41,6 +41,9 @@ Version | Release Date
 	* `limit_global` — limit active uses of any perk globally.
 	* `limit_team` — limit active uses of any perk per team.
 * Fixed leaking the handle for perk description menu on map change.
+* **Toxic**:
+	* Updated visuals to a new effect which reflects the perk's range.
+	* Increased range.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
 * **Scary Bullets** & **Drug Bullets**: now requires a minimum of 5 damage to trigger the effect (bleed and afterburn are 4).
 * **Timebomb** & **Fire Timebomb**:
