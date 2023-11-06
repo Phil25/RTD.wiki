@@ -87,6 +87,13 @@ Version | Release Date
 * **Explode**:
 	* Instead of exploding straight away, the player is confined to a bomb which detonates when the perk ends.
 	* Player survives when the bomb is destroyed, either by them or other players.
+* **Firework**:
+	* Updated visuals.
+	* Instead of killing the player, they are only set on fire.
+* **Smite**:
+	* Updated visuals.
+	* Instead of killing the player, the thunder does percentage of max health.
+	* For the duration of the perk, the player is randomly electrocuted for a split second, taking damage but also having crits.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
