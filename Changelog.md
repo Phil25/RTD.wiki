@@ -98,6 +98,10 @@ Version | Release Date
 * **Flying**:
 	* Changed the default mode from "noclip" to "flying".
 	* Reimplemented "flying" to behave like noclip without clipping through walls.
+* **Strip to Melee**:
+	* Player's weapons are packed into cases and flung in front of them.
+	* Destroying the cases gives that weapon back and restocks all ammo.
+	* Teammates can help destroy the cases to share the benefit.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
