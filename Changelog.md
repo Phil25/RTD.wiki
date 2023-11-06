@@ -100,8 +100,8 @@ Version | Release Date
 	* During electrocution ticks, the player is granted crits.
 	* Taking damage increases electrocution frequency.
 * **Flying**:
+	* Fixed "flying" mode awkward controls by rewriting them to immitate noclip's.
 	* Changed the default mode from "noclip" to "flying".
-	* Reimplemented "flying" to behave like noclip without clipping through walls.
 * **Strip to Melee**:
 	* Player's weapons are packed into cases and flung in front of them.
 	* Destroying a case gives its weapon back and restocks all ammo.
