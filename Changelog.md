@@ -113,7 +113,7 @@ Version | Release Date
 	* Increased movement speed.
 	* Cannot capture objectives.
 * **Team Criticals**:
-	* Updated visuals in an attempt to redirect enemy attention to the player.
+	* Updated visuals in an attempt to redirect enemy attention towards the player.
 	* Marks for death.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
