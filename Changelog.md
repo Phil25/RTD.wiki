@@ -41,11 +41,14 @@ Version | Release Date
 	* `limit_global` — limit active uses of any perk globally.
 	* `limit_team` — limit active uses of any perk per team.
 * Fixed leaking the handle for perk description menu on map change.
+* New perks added:
+	* **Sunlight Spear**: Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
+	* (more coming up)
 * **Toxic**:
-	* Updated visuals to a new effect which reflects the perk's range.
-	* Increased range.
+	* Updated visuals to a new effect which reflects the perk's range and does not glitch in first person.
+	* Increased default range from 128HU to 192HU.
 * **Full Übercharge**: fixed chance to break another perk when that perk is immediately applied after.
-* **Scary Bullets** & **Drug Bullets**: now requires a minimum of 5 damage to trigger the effect (bleed and afterburn are 4).
+* **Scary Bullets** & **Drug Bullets**: now requires a minimum of 5 damage to trigger the effect (bleed and afterburn deal 4).
 * **Timebomb** & **Fire Timebomb**:
 	* Slightly updated visuals.
 	* Added 25% resistance to all kinds of damage.
