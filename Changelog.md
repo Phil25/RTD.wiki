@@ -124,14 +124,14 @@ Version | Release Date
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
+	* Decreased the invulnerability period on revival.
 	* After dying, the player must wait at least 3 seconds to revive.
 	* With each revival, less health is regained.
-	* Decreased the invulnerability period on revival.
 	* Cannot capture objectives while dead.
 * **Low Gravity**:
 	* Reimplemented to increase jump height instead.
 	* Brief speed boost while jumping.
-	* No fall damage.
+	* No fall damage by default.
 
 ***
 
