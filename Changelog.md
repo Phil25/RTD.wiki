@@ -36,6 +36,7 @@ Version | Release Date
 > ### in development
 * Support for 64 player servers.
 * Prepared support for 100 player servers (waiting for SourceMod 1.12 stable release; if needed, RTD can be recompiled on its development branch).
+* Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
 * Fixed being able to remove a perk by switching classes outside spawn room.
 * New perk config fields:
 	* `no_medieval` — set to `1` to disable any perk in Medieval mode.
@@ -71,7 +72,6 @@ Version | Release Date
 	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring to be a Solider, Pyro, Medic or Sniper,
 	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped instead of being a Sniper,
 	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
-* Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
 * Rewritten some perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing), below are **only summaries**, along with some bug fixes.
 * **PowerPlay**:
 	* Updated visuals.
