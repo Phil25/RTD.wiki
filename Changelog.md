@@ -34,7 +34,8 @@ Version | Release Date
 
 # 2.4.0 [^](#contents)
 > ### in development
-* Support for 64 player servers, untested support for 100 player servers.
+* Support for 64 player servers.
+* Prepared support for 100 player servers (waiting for SourceMod 1.12 stable release; if needed, RTD can be recompiled on its development branch).
 * Fixed being able to remove a perk by switching classes outside spawn room.
 * New perk config fields:
 	* `no_medieval` — set to `1` to disable any perk in Medieval mode.
