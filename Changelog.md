@@ -62,6 +62,7 @@ Version | Release Date
 * **Monochromia**: fixed the monochrome overlay being able to be replaced by another (ex. when Übercharge is applied).
 * **Earthquake**: fixed the effect continuing after the perk was prematurely removed (ex. via command or player death).
 * **Bad Sauce**: perk is now removed when visiting a Resupply Locker.
+* **Powerful Hits**: fixed not having increased damage against buildings.
 * **Tiny Mann**:
 	* Increased default scale from 15% to 35% (barely enough not to enter enemy spawn on Dustbowl).
 	* Added speed boost.
