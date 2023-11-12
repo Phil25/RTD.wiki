@@ -72,6 +72,10 @@ Version | Release Date
 * **Tiny Mann**:
 	* Increased default scale from 15% to 35% (barely enough not to enter enemy spawn on Dustbowl).
 	* Added speed boost.
+* **Hell's Reach**:
+	* Slowdown is now reset after explosions, and must repeat before the next one.
+	* Explosions are much less frequent (4 in 25s), but deal more damage.
+	* No longer launches and ignites player at the end.
 * **Lag**: Added randomization to teleport triggers.
 * **Drunk Walk**: perk now does nothing on Demoman.
 * Loosened restrictions on some perks to allow use in Randomizer mode:
