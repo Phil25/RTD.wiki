@@ -43,9 +43,15 @@ Version | Release Date
 	* `limit_global` — limit active uses of any perk globally (unused by default).
 	* `limit_team` — limit active uses of any perk per team (unused by default).
 * Fixed leaking the handle for perk description menu on map change.
-* New perks added:
+* 8 new perks added:
 	* **Sunlight Spear**: Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
-	* (more coming up)
+	* **Elden Stars**: Conjure a stream of shooting stars that assail the area.
+	* **Frog**: Can move only by jumping.
+	* **Paranoia**: Spy is gonna get you! Or will he?
+	* **Heavy Rockets**: Your rockets fall to the ground as they should.
+	* **Weapon Mixup**: Mixes up attack patterns so even you won't know what's coming.
+	* **Autoheal**: Rapid self healing.
+	* **Team Autoheal**: Healing for self and nearby teammates.
 * **Toxic**:
 	* Updated visuals to a new effect which reflects the perk's range and does not glitch in first person.
 	* Increased default range from 128HU to 192HU.
