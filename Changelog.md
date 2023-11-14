@@ -133,6 +133,7 @@ Version | Release Date
 * **Team Criticals**:
 	* Updated visuals in an attempt to redirect enemy attention towards the player.
 	* Marks for death.
+	* Fixed removing crits from players with the **Criticals** perk.
 * **Mercs Die Twice**:
 	* Fixed being able to actually die when the incoming damage matches current health rounded down.
 	* Player death now shows up in the killfeed (known issue: uses generic kill icon, regardless of weapon).
