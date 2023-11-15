@@ -1395,3 +1395,18 @@ Effects are hearable/visible only to the player with the perk.
 
 ### Tags
 paranoia, bad
+
+***
+
+# Heavy Rockets [^](#perk-list-)
+```diff
+- 78.  heavyrockets
+```
+### Description
+Rockets from Rocket Launchers are affected by gravity and start falling to the ground.
+
+### Settings
+* `"sharpness" "8"` — How sharp rockets turn towards ground (1 - 100, but should be under 20 for decent effect).
+
+### Tags
+heavyrockets, heavy, rockets, bad
