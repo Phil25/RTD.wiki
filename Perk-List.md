@@ -81,14 +81,14 @@
 71 | **[A Call Beyond](#a-call-beyond-)** | Summon homing projectiles from beyond.
 72 | _[Smite](#smite-)_ | Get struck by lightning and electrocuted.
 73 | **[Overheal Bonus](#overheal-bonus-)** | Boosts MediGun overheal.
-73 | **[Sunlight Spear](#sunlight-spear-)** | Hurl a spear of lightning, dealing moderate damage.
-73 | **[Elden Stars](#elden-stars-)** | Conjure a stream of shooting stars that assail the area.
-72 | _[Frog](#frog-)_ | Can move only by jumping.
-72 | _[Paranoia](#paranoia-)_ | Spy is gonna get you! Or will he?
-72 | _[Heavy Rockets](#heavy-rockets-)_ | Your rockets fall to the ground, as they should.
-72 | _[Weapon Mixup](#weapon-mixup-)_ | Mixes up attack patterns so even you won't know what's coming.
-73 | **[Autoheal](#autoheal-)** | Rapid self healing.
-73 | **[Team Autoheal](#team-autoheal-)** | Healing for self and nearby teammates.
+74 | **[Sunlight Spear](#sunlight-spear-)** | Hurl a spear of lightning, dealing moderate damage.
+75 | **[Elden Stars](#elden-stars-)** | Conjure a stream of shooting stars that assail the area.
+76 | _[Frog](#frog-)_ | Can move only by jumping.
+77 | _[Paranoia](#paranoia-)_ | Spy is gonna get you! Or will he?
+78 | _[Heavy Rockets](#heavy-rockets-)_ | Your rockets fall to the ground, as they should.
+79 | _[Weapon Mixup](#weapon-mixup-)_ | Mixes up attack patterns so even you won't know what's coming.
+80 | **[Autoheal](#autoheal-)** | Rapid self healing.
+81 | **[Team Autoheal](#team-autoheal-)** | Healing for self and nearby teammates.
 
 # Perk Ideas [^](#contents)
 Here be perk ideas contributed by me and community members.
