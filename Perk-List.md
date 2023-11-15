@@ -69,17 +69,17 @@
 59 | **[Long Melee](#long-melee-)** | Extends melee range.
 60 | **[Hat Throw](#hat-throw-)** | Throw hats to damage enemies.
 61 | **[Madaras Whistle](#madaras-whistle-)** | Summon an alligator under yourself.
-62 | _[Sickness](#sickness-)_ | Violent coughing dealing damage.
+62 | _[Sickness](#sickness-)_ | Violent coughing which deals damage.
 63 | _[Wasted Roll](#wasted-roll-)_ | Roll is wasted.
 64 | **[Mercs Die Twice](#mercs-die-twice-)** | Revive yourself after death.
-65 | _[Drunk Walk](#drunk-walk-)_ | Difficulty walking straight.
-66 | _[Hell's Reach](#hells-reach-)_ | Get damaged from Hell itself.
+65 | _[Drunk Walk](#drunk-walk-)_ | Difficulty walking straight, unless you're used to it.
+66 | _[Hell's Reach](#hells-reach-)_ | Gradually slow down then deal damage periodically.
 67 | _[Cursed Projectiles](#cursed-projectiles-)_ | Projectiles turn against you.
-68 | _[Vampire](#vampire-)_ | Deal damage to survive.
-69 | **[Bat Swarm](#bat-swarm-)** | Surround yourself with deadly bats.
+68 | _[Vampire](#vampire-)_ | Makes player lose health unless they attack others.
+69 | **[Bat Swarm](#bat-swarm-)** | Surround yourself with deadly bats at the cost of movement speed.
 70 | **[Pumpkin Trail](#pumpkin-trail-)** | Direct a pumpkin attack at foes.
-71 | **[A Call Beyond](#a-call-beyond-)** | Unleash Hell from the nightmares.
-72 | _[Smite](#smite-)_ | Get smite by thunder.
+71 | **[A Call Beyond](#a-call-beyond-)** | Summon homing projectiles from beyond.
+72 | _[Smite](#smite-)_ | Get struck by lightning and electrocuted.
 73 | **[Overheal Bonus](#overheal-bonus-)** | Boosts MediGun overheal.
 
 # Perk Ideas [^](#contents)
