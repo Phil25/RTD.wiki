@@ -1410,3 +1410,20 @@ Rockets from Rocket Launchers are affected by gravity and start falling to the g
 
 ### Tags
 heavyrockets, heavy, rockets, bad
+
+***
+
+# Weapon Mixup [^](#perk-list-)
+```diff
+- 78.  weaponmixup
+```
+### Description
+Instantly switch to the next weapon after firing a shot with the current one.
+
+### Class limits
+Any except Heavy — Minigun was a tough case for this one (still available in Randomizer, it's glitchy but ok enough for that situation).
+
+### No settings
+
+### Tags
+weaponmixup, weapon, mixup, switch, bad
