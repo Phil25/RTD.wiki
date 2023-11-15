@@ -38,11 +38,11 @@ Version | Release Date
 * Prepared support for 100 player servers (waiting for SourceMod 1.12 stable release; if needed, RTD can be recompiled on its development branch).
 * Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
 * Fixed being able to remove a perk by switching classes outside spawn room.
+* Fixed leaking the handle for perk description menu on map change.
 * New perk config fields:
 	* `no_medieval` — set to `1` to disable any perk in Medieval mode.
 	* `limit_global` — limit active uses of any perk globally.
 	* `limit_team` — limit active uses of any perk per team (unused by default).
-* Fixed leaking the handle for perk description menu on map change.
 * 8 new perks added:
 	* **Sunlight Spear**: Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
 	* **Elden Stars**: Conjure a stream of shooting stars that assail the area.
