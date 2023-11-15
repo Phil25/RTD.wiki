@@ -1322,3 +1322,43 @@ Medic
 
 ### Tags
 overhealbonus, overheal, bonus, medic, healing, heal, good
+
+***
+
+# Sunlight Spear [^](#perk-list-)
+```diff
++ 74.  sunlightspear
+```
+### Description
+Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
+
+### Settings
+* `"ticks" "5"` — Number of electrocution ticks (0.1s each).
+* `"slowdown" "0.2"` — Movement speed multiplier during electrocution when hitting enemies.
+* `"ally_speed" "2.0"` — Duration in seconds of speed boost when hitting teammates.
+* `"rate" "1.0"` — Attack rate.
+* `"speed" "1600"` — Projectile speed.
+* `"damage" "10.0"` — Damage per tick, first tick deals double.
+
+### Tags
+sunlightspear, sun, light, sunlight, spear, lightning, good
+
+***
+
+# Sunlight Spear [^](#perk-list-)
+```diff
++ 74.  sunlightspear
+```
+### Description
+Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
+
+### Settings
+* `"ticks" "5"` — Number of electrocution ticks (0.1s each).
+* `"slowdown" "0.2"` — Movement speed multiplier during electrocution when hitting enemies.
+* `"ally_speed" "2.0"` — Duration in seconds of speed boost when hitting teammates.
+* `"rate" "1.0"` — Attack rate.
+* `"speed" "1600"` — Projectile speed.
+* `"damage" "10.0"` — Damage per tick, first tick deals double.
+
+### Tags
+sunlightspear, sun, light, sunlight, spear, lightning, good
