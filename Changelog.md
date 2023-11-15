@@ -48,7 +48,7 @@ Version | Release Date
 	* **Elden Stars**: Conjure a stream of shooting stars that assail the area.
 	* **Frog**: Can move only by jumping.
 	* **Paranoia**: Spy is gonna get you! Or will he?
-	* **Heavy Rockets**: Your rockets fall to the ground as they should.
+	* **Heavy Rockets**: Your rockets fall to the ground, as they should.
 	* **Weapon Mixup**: Mixes up attack patterns so even you won't know what's coming.
 	* **Autoheal**: Rapid self healing.
 	* **Team Autoheal**: Healing for self and nearby teammates.
