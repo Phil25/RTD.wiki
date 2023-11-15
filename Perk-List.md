@@ -1379,3 +1379,19 @@ You can move in any direction, but this movement is jumping.
 
 ### Tags
 frog, jump, jumping, bad
+
+***
+
+# Paranoia [^](#perk-list-)
+```diff
+- 77.  paranoia
+```
+### Description
+Player starts hearing Spy voices and cloak/disguise noises all around them.
+Briefly, fake Spy disguise smoke can be seen moving about.
+Effects are hearable/visible only to the player with the perk.
+
+### No settings
+
+### Tags
+paranoia, bad
