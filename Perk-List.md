@@ -1415,15 +1415,48 @@ heavyrockets, heavy, rockets, bad
 
 # Weapon Mixup [^](#perk-list-)
 ```diff
-- 78.  weaponmixup
+- 79.  weaponmixup
 ```
 ### Description
 Instantly switch to the next weapon after firing a shot with the current one.
 
 ### Class limits
-Any except Heavy — Minigun was a tough case for this one (still available in Randomizer, it's glitchy but ok enough for that situation).
+Any except Heavy — Minigun was a tough case for this one (still available in Randomizer, it's glitchy but ok enough).
 
 ### No settings
 
 ### Tags
 weaponmixup, weapon, mixup, switch, bad
+
+***
+
+# Autoheal [^](#perk-list-)
+```diff
++ 80.  autoheal
+```
+### Description
+Rapid self healing.
+
+### Settings
+* `"rate" "0.1"` — Rate of regen.
+* `"health" "4"` — Health gained each regen tick.
+
+### Tags
+autoheal, auto, heal, health, healing, regenerate, regeneration, good
+
+***
+
+# Team Autoheal [^](#perk-list-)
+```diff
++ 81.  teamautoheal
+```
+### Description
+Healing for self and nearby teammates.
+
+### Settings
+* `"range" "270"` — Range of the healing radius.
+* `"rate" "0.1"` — Rate of regen.
+* `"health" "2"` — Health gained each regen tick.
+
+### Tags
+teamautoheal, team, auto, heal, autoheal, health, healing, regenerate, regeneration, good
