@@ -6,7 +6,7 @@ This checklist is for me so I won't forget anything when releasing a new version
 	* **perks.sp**
 	* **rtd2_perks.phrases.txt**
 	* **rtd2.phrases.txt** (optional)
-	* **updater.txt** (do it at the end)
+	* **update.txt** (do it at the end)
 1. Bump version in **rtd.sp**.
 1. Update **updater.txt** and the SMX file.
 1. Package everything into a zip file using `makezip.sh`.
