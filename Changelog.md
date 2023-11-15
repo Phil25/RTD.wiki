@@ -72,10 +72,6 @@ Version | Release Date
 * **Tiny Mann**:
 	* Increased default scale from 15% to 35% (barely enough not to enter enemy spawn on Dustbowl).
 	* Added speed boost.
-* **Hell's Reach**:
-	* Slowdown is now reset after explosions, and must repeat before the next one.
-	* Explosions are much less frequent (4 in 25s), but deal more damage.
-	* No longer launches and ignites player at the end.
 * **Lag**: Added randomization to teleport triggers.
 * **Drunk Walk**: perk now does nothing on Demoman.
 * Loosened restrictions on some perks to allow use in Randomizer mode:
@@ -132,6 +128,9 @@ Version | Release Date
 	* Cannot capture objectives.
 * **Team Criticals**:
 	* Fixed removing crits from players with the **Criticals** perk.
+	* Now works in tandem with other players' **Criticals** and **Team Criticals** such that two minicrit effects on a player are added up to grant them full crits.
+		* For example, if **Team Criticals** is configured for minicrits, when two players with this effect meet, they will compliment each other and have full crits.
+		* This effect is not noticable by default because both perks are configured to full crits anyway, however, it will come handy for the future.
 	* Updated visuals in an attempt to redirect enemy attention towards the player.
 	* Marks for death.
 * **Mercs Die Twice**:
@@ -145,6 +144,10 @@ Version | Release Date
 	* Reimplemented to increase jump height instead.
 	* Brief speed boost while jumping.
 	* No fall damage by default.
+* **Hell's Reach**:
+	* Slowdown is now reset after explosions, and must repeat before the next one.
+	* Explosions are much less frequent, but deal more damage.
+	* No longer launches or ignites player at the end.
 
 ***
 
