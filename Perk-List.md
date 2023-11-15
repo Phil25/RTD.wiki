@@ -235,9 +235,6 @@ lowgravity, low, gravity, grav, jump, good
 ### Description
 Gives roller's MediGun infinite Übercharge for the perk's duration.
 
-### Class limits
-Medic
-
 ### No settings
 
 ### Tags
@@ -253,7 +250,16 @@ fullubercharge, full, ubercharge, uber, charge, max, maximum, medic, good
 Turns roller as transparent as specified alpha value.
 
 ### Settings
-* `"alpha" "0"` — 0-255, where 0 = completely invisible, 255 = completely visible
+* `"alpha" "0"` — 0-255, where 0 = completely invisible, 255 = completely visible.
+* `"blink_on_foe" "0"` — Do not blink when bumping into enemies.
+* `"blink_on_foe" "1"` — Blink when bumping into enemies. _(default)_
+* `"blink_on_bump" "0"` — Do not blink when bumping into anything. _(default)_
+* `"blink_on_bump" "1"` — Blink when bumping into anything.
+* `"blink_on_hurt" "0"` — Do not blink when taking damage.
+* `"blink_on_hurt" "1"` — Blink when taking damage. _(default)_
+* `"blink_on_fire" "0"` — Do not blink when attacking.
+* `"blink_on_fire" "1"` — Blink when attacking. _(default)_
+* `"blink_rate" "0.5"` — Max frequency of blinks in seconds.
 
 ### Tags
 invisibility, cloak, invis, transparent, good
