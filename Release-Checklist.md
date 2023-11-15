@@ -3,9 +3,8 @@ This checklist is for me so I won't forget anything when releasing a new version
 1. 7 files need to be changed to add a new perk:
 	* **Perk's source file**
 	* **rtd2_perks.default.cfg**
-	* **includes.sp**
+	* **perks.sp**
 	* **rtd2_perks.phrases.txt**
-	* **manager.sp** (optional)
 	* **rtd2.phrases.txt** (optional)
 	* **updater.txt** (do it at the end)
 1. Bump version in **rtd.sp**.
