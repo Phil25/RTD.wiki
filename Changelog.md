@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date
 -|-
-[2.4.0](#240-) | in development
+[2.4.0](#240-) | 15 Nov 2023
 [2.3.6-pre1](#236-pre1-) | 27 Jul 2023
 [2.3.5](#235-) | 11 Dec 2022
 [2.3.4](#234-) | 10 Dec 2022
@@ -33,7 +33,7 @@ Version | Release Date
 ***
 
 # 2.4.0 [^](#contents)
-> ### in development
+> ### 15 Nov 2023
 * Support for 64 player servers.
 * Prepared support for 100 player servers (waiting for SourceMod 1.12 stable release; if needed, RTD can be recompiled on its development branch).
 * Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
