@@ -1345,20 +1345,20 @@ sunlightspear, sun, light, sunlight, spear, lightning, good
 
 ***
 
-# Sunlight Spear [^](#perk-list-)
+# Elden Stars [^](#perk-list-)
 ```diff
-+ 74.  sunlightspear
++ 75.  eldenstars
 ```
 ### Description
-Hurl a spear of lightning at foes or friends, dealing moderate damage and slowdown, or speed boosting teammates.
+Conjure a stream of shooting stars that assail the area.
+The main spell travels slowly and spews out many small, short-lived homing projectiles that deal little damage.
+There can be one such spell active at a time — casting a new one destroys the previous.
 
 ### Settings
-* `"ticks" "5"` — Number of electrocution ticks (0.1s each).
-* `"slowdown" "0.2"` — Movement speed multiplier during electrocution when hitting enemies.
-* `"ally_speed" "2.0"` — Duration in seconds of speed boost when hitting teammates.
 * `"rate" "1.0"` — Attack rate.
-* `"speed" "1600"` — Projectile speed.
-* `"damage" "10.0"` — Damage per tick, first tick deals double.
+* `"lifetime" "3.5"` — Lifetime in seconds of the small projectile.
+* `"speed" "200"` — Speed of the small projectile.
+* `"damage" "15"` — Damage of the small projectile, susceptible to falloff.
 
 ### Tags
-sunlightspear, sun, light, sunlight, spear, lightning, good
+eldenstars, elden, stars, good
