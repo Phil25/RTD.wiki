@@ -37,6 +37,7 @@ Version | Release Date
 * Support for 64 player servers.
 * Prepared support for 100 player servers (waiting for SourceMod 1.12 stable release; if needed, RTD can be recompiled on its development branch).
 * Code for every single perk has been revisited and rewritten where applicable — if there's a new bug it comes from this update.
+* Rewritten some perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing), this changelog contains the summaries.
 * Fixed being able to remove a perk by switching classes outside spawn room.
 * Fixed leaking the handle for perk description menu on map change.
 * New perk config fields:
@@ -52,6 +53,11 @@ Version | Release Date
 	* **Weapon Mixup**: Mixes up attack patterns so even you won't know what's coming.
 	* **Autoheal**: Rapid self healing.
 	* **Team Autoheal**: Healing for self and nearby teammates.
+* Loosened restrictions on some perks to allow use in Randomizer mode:
+	* **Full Übercharge** & **Overheal Bonus** — needs a MediGun equipped only, instead of requiring to be a Medic,
+	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring to be a Solider, Pyro, Medic or Sniper,
+	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped only, instead of requiring to be a Sniper,
+	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
 * **Toxic**:
 	* Updated visuals to a new effect which reflects the perk's range and does not glitch in first person.
 	* Increased default range from 128HU to 192HU.
@@ -74,12 +80,6 @@ Version | Release Date
 	* Added speed boost.
 * **Lag**: Added randomization to teleport triggers.
 * **Drunk Walk**: perk now does nothing on Demoman.
-* Loosened restrictions on some perks to allow use in Randomizer mode:
-	* **Full Übercharge** & **Overheal Bonus** — needs a MediGun equipped instead of being a Medic,
-	* **Homing Projectiles** & **Cursed Projectiles** — needs a home-able projectile-based weapon only, instead of additionally requiring to be a Solider, Pyro, Medic or Sniper,
-	* **Full Rifle Charge** — needs a Sniper Rifle or Bow equipped instead of being a Sniper,
-	* **Extra Throwables** — needs a throwable weapon equipped only, instead of additionally requiring to be a Scout, Heavy or Sniper.
-* Rewritten some perks according to the [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing), below are **only summaries**, along with some bug fixes.
 * **PowerPlay**:
 	* Updated visuals.
 	* Replaced full invulnerability with extremely high damage resistance.
