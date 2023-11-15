@@ -130,7 +130,7 @@ Version | Release Date
 	* Fixed removing crits from players with the **Criticals** perk.
 	* Now works in tandem with other players' **Criticals** and **Team Criticals** such that two minicrit effects on a player are added up to grant them full crits.
 		* For example, if **Team Criticals** is configured for minicrits, when two players with this effect meet, they will compliment each other and have full crits.
-		* This effect is not noticable by default because both perks are configured to full crits anyway, however, it will come handy for the future.
+		* This effect is not noticable by default because both perks are configured to full crits anyway.
 	* Updated visuals in an attempt to redirect enemy attention towards the player.
 	* Marks for death.
 * **Mercs Die Twice**:
