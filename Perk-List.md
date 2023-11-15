@@ -1362,3 +1362,20 @@ There can be one such spell active at a time — casting a new one destroys the 
 
 ### Tags
 eldenstars, elden, stars, good
+
+***
+
+# Frog [^](#perk-list-)
+```diff
+- 76.  frog
+```
+### Description
+You can move in any direction, but this movement is jumping.
+
+### Settings
+* `"rate" "0.5"` — Wait time in seconds after landing until player can jump.
+* `"vertical" "300.0"` — Vertical jump velocity (should be high enough to lift player off ground).
+* `"horizontal" "600.0"` — Horizontal jump velocity.
+
+### Tags
+frog, jump, jumping, bad
