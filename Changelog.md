@@ -111,7 +111,7 @@ Version | Release Date
 	* During electrocution ticks, the player is granted crits.
 	* Taking damage increases electrocution frequency.
 * **Flying**:
-	* Fixed "flying" mode awkward controls by rewriting them to immitate noclip's.
+	* Fixed "flying" mode awkward controls by rewriting them to imitate noclip's.
 	* Changed the default mode from "noclip" to "flying".
 * **Strip to Melee**:
 	* Player's weapons are packed into cases and flung in front of them.
@@ -130,7 +130,7 @@ Version | Release Date
 	* Fixed removing crits from players with the **Criticals** perk.
 	* Now works in tandem with other players' **Criticals** and **Team Criticals** such that two minicrit effects on a player are added up to grant them full crits.
 		* For example, if **Team Criticals** is configured for minicrits, when two players with this effect meet, they will compliment each other and have full crits.
-		* This effect is not noticable by default because both perks are configured to full crits anyway.
+		* This effect is not noticeable by default because both perks are configured to full crits anyway.
 	* Updated visuals in an attempt to redirect enemy attention towards the player.
 	* Marks for death.
 * **Mercs Die Twice**:
