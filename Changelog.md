@@ -40,7 +40,7 @@ Version | Release Date
 * Fixed being able to remove a perk by switching classes outside spawn room.
 * New perk config fields:
 	* `no_medieval` — set to `1` to disable any perk in Medieval mode.
-	* `limit_global` — limit active uses of any perk globally (unused by default).
+	* `limit_global` — limit active uses of any perk globally.
 	* `limit_team` — limit active uses of any perk per team (unused by default).
 * Fixed leaking the handle for perk description menu on map change.
 * 8 new perks added:
