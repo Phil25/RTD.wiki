@@ -129,15 +129,17 @@ _Weak Legs_ | Increases fall damage
 + 0. godmode
 ```
 ### Description
-The roller does not take any damage from others and deal damage to themselves with a selected rule.
-Sparks are floating around the roller to indicate godmode.
+Player does not take any damage from others and deal damage to themselves with a selected rule.
+They are surrounded by white aura.
+However, if damage is dealt to another player, that player is able to retaliate back, albeit they will fight against heavy resistance.
 
 ### Settings
 * `"mode" "-1"` — No self damage.
 * `"mode" "0"` — No self damage, but keep pushback for explosive jumping. _(default)_
 * `"mode" "1"` — Deal self damage normally.
 * `"uber" "0"` — Do not Übercharge player. _(default)_
-* `"uber" "1"` — Übercharge player. (interferes with MvM's Übercharge Canteen; helpful in custom gamemodes)
+* `"uber" "1"` — Übercharge player (interferes with MvM's Übercharge Canteen; helpful in custom gamemodes).
+* `"resistance" "0.2"` — Damage multiplier from attacked players (does nothing when uber mode is enabled).
 
 ### Tags
 godmode, god, mode, invincible, invulnerable, good
@@ -152,7 +154,7 @@ godmode, god, mode, invincible, invulnerable, good
 The roller damages enemy players in specified radius, interval and damage.
 
 ### Settings
-* `"radius" "128.0"` — Toxic cloud radius.
+* `"radius" "192.0"` — Toxic cloud radius.
 * `"interval" "0.2"` — Interval in seconds damaging occurs.
 * `"damage" "20.0"` — Amount of damage dealt.
 
@@ -199,8 +201,8 @@ increasedspeed, increased, speed, boost, fast, faster, good
 Turns on noclip or flying on roller.
 
 ### Settings
-* `"mode" "0"` — Flying.
-* `"mode" "1"` — Noclip. _(default)_
+* `"mode" "0"` — Flying. _(default)_
+* `"mode" "1"` — Noclip.
 
 ### Tags
 flying, noclip, noclipping, fly, ghost, good
@@ -212,10 +214,14 @@ flying, noclip, noclipping, fly, ghost, good
 + 5. lowgravity
 ```
 ### Description
-Sets roller's gravity to their default.
+Sets roller's gravity or increases their jump height to the multiplier.
 
 ### Settings
-* `"multiplier" "0.25"` — gravity multiplier.
+* `"multiplier" "0.5"` — gravity/jump height multiplier.
+* `"jump_mode" "0"` — Lowers gravity.
+* `"jump_mode" "1"` — Increases jump height. _(default)_
+* `"fall_damage" "0"` — Disables fall damage. _(default)_
+* `"fall_damage" "1"` — Does not disable fall damage.
 
 ### Tags
 lowgravity, low, gravity, grav, jump, good
