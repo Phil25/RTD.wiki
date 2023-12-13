@@ -370,8 +370,8 @@ spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, 
 ### Description
 Roller's rockets, flares, arrows, bolts and energy balls are locking onto enemies.
 
-### Class limits
-Soldier, Pyro, Medic and Sniper - only ones which have eligible weapons.
+### Weapon limits
+Rocket Launchers, Flare Guns, Bows, Crossbows, Engineer Particle Guns.
 
 ### Settings
 * `"crits" "0"` — No Crits. _(default)_
@@ -390,8 +390,8 @@ homingprojectiles, crits, crit, criticals, critical, homing, projectile, project
 ### Description
 Upon zooming in Sniper Rifles or Bows, the charge meter is filled up instantly.
 
-### Class limits
-Sniper
+### Weapon limits
+Sniper Rifles, Bows
 
 ### No settings
 
@@ -405,12 +405,15 @@ fullriflecharge, instant, full, maximum, charge, rifle, sniper, good
 - 15. explode
 ```
 ### Description
-Fire up the `explode` command on the roller.
+Binds roller to a bomb which explodes them once the perk ends.
+The bomb can be destroyed to free the victim, potentially with the help of other players.
 
-### No settings
+### Settings
+* `"range" "128"` — Range of the bomb tether, the player cannot move outside of it.
+* `"health" "1000"` — Bomb's health.
 
 ### Tags
-explode, blow, up, blowup, death, die, notimer, bad
+explode, blow, up, blowup, death, die, bad
 
 ***
 
