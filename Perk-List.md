@@ -207,6 +207,7 @@ increasedspeed, increased, speed, boost, fast, faster, good
 ```
 ### Description
 Turns on noclip or flying on roller.
+Flying means noclip controls but without noclipping through solid objects.
 
 ### Settings
 * `"mode" "0"` — Flying. _(default)_
@@ -223,6 +224,7 @@ flying, noclip, noclipping, fly, ghost, good
 ```
 ### Description
 Sets roller's gravity or increases their jump height to the multiplier.
+If jump height increase mode is selected, it will also feature a slight speed boost when jumping.
 
 ### Settings
 * `"multiplier" "0.5"` — gravity/jump height multiplier.
@@ -255,7 +257,10 @@ fullubercharge, full, ubercharge, uber, charge, max, maximum, medic, good
 + 7. invisibility
 ```
 ### Description
-Turns roller as transparent as specified alpha value.
+Turns roller as transparent as the `alpha` value.
+Each blink setting specifies when the player silhouette should be briefly shown.
+Player silhouette effect does not follow the player, but it lingers in its place for a little bit.
+However, it won't be shown more often than specified by `blink_rate` interval.
 
 ### Settings
 * `"alpha" "0"` — 0-255, where 0 = completely invisible, 255 = completely visible.
