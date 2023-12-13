@@ -333,10 +333,12 @@ infiniteammo, inf, infinite, ammo, resupply, reload, good
 + 11. scarybullets
 ```
 ### Description
-Roller's attack stuns the victim for specified amount of seconds.
+Roller's attacks stun victims for specified amount of seconds.
+Default required damage to trigger the effect is `5`, this is mostly to make bleed or afterburn less overpowered.
 
 ### Settings
 * `"duration" "3"` — Stun duration.
+* `"min_damage" "5"` — Minimum amount of damage required to trigger the effect.
 
 ### Tags
 scarybullets, scary, bullets, stun, spooky, halloween, good
@@ -349,11 +351,12 @@ scarybullets, scary, bullets, stun, spooky, halloween, good
 ```
 ### Description
 Roller can spawn a Sentry Gun upon a voice command.
+The `amount` will be capped at 3 for technical (and ethical) reasons.
 
 ### Settings
 * `"level" "2"` — Sentry level, 0 = minisentry.
 * `"keep" "0"` — Keep sentry after perk's end.
-* `"amount" "1"` — Amount of sentries that can be placed.
+* `"amount" "1"` — Amount of sentries that can be placed (max 3).
 
 ### Tags
 spawnsentry, instant, spawn, turret, sentry, gun, voice, voicecommand, command, good
