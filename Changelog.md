@@ -1,35 +1,44 @@
 # Contents
-Version | Release Date
+Version | Release Date | Milestone
+-|-|-
+[2.4.1](#241-) | in development | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
+[2.4.0](#240-) | 15 Nov 2023 | -
+[2.3.6-pre1](#236-pre1-) | 27 Jul 2023 | -
+[2.3.5](#235-) | 11 Dec 2022 | -
+[2.3.4](#234-) | 10 Dec 2022 | -
+[2.3.3](#233-) | 8 May 2021 | -
+[2.3.2](#232-) | 3 May 2020 | -
+[2.3.1](#231-) | 25 Mar 2019 | -
+[2.3.0](#230-) | 23 Dec 2018 | -
+[2.2.0](#220-) | 20 Oct 2018 | -
+[2.1.0](#210-) | 7 Oct 2018 | -
+[2.0.0](#200-) | 30 Sep 2018 | -
 -|-
-[2.4.0](#240-) | 15 Nov 2023
-[2.3.6-pre1](#236-pre1-) | 27 Jul 2023
-[2.3.5](#235-) | 11 Dec 2022
-[2.3.4](#234-) | 10 Dec 2022
-[2.3.3](#233-) | 8 May 2021
-[2.3.2](#232-) | 3 May 2020
-[2.3.1](#231-) | 25 Mar 2019
-[2.3.0](#230-) | 23 Dec 2018
-[2.2.0](#220-) | 20 Oct 2018
-[2.1.0](#210-) | 7 Oct 2018
-[2.0.0](#200-) | 30 Sep 2018
+[1.02](#102-) | 5 May 2016 | -
+[1.01](#101-) | 27 Apr 2016 | -
+[1.0](#10-) | 27 Apr 2016 | -
 -|-
-[1.02](#102-) | 5 May 2016
-[1.01](#101-) | 27 Apr 2016
-[1.0](#10-) | 27 Apr 2016
--|-
-[0.99](#099-) | 24 Apr 2016
-[0.98](#098-) | 22 Apr 2016
-[0.97](#097-) | 6 Apr 2016
-[0.96](#096-) | 3 Apr 2016
-[0.95](#095-) | 26 Mar 2016
-[0.94](#094-) | 12 Mar 2016
-[0.93](#093-) | 2 Mar 2016
-[0.92](#092-) | 7 Feb 2016
-[0.911](#0911-) | 5 Feb 2016
-[0.91](#091-) | 4 Feb 2016
-[0.9](#09-) | 3 Feb 2016
+[0.99](#099-) | 24 Apr 2016 | -
+[0.98](#098-) | 22 Apr 2016 | -
+[0.97](#097-) | 6 Apr 2016 | -
+[0.96](#096-) | 3 Apr 2016 | -
+[0.95](#095-) | 26 Mar 2016 | -
+[0.94](#094-) | 12 Mar 2016 | -
+[0.93](#093-) | 2 Mar 2016 | -
+[0.92](#092-) | 7 Feb 2016 | -
+[0.911](#0911-) | 5 Feb 2016 | -
+[0.91](#091-) | 4 Feb 2016 | -
+[0.9](#09-) | 3 Feb 2016 | -
 
 ***
+***
+
+# 2.4.1 [^](#contents)
+> ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/1)
+* Fixed resistances and speed persisting across perk removal due to class change while in spawn, most prominently with **PowerPlay** ([#79](https://github.com/Phil25/RTD/issues/79)).
+* Updated Russian translations, thanks [@Blueberry](https://github.com/Blueberryy) ([#62](https://github.com/Phil25/RTD/pull/62))!
+* Updated Polish translations.
+
 ***
 
 # 2.4.0 [^](#contents)
