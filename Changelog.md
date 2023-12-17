@@ -36,7 +36,7 @@ Version | Release Date | Milestone
 # 2.4.1 [^](#contents)
 > ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/1)
 * Fixed resistances and altered movement speed persisting across some perks' removal due to class change while in spawn (most prominently **PowerPlay**'s) ([#79](https://github.com/Phil25/RTD/issues/79)).
-* Fixed compilation warnings when compiling RTD without Updater or neither of the Friendly plugin includes.
+* Fixed compilation warnings when compiling RTD without Updater or neither of the Friendly plugin include files.
 * Added failsafes to parts of perk handling in order to minimize consequences of unforeseen errors.
 * Updated Russian translations, thanks [@Blueberry](https://github.com/Blueberryy) ([#62](https://github.com/Phil25/RTD/pull/62))!
 * Updated Polish translations.
