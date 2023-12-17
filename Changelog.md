@@ -35,7 +35,7 @@ Version | Release Date | Milestone
 
 # 2.4.1 [^](#contents)
 > ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/1)
-* Fixed resistances and speed persisting across perk removal due to class change while in spawn, most prominently with **PowerPlay** ([#79](https://github.com/Phil25/RTD/issues/79)).
+* Fixed resistances and speed persisting across some perks' removal due to class change while in spawn (most prominently **PowerPlay**'s) ([#79](https://github.com/Phil25/RTD/issues/79)).
 * Updated Russian translations, thanks [@Blueberry](https://github.com/Blueberryy) ([#62](https://github.com/Phil25/RTD/pull/62))!
 * Updated Polish translations.
 
