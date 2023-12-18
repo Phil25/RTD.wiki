@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -|-|-
-[2.4.1](#241-) | in development | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
+[2.4.1](#241-) | 18 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
 [2.4.0](#240-) | 15 Nov 2023 | -
 [2.3.6-pre1](#236-pre1-) | 27 Jul 2023 | -
 [2.3.5](#235-) | 11 Dec 2022 | -
@@ -34,7 +34,7 @@ Version | Release Date | Milestone
 ***
 
 # 2.4.1 [^](#contents)
-> ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/1)
+> ### 18 Dec 2023 ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/1)
 * Fixed resistances and altered movement speed persisting across some perks' removal due to class change while in spawn (most prominently **PowerPlay**'s) ([#79](https://github.com/Phil25/RTD/issues/79)).
 * Fixed compilation warnings when compiling RTD without Updater or neither of the Friendly plugins' include files.
 * Added failsafes to parts of perk handling in order to minimize consequences of unforeseen errors.
