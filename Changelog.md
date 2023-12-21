@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -|-|-
+[2.4.2](#242-) | in development | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
 [2.4.1](#241-) | 18 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
 [2.4.0](#240-) | 15 Nov 2023 | -
 [2.3.6-pre1](#236-pre1-) | 27 Jul 2023 | -
@@ -31,6 +32,12 @@ Version | Release Date | Milestone
 [0.9](#09-) | 3 Feb 2016 | -
 
 ***
+***
+
+# 2.4.2 [^](#contents)
+> ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/3)
+* Logging ConVar changed to be enabled by default (`sm_rtd2_log` = `1`).
+
 ***
 
 # 2.4.1 [^](#contents)
