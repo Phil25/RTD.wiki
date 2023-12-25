@@ -42,6 +42,36 @@ Version | Release Date | Milestone
 	* `/tf/cfg/sourcemod/plugin.rtd.cfg` may be deleted and RTD will regenerate an up-to-date one.
 * Logging and chat messages have been more standardized throughout the plugin.
 * Added `sm_rtd2_logging` ConVar through which server operators can specify what to log (TODO: link convar docs).
+* Buffed **PowerPlay** (check out [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5Uho-i_rpefjpn4mBGlLWrel_5rsBtLC-RVvs/edit?usp=sharing) for details and reasoning):
+	* Removed the following effects from [2.4.0](#240-):
+		* Vaccinator resistances (they were visual anyway).
+		* Knockback increase (custom handled now).
+	* Retained the following effects from [2.4.0](#240-) (i.e. no change):
+		* Full crits.
+		* Extremely high damage resistance.
+		* Increased speed.
+		* Airblast resistance.
+		* Melee-oriented.
+		* Friction loss on swing.
+		* Custom visual effects.
+	* Friction is regained when the hit lands.
+	* 100% base knockback resistance.
+	* Taking damage has different effect based on type:
+		* **Bullets**: +50% knockback.
+		* **Explosions**: +25% knockback and a chance to knock some classes off ground.
+		* **Flames**: 10% slowdown (25% if crits).
+		* **Bleed** / **afterburn**: Deal at least 1 damage.
+		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3s until they land a critical hit or switch weapons.
+		* **Melee crit**: +500% knockback.
+		* **Non-melee crit**: +50% knockback, added to their specific damage type.
+		* **Any crit**: Hugely increased damage (in comparison to regular attacks vs PowerPlay).
+		* **Backstab**: Deals 24 damage, also counts as a melee crit.
+	* **Jarate** / **Mad Milk** effects slow down by 25% but their duration is significantly reduced.
+	* **On Scout**: No friction loss on swing but 20% additional knockback from all sources.
+	* **On Solider**: 20% additional knockback resistance, enough not to get knocked off ground by explosions.
+	* **On Demoman**: 10% additional knockback resistance, gets still knocked off ground by explosions barely.
+	* **On Heavy**: 30% additional knockback resistance, enough not to get knocked off ground by explosions.
+	* **On Spy**: Does not have crits, but attacks stun enemies for 1s.
 
 ***
 
