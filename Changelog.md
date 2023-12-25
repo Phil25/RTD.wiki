@@ -46,7 +46,7 @@ Version | Release Date | Milestone
 	* Removed the following effects from [2.4.0](#240-):
 		* Vaccinator resistances (they were visual anyway).
 		* Knockback increase (custom handled now).
-	* Retained the following effects from [2.4.0](#240-) (i.e. no change):
+	* Retained the following effects from [2.4.0](#240-) (i.e. no change, only here for completeness):
 		* Full crits.
 		* Extremely high damage resistance.
 		* Increased speed.
