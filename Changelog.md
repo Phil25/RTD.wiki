@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
-[2.4.2](#242-) | in development | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
+[2.5.0](#250-) | in development | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
 [2.4.1](#241-) | 18 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
 [2.4.0](#240-) | 15 Nov 2023 | -
 [2.3.6-pre1](#236-pre1-) | 27 Jul 2023 | -
@@ -34,7 +34,7 @@ Version | Release Date | Milestone
 ***
 ***
 
-# 2.4.2 [^](#contents)
+# 2.5.0 [^](#contents)
 > ### in development ∙ [milestone ⧉](https://github.com/Phil25/RTD/milestone/3)
 * **NOTE**: Deprecated the `sm_rtd2_log` ConVar, use `sm_rtd2_logging` instead.
 	* Using `sm_rtd2_log` will show an error as it no longer functions and will be removed in a future release.
