@@ -70,7 +70,7 @@ Version | Release Date | Milestone
 	* **On Scout**: No friction loss on swing but 20% additional knockback from all sources.
 	* **On Solider**: 20% additional knockback resistance, enough not to get knocked off ground by explosions.
 	* **On Demoman**: 10% additional knockback resistance, gets still knocked off ground by explosions barely.
-	* **On Heavy**: 30% additional knockback resistance, enough not to get knocked off ground by explosions.
+	* **On Heavy**: 40% additional knockback resistance, enough not to get knocked off ground by explosions.
 	* **On Spy**: Does not have crits, but attacks stun enemies for 1s.
 
 ***
