@@ -54,10 +54,10 @@ Version | Release Date | Milestone
 		* Melee-oriented.
 		* Friction loss on swing.
 		* Custom visual effects.
-	* Friction is regained when the hit lands.
-	* 100% base knockback resistance.
+	* Friction is now instantly regained when the hit lands.
+	* 100% base resistance to knockback from all sources.
 	* Taking damage has different effect based on type:
-		* **Bullets**: +50% knockback.
+		* **Bullets**: +50% knockback (except for Sentries).
 		* **Explosions**: +25% knockback and a chance to knock some classes off ground.
 		* **Flames**: 10% slowdown (25% if crits).
 		* **Bleed** / **afterburn**: Deal at least 1 damage.
