@@ -63,7 +63,7 @@ Version | Release Date | Milestone
 		* **Bleed** / **afterburn**: Deal at least 1 damage.
 		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3 seconds, until they land a critical hit or switch weapons.
 		* **Melee crit**: +500% knockback.
-		* **Non-melee crit**: +50% knockback, added to their specific damage type.
+		* **Non-melee crit**: +50% knockback, in addition to their specific damage type.
 		* **Any crit**: Hugely increased damage (in comparison to regular attacks vs PowerPlay).
 		* **Backstab**: Deals 24 damage, also counts as a melee crit.
 		* **50+ damage**: 25% slowdown for duration based on the original damage — starting with near-0 seconds at 51 damage, then gradually rising up to 3 seconds at 140 damage or higher.
