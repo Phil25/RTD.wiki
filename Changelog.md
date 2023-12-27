@@ -66,6 +66,7 @@ Version | Release Date | Milestone
 		* **Non-melee crit**: +50% knockback, added to their specific damage type.
 		* **Any crit**: Hugely increased damage (in comparison to regular attacks vs PowerPlay).
 		* **Backstab**: Deals 24 damage, also counts as a melee crit.
+		* **50+ damage**: 25% slowdown, starting with almost 0s at 51 damage, gradually rising up to 3s at 140 damage.
 	* **Jarate** / **Mad Milk** effects slow down by 25% but their duration is significantly reduced.
 	* **On Scout**: No friction loss on swing but 20% additional knockback from all sources.
 	* **On Solider**: 20% additional knockback resistance, enough not to get knocked off ground by explosions.
