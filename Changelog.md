@@ -70,7 +70,7 @@ Version | Release Date | Milestone
 	* Friction is now instantly regained when the hit lands.
 	* 100% base resistance to knockback from all sources.
 	* Taking damage has different effect based on type:
-		* **Bullets**: +50% knockback (except for Sentries).
+		* **Bullets**: +50% knockback (excluding Sentry Guns).
 		* **Explosions**: +25% knockback and a chance to knock some classes off ground.
 		* **Flames**: 10% slowdown (25% if crits).
 		* **Bleed** / **afterburn**: Deal at least 1 damage.
@@ -85,7 +85,7 @@ Version | Release Date | Milestone
 	* **On Solider**: 20% additional knockback resistance, enough not to get knocked off ground by explosions.
 	* **On Demoman**: 10% additional knockback resistance, gets still knocked off ground by explosions barely.
 	* **On Heavy**: 40% additional knockback resistance, enough not to get knocked off ground by explosions.
-	* **On Spy**: Does not have crits, but attacks stun enemies for 1s.
+	* **On Spy**: Does not have crits, but attacks stun enemies for 1s, allowing for backstabs when circled around.
 
 ***
 
