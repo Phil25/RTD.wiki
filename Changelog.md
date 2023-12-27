@@ -61,7 +61,7 @@ Version | Release Date | Milestone
 		* **Explosions**: +25% knockback and a chance to knock some classes off ground.
 		* **Flames**: 10% slowdown (25% if crits).
 		* **Bleed** / **afterburn**: Deal at least 1 damage.
-		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3 seconds until they land a critical hit or switch weapons.
+		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3 seconds, until they land a critical hit or switch weapons.
 		* **Melee crit**: +500% knockback.
 		* **Non-melee crit**: +50% knockback, added to their specific damage type.
 		* **Any crit**: Hugely increased damage (in comparison to regular attacks vs PowerPlay).
