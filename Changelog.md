@@ -61,12 +61,12 @@ Version | Release Date | Milestone
 		* **Explosions**: +25% knockback and a chance to knock some classes off ground.
 		* **Flames**: 10% slowdown (25% if crits).
 		* **Bleed** / **afterburn**: Deal at least 1 damage.
-		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3s until they land a critical hit or switch weapons.
+		* **Melee**: Attacker gets full crits, speed boost and 60% crit resistance for 3 seconds until they land a critical hit or switch weapons.
 		* **Melee crit**: +500% knockback.
 		* **Non-melee crit**: +50% knockback, added to their specific damage type.
 		* **Any crit**: Hugely increased damage (in comparison to regular attacks vs PowerPlay).
 		* **Backstab**: Deals 24 damage, also counts as a melee crit.
-		* **50+ damage**: 25% slowdown for duration based on the original damage, starting with almost 0s at 51 damage, gradually rising up to 3s at 140 damage.
+		* **50+ damage**: 25% slowdown for duration based on the original damage — starting with near-0 seconds at 51 damage, then gradually rising up to 3 seconds at 140 damage or higher.
 	* **Jarate** / **Mad Milk** effects slow down by 25% but their duration is significantly reduced.
 	* **On Scout**: No friction loss on swing but 20% additional knockback from all sources.
 	* **On Solider**: 20% additional knockback resistance, enough not to get knocked off ground by explosions.
