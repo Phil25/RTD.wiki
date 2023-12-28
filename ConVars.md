@@ -9,8 +9,9 @@ NAME = DEFAULT | VALUES | DESCRIPTION
 `sm_rtd2_custom_config` = `rtd2_perks.custom.cfg` | string | Name of the custom config file for perk configuration.
 ||
 💬 **MESSAGES**
-`sm_rtd2_log` = `1` | `0`/`1` | Should the plugin's actions be logged.
-`sm_rtd2_chat` = `1` | flags | Which chat messages should be shown. [ [usage](#sm_rtd2_chat-) ]
+`sm_rtd2_log` = `1` | `0`/`1` | Enable or disable RTD logging action to SourceMod logs. **DEPRECATED** Use `sm_rtd2_logging` instead.
+`sm_rtd2_logging` = `3` | flags | Which actions and messages should be logged. [ [usage](#sm_rtd2_logging-) ]
+`sm_rtd2_chat` = `63` | flags | Which chat messages should be shown. [ [usage](#sm_rtd2_chat-) ]
 `sm_rtd2_showtriggers` = `1` | `0`/`1` | Should the chat triggers be shown once they're typed?
 `sm_rtd2_showtime` = `1` | `0`/`1` | Should the duration the perk was applied for be displayed?
 `sm_rtd2_show_description` = `1` | `0`/`1` | Should the description of the perk be displayed?
@@ -43,12 +44,24 @@ NAME = DEFAULT | VALUES | DESCRIPTION
 `sm_rtd2_timerpos_x` = `1` | 0.0-1.0 | The X position of the perk HUD timer display. -1.0 to center.
 `sm_rtd2_timerpos_y` = `1` | 0.0-1.0 | The Y position of the perk HUD timer display. -1.0 to center.
 
+# `sm_rtd2_logging` [^](#overview)
+### Usage
+You must add/subtract flag values to edit the functionality. For example:
+* `15` — enable all logs (1 + 2 + 4 + 8),
+* `0` — disable all logs,
+* `3` — log internal RTD messages and admin command usage only (1 + 2).
+### Available flags
+* `1` — general RTD-internal messages,
+* `2` — command actions,
+* `4` — perk applications,
+* `8` — perk removals.
+
 # `sm_rtd2_chat` [^](#overview)
 ### Usage
 You must add/subtract flag values to edit the functionality. For example:
-* `"63"` — enable all messages (1 + 2 + 4 + 8 + 16 + 32),
-* `"0"` — disable all messages,
-* `"46"` — display perk applications to all, removals to the rollers and the reasons for being unable to roll (2 + 4 + 8 + 32).
+* `63` — enable all messages (1 + 2 + 4 + 8 + 16 + 32),
+* `0` — disable all messages,
+* `46` — display perk applications to all, removals to the rollers and the reasons for being unable to roll (2 + 4 + 8 + 32).
 ### Available flags
 * `1` — RTD ad at round start,
 * `2` — Perk applications for the roller,
