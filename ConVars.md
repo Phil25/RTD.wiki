@@ -6,11 +6,11 @@ NAME | VALUES | DESCRIPTION | DEFAULT
 `sm_rtd2_enabled` | `0`/`1` | Enable or disable RTD. | `1`
 `sm_rtd2_autoupdate` | `0`/`1` | Enable or disable automatic updating of RTD when [Updater](https://forums.alliedmods.net/showthread.php?t=169095) is installed. | `1`
 `sm_rtd2_reloadupdate` | `0`/`1` | Enable or disable automatic RTD reloading when a new version has been downloaded. | `1`
-`sm_rtd2_custom_config` | string | Enable or disable automatic RTD reloading when a new version has been downloaded. | `rtd2_perks.custom.cfg`
+`sm_rtd2_custom_config` | string | Name of the custom config file for perk configuration. | `rtd2_perks.custom.cfg`
 ||
 💬 **MESSAGES**
 `sm_rtd2_log` | `0`/`1` | Should the plugin's actions be logged. | `1`
-`sm_rtd2_chat` | flags | Which chat messages should be shown. [How to use](#using-sm_rtd2_chat). | `1`
+`sm_rtd2_chat` | flags | Which chat messages should be shown. [ [usage](#sm_rtd2_chat-) ] | `1`
 `sm_rtd2_showtriggers` | `0`/`1` | Should the chat triggers be shown once they're typed? | `1`
 `sm_rtd2_showtime` | `0`/`1` | Should the duration the perk was applied for be displayed? | `1`
 `sm_rtd2_show_description` | `0`/`1` | Should the description of the perk be displayed? | `1`
@@ -43,15 +43,16 @@ NAME | VALUES | DESCRIPTION | DEFAULT
 `sm_rtd2_timerpos_x` | 0.0-1.0 | The X position of the perk HUD timer display. -1.0 to center. | `1`
 `sm_rtd2_timerpos_y` | 0.0-1.0 | The Y position of the perk HUD timer display. -1.0 to center. | `1`
 
-## Using sm_rtd2_chat
-* 1 — RTD ad at round start,
-* 2 — Perk applications for the roller,
-* 4 — Perk applications for others,
-* 8 — Perk removals for the roller,
-* 16 — Perk removals for others,
-* 32 — Reasons for being unable to roll.
-
-You must add/subtract the values to edit the functionality. For example:
+# `sm_rtd2_chat` [^](#overview)
+### Usage
+You must add/subtract flag values to edit the functionality. For example:
 * `"63"` — enable all messages (1 + 2 + 4 + 8 + 16 + 32),
 * `"0"` — disable all messages,
 * `"46"` — display perk applications to all, removals to the rollers and the reasons for being unable to roll (2 + 4 + 8 + 32).
+### Available flags
+* `1` — RTD ad at round start,
+* `2` — Perk applications for the roller,
+* `4` — Perk applications for others,
+* `8` — Perk removals for the roller,
+* `16` — Perk removals for others,
+* `32` — Reasons for being unable to roll.
