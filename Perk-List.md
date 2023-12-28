@@ -91,7 +91,7 @@
 # 🟩 Godmode [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-0 | `godmode` | {`resistance`, `uber`, `mode`} | {`godmode`, `god`, `mode`, `invincible`, `invulnerable`, `good`} | [godmode.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/godmode.sp "View source code of Godmode")
+0 | `godmode` | {`fight_back`, `uber`, `mode`, `resistance`} | {`godmode`, `god`, `mode`, `invincible`, `invulnerable`, `good`} | [godmode.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/godmode.sp "View source code of Godmode")
 ### Description
 Player does not take any damage from others and deal damage to themselves with a selected rule.
 They are surrounded by white aura.
@@ -105,13 +105,15 @@ Perk runs for the **default time**.
 * `"uber" "0"` — Do not Übercharge player. _(default)_
 * `"uber" "1"` — Übercharge player (interferes with MvM's Übercharge Canteen; helpful in custom gamemodes).
 * `"resistance" "<float>"` — Damage multiplier from attacked players (does nothing when uber mode is enabled). _(default: `0.2`)_
+* `"fight_back" "0"` — Do not allow enemy players to retaliate when attacked.
+* `"fight_back" "1"` — Allow enemy players to retaliate when attacked. _(default)_
 
 ***
 
 # 🟩 Toxic [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-1 | `toxic` | {`interval`, `damage`, `radius`} | {`toxic`, `gas`, `smoke`, `hurt`, `good`} | [toxic.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/toxic.sp "View source code of Toxic")
+1 | `toxic` | {`interval`, `radius`, `damage`} | {`toxic`, `gas`, `smoke`, `hurt`, `good`} | [toxic.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/toxic.sp "View source code of Toxic")
 ### Description
 Player damages enemies in specified radius, interval and damage.
 ### Time
@@ -167,7 +169,7 @@ Perk runs for the **default time**.
 # 🟩 Low Gravity [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-5 | `lowgravity` | {`fall_damage`, `jump_mode`, `multiplier`} | {`lowgravity`, `low`, `gravity`, `grav`, `jump`, `good`} | [lowgravity.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/lowgravity.sp "View source code of Low Gravity")
+5 | `lowgravity` | {`jump_mode`, `multiplier`, `fall_damage`} | {`lowgravity`, `low`, `gravity`, `grav`, `jump`, `good`} | [lowgravity.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/lowgravity.sp "View source code of Low Gravity")
 ### Description
 Sets player's gravity or increases their jump height to the multiplier.
 If jump height increase mode is selected, it will also feature a slight speed boost when jumping.
@@ -198,7 +200,7 @@ Perk runs for the **default time**.
 # 🟩 Invisibility [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-7 | `invisibility` | {`blink_on_bump`, `alpha`, `blink_rate`, `blink_on_hurt`, `blink_on_foe`, `blink_on_fire`} | {`invisibility`, `cloak`, `invis`, `invisible`, `transparent`, `good`} | [invisibility.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/invisibility.sp "View source code of Invisibility")
+7 | `invisibility` | {`alpha`, `blink_on_bump`, `blink_rate`, `blink_on_fire`, `blink_on_hurt`, `blink_on_foe`} | {`invisibility`, `cloak`, `invis`, `invisible`, `transparent`, `good`} | [invisibility.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/invisibility.sp "View source code of Invisibility")
 ### Description
 Turns roller as transparent as the `alpha` value.
 Each blink setting specifies when the player silhouette should be briefly shown.
@@ -264,7 +266,7 @@ Perk runs for the **default time**.
 # 🟩 Scary Bullets [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-11 | `scarybullets` | {`min_damage`, `duration`} | {`scarybullets`, `scary`, `bullets`, `stun`, `spooky`, `halloween`, `good`} | [scarybullets.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/scarybullets.sp "View source code of Scary Bullets")
+11 | `scarybullets` | {`duration`, `min_damage`} | {`scarybullets`, `scary`, `bullets`, `stun`, `spooky`, `halloween`, `good`} | [scarybullets.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/scarybullets.sp "View source code of Scary Bullets")
 ### Description
 Player's attacks stun victims for specified amount of seconds.
 Default required damage to trigger the effect is 5, this is mostly to make bleed or afterburn less overpowered.
@@ -279,7 +281,7 @@ Perk runs for the **default time**.
 # 🟩 Spawn Sentry [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-12 | `spawnsentry` | {`level`, `keep`, `amount`} | {`spawnsentry`, `instant`, `spawn`, `turret`, `sentry`, `gun`, `voice`, `voicecommand`, `command`, `good`} | [spawnsentry.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/spawnsentry.sp "View source code of Spawn Sentry")
+12 | `spawnsentry` | {`amount`, `keep`, `level`} | {`spawnsentry`, `instant`, `spawn`, `turret`, `sentry`, `gun`, `voice`, `voicecommand`, `command`, `good`} | [spawnsentry.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/spawnsentry.sp "View source code of Spawn Sentry")
 ### Description
 Player can spawn a Sentry Gun upon a voice command.
 ### Time
@@ -329,7 +331,7 @@ Perk runs for the **default time**.
 # 🟪 Explode [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-15 | `explode` | {`range`, `health`} | {`explode`, `blow`, `up`, `blowup`, `death`, `die`, `bad`} | [explode.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/explode.sp "View source code of Explode")
+15 | `explode` | {`health`, `range`} | {`explode`, `blow`, `up`, `blowup`, `death`, `die`, `bad`} | [explode.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/explode.sp "View source code of Explode")
 ### Description
 Binds player to a bomb which explodes them once the perk ends.
 The bomb can be destroyed to free the victim, potentially with the help of other players.
@@ -338,6 +340,8 @@ Perk runs for the **default time**.
 ### Settings
 * `"range" "<float>"` — Range of the bomb tether, the player cannot move outside of it. _(default: `128`)_
 * `"health" "<integer>"` — Bomb's health. _(default: `1000`)_
+### Additional notes
+* Time can be set to `-1` to instantly explode the player without spawning a bomb.
 
 ***
 
@@ -357,7 +361,7 @@ Perk runs for the **default time**.
 # 🟪 Frozen [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-17 | `frozen` | {`resistance`, `ice_health`, `flame_buff`} | {`frozen`, `freeze`, `cold`, `ice`, `statue`, `stop`, `hold`, `bad`} | [frozen.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/frozen.sp "View source code of Frozen")
+17 | `frozen` | {`legacy`, `resistance`, `ice_health`, `flame_buff`} | {`frozen`, `freeze`, `cold`, `ice`, `statue`, `stop`, `hold`, `bad`} | [frozen.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/frozen.sp "View source code of Frozen")
 ### Description
 Freezes the player, leaving an ice statue.
 They are unable to move or attack.
@@ -367,17 +371,19 @@ Perk runs for the **default time**.
 * `"ice_health" "<integer>"` — Health of the ice statue to be destroyed. _(default: `500`)_
 * `"resistance" "<float>"` — Multiplier to incoming damage while the player is frozen. _(default: `0.1`)_
 * `"flame_buff" "<float>"` — Damage multiplier against the ice statue (no the player) for fire attacks. _(default: `5.0`)_
+* `"legacy" "0"` — Use modern Frozen featuring a breakable ice statue with custom visuals. _(default)_
+* `"legacy" "1"` — Use legacy Frozen imitating a Spy-cicle death.
 
 ***
 
 # 🟪 Timebomb [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-18 | `timebomb` | {`damage`, `resistance`, `radius`} | {`timebomb`, `time`, `bomb`, `explode`, `death`, `die`, `bad`} | [timebomb.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/timebomb.sp "View source code of Timebomb")
+18 | `timebomb` | {`resistance`, `radius`, `damage`} | {`timebomb`, `time`, `bomb`, `explode`, `death`, `die`, `bad`} | [timebomb.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/timebomb.sp "View source code of Timebomb")
 ### Description
 Turns player's head into a ticking bomb and explodes when the perk ends.
 The explosion deals damage in specified radius dealing specified amount of damage.
-Additionally, with the bomb covering the head, the player is extra resitant and cannot die to headshots.
+Additionally, with the bomb covering the head, the player is extra resistant and cannot die to headshots.
 ### Time
 Perk runs for custom time of **10 seconds**.
 ### Settings
@@ -427,24 +433,28 @@ Perk runs for the **default time**.
 # 🟪 Blind [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-22 | `blind` | {`alpha`} | {`blind`, `blindness`, `black`, `screen`, `bad`} | [blind.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/blind.sp "View source code of Blind")
+22 | `blind` | {`annotations`, `alpha`, `unblind`} | {`blind`, `blindness`, `black`, `screen`, `bad`} | [blind.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/blind.sp "View source code of Blind")
 ### Description
 Blinds the player's screen by the specified alpha.
-Their other senses is hightened indicated by visual aid that follow enemy players on the screen.
+Their other senses is heightened indicated by visual aid that follow enemy players on the screen.
 Additionally, each time an attack is landed, the player is briefly unblinded.
 ### Time
 Perk runs for the **default time**.
 ### Settings
 * `"alpha" "<integer[0 - 255]>"` — 0 = transparent, 255 = full black _(default: `254`)_
+* `"annotations" "0"` — Do not display annotations over enemies' heads.
+* `"annotations" "1"` — Display annotations over enemies' heads. _(default)_
+* `"unblind" "0"` — Do not trigger a brief unblind when attacking enemies.
+* `"unblind" "1"` — Trigger a brief unblind when attacking enemies. _(default)_
 
 ***
 
 # 🟪 Strip to Melee [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-23 | `striptomelee` | {`fullhealth`, `boxhealth`, `flingspeed`} | {`striptomelee`, `strip`, `weapons`, `weapon`, `melee`, `only`, `bad`} | [striptomelee.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/striptomelee.sp "View source code of Strip to Melee")
+23 | `striptomelee` | {`flingspeed`, `fullhealth`, `boxhealth`} | {`striptomelee`, `strip`, `weapons`, `weapon`, `melee`, `only`, `bad`} | [striptomelee.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/striptomelee.sp "View source code of Strip to Melee")
 ### Description
-Removes the player's non-melee weapons and packs them into cases which are flug ahead in a chaotic fashion.
+Removes the player's non-melee weapons and packs them into cases which are flung ahead in a chaotic fashion.
 Cases can be destroyed by teammates or the player themselves, which effectively retrieves the weapon that was in the particular case.
 ### Time
 Perk runs for the **default time**.
@@ -459,13 +469,14 @@ Perk runs for the **default time**.
 * Enemy players cannot break the cases, but they can cause them to bounce around still.
 * During the perk run, it is impossible to retrieve weapons from the Resupply Locker.
 * When the perk ends, undestroyed cases disappear.
+* Time can be set to `-1` to prevent spawning any cases.
 
 ***
 
 # 🟪 Beacon [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-24 | `beacon` | {`radius`, `interval`} | {`beacon`, `look`, `beep`, `blip`, `position`, `bad`} | [beacon.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/beacon.sp "View source code of Beacon")
+24 | `beacon` | {`interval`, `radius`} | {`beacon`, `look`, `beep`, `blip`, `position`, `bad`} | [beacon.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/beacon.sp "View source code of Beacon")
 ### Description
 Fires a circular beam with a sound from the player's location every interval, with a specified range.
 ### Time
@@ -506,7 +517,7 @@ Perk runs for the **default time**.
 # 🟪 Earthquake [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-27 | `earthquake` | {`amplitude`, `frequency`} | {`earthquake`, `earth`, `quake`, `shake`, `ground`, `screen`, `bad`} | [earthquake.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/earthquake.sp "View source code of Earthquake")
+27 | `earthquake` | {`frequency`, `amplitude`} | {`earthquake`, `earth`, `quake`, `shake`, `ground`, `screen`, `bad`} | [earthquake.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/earthquake.sp "View source code of Earthquake")
 ### Description
 Shakes the player's screen with specified amplitude and frequency.
 ### Time
@@ -515,7 +526,7 @@ Perk runs for the **default time**.
 * `"amplitude" "<float>"` — Shake amplitude. _(default: `25.0`)_
 * `"frequency" "<float>"` — Shake frequency. _(default: `25.0`)_
 ### Additional notes
-* The shake effect gradually dissipates and is barely noticable close to the perk's end.
+* The shake effect gradually dissipates and is barely noticeable close to the perk's end.
 
 ***
 
@@ -535,7 +546,7 @@ Perk runs for the **default time**.
 # 🟪 Bad Sauce [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-29 | `badsauce` | {`bleed`, `milk`, `jarate`} | {`badsauce`, `hurt`, `mad`, `milk`, `bleed`, `piss`, `jarate`, `crits`, `mini`, `mincrits`, `sauce`, `bad`} | [badsauce.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/badsauce.sp "View source code of Bad Sauce")
+29 | `badsauce` | {`jarate`, `milk`, `bleed`} | {`badsauce`, `hurt`, `mad`, `milk`, `bleed`, `piss`, `jarate`, `crits`, `mini`, `mincrits`, `sauce`, `bad`} | [badsauce.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/badsauce.sp "View source code of Bad Sauce")
 ### Description
 Applies Milked, Jarated and Bleed effects to the roller for specified times.
 ### Time
@@ -558,7 +569,7 @@ Perk runs for the **default time**.
 # 🟩 Spawn Dispenser [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-30 | `spawndispenser` | {`level`, `keep`, `amount`} | {`spawndispenser`, `instant`, `spawn`, `dispenser`, `health`, `heal`, `voice`, `voicecommand`, `command`, `good`} | [spawndispenser.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/spawndispenser.sp "View source code of Spawn Dispenser")
+30 | `spawndispenser` | {`amount`, `keep`, `level`} | {`spawndispenser`, `instant`, `spawn`, `dispenser`, `health`, `heal`, `voice`, `voicecommand`, `command`, `good`} | [spawndispenser.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/spawndispenser.sp "View source code of Spawn Dispenser")
 ### Description
 Player can spawn a Dispenser upon a voice command.
 ### Time
@@ -632,7 +643,7 @@ Perk runs for the **default time**.
 # 🟪 Firework [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-35 | `firework` | {`force`} | {`firework`, `blow`, `blowup`, `up`, `fire`, `work`, `launch`, `explode`, `explosion`, `notimer`, `bad`} | [firework.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/firework.sp "View source code of Firework")
+35 | `firework` | {`force`, `ignite`, `damage`} | {`firework`, `blow`, `blowup`, `up`, `fire`, `work`, `launch`, `explode`, `explosion`, `notimer`, `bad`} | [firework.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/firework.sp "View source code of Firework")
 ### Description
 Launches the player high in the air with a colorful trail and explodes them after half a second with scenic fireworks.
 They are set on fire in the process.
@@ -640,6 +651,11 @@ They are set on fire in the process.
 Perk is **instant**, no timer is run.
 ### Settings
 * `"force" "<float>"` — Force to launch the player with. _(default: `4096`)_
+* `"damage" "-1"` — Explode the player.
+* `"damage" "0"` — Deal no damage. _(default)_
+* `"damage" "<integer>"` — Deal a custom damage value. _(default: `0`)_
+* `"ignite" "0"` — Ignite the player.
+* `"ignite" "1"` — Do not ignite the player. _(default)_
 
 ***
 
@@ -726,7 +742,7 @@ Perk is **instant**, no timer is run.
 # 🟪 Suffocation [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-42 | `suffocation` | {`rate`, `damage`, `delay`} | {`suffocation`, `drown`, `drowning`, `suffocate`, `breathing`, `breath`, `loss`, `lack`, `air`, `bad`} | [suffocation.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/suffocation.sp "View source code of Suffocation")
+42 | `suffocation` | {`rate`, `delay`, `damage`} | {`suffocation`, `drown`, `drowning`, `suffocate`, `breathing`, `breath`, `loss`, `lack`, `air`, `bad`} | [suffocation.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/suffocation.sp "View source code of Suffocation")
 ### Description
 The player starts suffocating after the specified amount of seconds, being dealt damage at specified rate.
 ### Time
@@ -800,7 +816,7 @@ Perk runs for the **default time**.
 # 🟩 Team Criticals [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-47 | `teamcriticals` | {`range`, `crits`} | {`teamcriticals`, `team`, `criticals`, `crits`, `crit`, `critical`, `hit`, `hits`, `teammate`, `tammates`, `good`} | [teamcriticals.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/teamcriticals.sp "View source code of Team Criticals")
+47 | `teamcriticals` | {`crits`, `range`, `mark_death`} | {`teamcriticals`, `team`, `criticals`, `crits`, `crit`, `critical`, `hit`, `hits`, `teammate`, `tammates`, `good`} | [teamcriticals.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/teamcriticals.sp "View source code of Team Criticals")
 ### Description
 Grants the player and their nearby teammates in the specified range Criticals.
 ### Time
@@ -809,6 +825,8 @@ Perk runs for the **default time**.
 * `"range" "<float>"` — Effect's range. _(default: `270`)_
 * `"crits" "0"` — MiniCrits.
 * `"crits" "1"` — FullCrits. _(default)_
+* `"mark_death" "0"` — Do not mark the player for death.
+* `"mark_death" "1"` — Mark the player for death. _(default)_
 ### Additional notes
 * Cloaked or disguised Spies are unaffected.
 
@@ -821,7 +839,7 @@ Perk runs for the **default time**.
 ### Description
 Turns the player's head into a ticking bomb and explodes when the perk ends.
 The explosion sets the player and enemies in specified radius on fire.
-Additionally, with the bomb covering the head, the player is extra resitant and cannot die to headshots.
+Additionally, with the bomb covering the head, the player is extra resistant and cannot die to headshots.
 ### Time
 Perk runs for custom time of **10 seconds**.
 ### Settings
@@ -886,17 +904,20 @@ Perk is **instant**, no timer is run.
 # 🟩 PowerPlay [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-53 | `powerplay` | _none_ | {`powerplay`, `power`, `play`, `ubercharge`, `uber`, `charge`, `valve`, `good`} | [powerplay.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/powerplay.sp "View source code of PowerPlay")
+53 | `powerplay` | {`legacy`} | {`powerplay`, `power`, `play`, `ubercharge`, `uber`, `charge`, `valve`, `good`} | [powerplay.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/powerplay.sp "View source code of PowerPlay")
 ### Description
 Grants a more restrictive variant of PowerPlay on the player.
 They are limited to the melee weapon with crits, speed boost and extremely high damage resistance.
-Knockback is applied from all sources, but with full resistance to Sentry Gun bullets and heavy resistance to Flame Thrower airblasts.
+Knockback is heavily customized based on damage type, with full resistance to Sentry Gun bullets and heavy resistance to Flame Thrower airblasts.
 ### Time
 Perk runs for the **default time**.
+### Settings
+* `"legacy" "0"` — Use modern PowerPlay featuring crits, speed boost, melee restriction and diverse counter mechanics (based). _(default)_
+* `"legacy" "1"` — Use legacy PowerPlay featuring crits, Übercharge, Vaccinator and Quickfix resistances (cringe).
 ### Additional notes
 * It is barely possible to die with full health PowerPlay, but only when the entire enemy team attacks at once.
 * Melee range is slightly increased to account for phantom hits on retreating enemies.
-* Swinging a melee weapon increases knockback potential for one second by making the player lose friction.
+* Swinging a melee weapon increases knockback potential for one second by making the player lose friction, but it is instantly regained if the attack lands.
 * Movement speed is generally increased while frictionless, therefore swinging aimlessly can help with traversing safe areas faster.
 
 ***
@@ -904,7 +925,7 @@ Perk runs for the **default time**.
 # 🟩 Explosive Arrows [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-54 | `explosivearrows` | {`damage`, `force`, `radius`} | {`explosivearrows`, `explosive`, `arrow`, `arrows`, `bolt`, `bolts`, `impact`, `expload`, `explosion`, `huntsman`, `medic`, `sniper`, `good`} | [explosivearrows.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/explosivearrows.sp "View source code of Explosive Arrows")
+54 | `explosivearrows` | {`force`, `radius`, `damage`} | {`explosivearrows`, `explosive`, `arrow`, `arrows`, `bolt`, `bolts`, `impact`, `expload`, `explosion`, `huntsman`, `medic`, `sniper`, `good`} | [explosivearrows.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/explosivearrows.sp "View source code of Explosive Arrows")
 ### Description
 Makes the player's arrows and crossbow bolts explode upon impact.
 Explosions deal specified amount of damage, with radius and force.
@@ -915,8 +936,7 @@ Perk runs for the **default time**.
 * `"radius" "<float>"` — Explosion radius. _(default: `80`)_
 * `"force" "<float>"` — Explosion force. _(default: `100`)_
 ### Additional notes
-* Rolls only on Medic and Sniper.
-* Rolls only when Bows or Crusader's Crossbows are equpped.
+* Rolls only when Bows or Crusader's Crossbows are equipped.
 
 ***
 
@@ -983,7 +1003,7 @@ Perk runs for the **default time**.
 # 🟩 Hat Throw [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-60 | `hatthrow` | {`rate`, `speed`, `damage`} | {`hatthrow`, `hat`, `throw`, `gibus`, `ghastly`, `cosmetic`, `good`} | [hatthrow.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/hatthrow.sp "View source code of Hat Throw")
+60 | `hatthrow` | {`rate`, `damage`, `speed`} | {`hatthrow`, `hat`, `throw`, `gibus`, `ghastly`, `cosmetic`, `good`} | [hatthrow.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/hatthrow.sp "View source code of Hat Throw")
 ### Description
 The player can toss a Ghastly Gibus upon a voice command with specified rate of fire.
 The hat flies straight forward and damages enemies if hit.
@@ -1001,7 +1021,7 @@ Perk runs for the **default time**.
 # 🟩 Madaras Whistle [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-61 | `madaraswhistle` | {`range`, `delay`, `rate`, `selfdamage`, `damage`} | {`madaraswhistle`, `madaras`, `whistle`, `gator`, `alligator`, `croc`, `crocodile`, `summon`, `bloodborne`, `halloween`, `good`} | [madaraswhistle.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/madaraswhistle.sp "View source code of Madaras Whistle")
+61 | `madaraswhistle` | {`range`, `selfdamage`, `delay`, `rate`, `damage`} | {`madaraswhistle`, `madaras`, `whistle`, `gator`, `alligator`, `croc`, `crocodile`, `summon`, `bloodborne`, `halloween`, `good`} | [madaraswhistle.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/madaraswhistle.sp "View source code of Madaras Whistle")
 ### Description
 Using voice commands, the player can blow a whistle to summon an alligator underneath themselves within the specified delay.
 The summon deals damage to the user and enemies if in the way.
@@ -1021,7 +1041,7 @@ Perk runs for the **default time**.
 # 🟪 Sickness [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-62 | `sickness` | {`mindamage`, `maxdamage`} | {`sickness`, `sick`, `cough`, `coughing`, `bad`} | [sickness.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/sickness.sp "View source code of Sickness")
+62 | `sickness` | {`maxdamage`, `mindamage`} | {`sickness`, `sick`, `cough`, `coughing`, `bad`} | [sickness.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/sickness.sp "View source code of Sickness")
 ### Description
 Every random delay the player coughs twice, dealing random damage to themselves between the specified minimal and maximal values.
 ### Time
@@ -1064,7 +1084,7 @@ Perk runs for the **default time**.
 # 🟪 Drunk Walk [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-65 | `drunkwalk` | {`minspeed`, `turnangle`, `maxspeed`} | {`drunkwalk`, `drunk`, `walk`, `limp`, `bad`} | [drunkwalk.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/drunkwalk.sp "View source code of Drunk Walk")
+65 | `drunkwalk` | {`turnangle`, `maxspeed`, `minspeed`} | {`drunkwalk`, `drunk`, `walk`, `limp`, `bad`} | [drunkwalk.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/drunkwalk.sp "View source code of Drunk Walk")
 ### Description
 When walking, the player's camera gets randomly shifted sideways.
 Walking speed randomly varies each step, based on the predefined values.
@@ -1082,7 +1102,7 @@ Perk runs for the **default time**.
 # 🟪 Hell's Reach [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-66 | `hellsreach` | {`mindamage`, `maxdamage`} | {`hellsreach`, `hells`, `hell`, `hell's`, `reach`, `halloween`, `ghost`, `ghosts`, `movement`, `halloween`, `bad`} | [hellsreach.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/hellsreach.sp "View source code of Hell's Reach")
+66 | `hellsreach` | {`maxdamage`, `mindamage`} | {`hellsreach`, `hells`, `hell`, `hell's`, `reach`, `halloween`, `ghost`, `ghosts`, `movement`, `halloween`, `bad`} | [hellsreach.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/hellsreach.sp "View source code of Hell's Reach")
 ### Description
 Gradually slows down the player's movement speed.
 When almost fully stopped, player gets damaged by an explosion and the effect resets.
@@ -1112,7 +1132,7 @@ Perk runs for the **default time**.
 # 🟪 Vampire [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-68 | `vampire` | {`mindamage`, `maxdamage`, `resistance`} | {`vampire`, `heartbeat`, `heart`, `beat`, `hurt`, `damage`, `blood`, `halloween`, `bad`} | [vampire.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/vampire.sp "View source code of Vampire")
+68 | `vampire` | {`resistance`, `maxdamage`, `mindamage`} | {`vampire`, `heartbeat`, `heart`, `beat`, `hurt`, `damage`, `blood`, `halloween`, `bad`} | [vampire.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/vampire.sp "View source code of Vampire")
 ### Description
 The player rapidly looses health with each heartbeat.
 When dealing damage to the enemy, the effect briefly pauses and resumes after the specified time.
@@ -1128,7 +1148,7 @@ Perk runs for the **default time**.
 # 🟩 Bat Swarm [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-69 | `batswarm` | {`rate`, `speed`, `lifetime`, `amount`} | {`batswarm`, `bat`, `bats`, `swarm`, `swarming`, `spell`, `spells`, `halloween`, `good`} | [batswarm.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/batswarm.sp "View source code of Bat Swarm")
+69 | `batswarm` | {`amount`, `lifetime`, `speed`, `legacy`, `rate`} | {`batswarm`, `bat`, `bats`, `swarm`, `swarming`, `spell`, `spells`, `halloween`, `good`} | [batswarm.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/batswarm.sp "View source code of Bat Swarm")
 ### Description
 The effect can be freely activated and deactivated.
 When active, the player is slowed down and invulnerable with friendly bat spells constantly spawning around them.
@@ -1139,6 +1159,8 @@ Perk runs for the **default time**.
 * `"lifetime" "<float>"` — Bats' lifetime in seconds. _(default: `1.0`)_
 * `"amount" "<integer>"` — The amount of bat spells spawned per rate tick. _(default: `2`)_
 * `"speed" "<float>"` — The multiplier for player's speed when the effect is active. _(default: `0.25`)_
+* `"legacy" "0"` — Use modern Bat Swarm featuring effect toggling and invulnerability. _(default)_
+* `"legacy" "1"` — Use legacy Bat Swarm with bats spawning without restrictions.
 ### Additional notes
 * Activation has a delay and leaves the player exposed to attacks.
 * Activation time is dependent on the remaining perk time, starting from 2.5s at over 20s remaining, then gradually falling to 0.5s along with the perk's timer.
@@ -1150,7 +1172,7 @@ Perk runs for the **default time**.
 # 🟩 Pumpkin Trail [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-70 | `pumpkintrail` | {`range`, `rate`, `damage`, `amount`} | {`pumpkintrail`, `pumpkin`, `trail`, `pumpkins`, `pumpking`, `pumpkings`, `voice`, `halloween`, `good`} | [pumpkintrail.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/pumpkintrail.sp "View source code of Pumpkin Trail")
+70 | `pumpkintrail` | {`amount`, `range`, `rate`, `damage`} | {`pumpkintrail`, `pumpkin`, `trail`, `pumpkins`, `pumpking`, `pumpkings`, `voice`, `halloween`, `good`} | [pumpkintrail.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/pumpkintrail.sp "View source code of Pumpkin Trail")
 ### Description
 Upon a voice command, a trail of friendly pumpkins gets gradually spawned in front of the player.
 The trail does not extend beyond walls and pumpkins detonate automatically.
@@ -1167,7 +1189,7 @@ Perk runs for the **default time**.
 # 🟩 A Call Beyond [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-71 | `acallbeyond` | {`rate`, `damage`, `amount`} | {`acallbeyond`, `callbeyond`, `call`, `beyond`, `spell`, `bloodborne`, `voice`, `halloween`, `good`} | [acallbeyond.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/acallbeyond.sp "View source code of A Call Beyond")
+71 | `acallbeyond` | {`amount`, `rate`, `damage`} | {`acallbeyond`, `callbeyond`, `call`, `beyond`, `spell`, `bloodborne`, `voice`, `halloween`, `good`} | [acallbeyond.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/acallbeyond.sp "View source code of A Call Beyond")
 ### Description
 The player's voice commands summon a cluster of semi-homing projectiles of another world.
 ### Time
@@ -1177,14 +1199,14 @@ Perk runs for the **default time**.
 * `"damage" "<float>"` — Damage per projectile. _(default: `40.0`)_
 * `"amount" "<float>"` — Amount of projectiles spawned per cast. _(default: `6`)_
 ### Additional notes
-* Projectiles launch upwards initially, making them near impossibe to use in low-ceiling areas.
+* Projectiles launch upwards initially, making them near impossible to use in low-ceiling areas.
 
 ***
 
 # 🟪 Smite [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-72 | `smite` | {`damage_ticks`, `tick_damage`, `initial_damage`, `slowdown`} | {`smite`, `thunder`, `bad`} | [smite.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/smite.sp "View source code of Smite")
+72 | `smite` | {`tick_damage`, `initial_damage`, `slowdown`, `damage_ticks`} | {`smite`, `thunder`, `bad`} | [smite.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/smite.sp "View source code of Smite")
 ### Description
 The player gets struck by lightning which damages them and puts them in an electrocuted state.
 During this state, they are randomly electrocuted at specific intervals for a little damage until the perk ends.
@@ -1199,6 +1221,7 @@ Perk runs for the **default time**.
 * The initial lightning strike will never kill the player, they are always left with at least 1 health.
 * Electrocution ticks last only a split second, and the player is given crits during that time.
 * When taking damage, electrocution ticks become more frequent.
+* Time can be set to `-1` to smite the player killing them instantly.
 
 ***
 
@@ -1239,7 +1262,7 @@ Perk runs for the **default time**.
 # 🟩 Elden Stars [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-75 | `eldenstars` | {`rate`, `speed`, `lifetime`, `damage`} | {`eldenstars`, `elden`, `stars`, `good`} | [eldenstars.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/eldenstars.sp "View source code of Elden Stars")
+75 | `eldenstars` | {`lifetime`, `rate`, `damage`, `speed`} | {`eldenstars`, `elden`, `stars`, `good`} | [eldenstars.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/eldenstars.sp "View source code of Elden Stars")
 ### Description
 Upon a voice command, the player can conjure a stream of shooting stars that assail the area.
 The main spell travels slowly and spews out many small, short-lived homing projectiles that deal little damage.
@@ -1259,7 +1282,7 @@ Perk runs for the **default time**.
 # 🟪 Frog [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-76 | `frog` | {`rate`, `vertical`, `horizontal`} | {`frog`, `jump`, `jumping`, `bad`} | [frog.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/frog.sp "View source code of Frog")
+76 | `frog` | {`vertical`, `horizontal`, `rate`} | {`frog`, `jump`, `jumping`, `bad`} | [frog.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/frog.sp "View source code of Frog")
 ### Description
 The player can move in any direction, but this movement is jumping.
 ### Time
@@ -1282,7 +1305,7 @@ The player starts hearing Spy voices and cloak/disguise noises all around them.
 Briefly, fake Spy disguise smoke can be seen moving about.
 Effects are hearable/visible only to the player with the perk.
 ### Time
-Perk runs for custom time of **60 seconds**.
+Perk runs for custom time of **45 seconds**.
 
 ***
 
@@ -1332,7 +1355,7 @@ Perk runs for the **default time**.
 # 🟩 Team Autoheal [^](#perk-briefs)
 **ID** | **TOKEN** | **SETTINGS** | **TAGS** | **SOURCE**
 -:|:-:|:-:|:-:|:-:
-81 | `teamautoheal` | {`range`, `health`, `rate`} | {`teamautoheal`, `team`, `auto`, `heal`, `autoheal`, `health`, `healing`, `regenerate`, `regeneration`, `good`} | [teamautoheal.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/teamautoheal.sp "View source code of Team Autoheal")
+81 | `teamautoheal` | {`health`, `range`, `rate`} | {`teamautoheal`, `team`, `auto`, `heal`, `autoheal`, `health`, `healing`, `regenerate`, `regeneration`, `good`} | [teamautoheal.sp](https://github.com/Phil25/RTD/blob/master/scripting/rtd/perks/teamautoheal.sp "View source code of Team Autoheal")
 ### Description
 The player gets healing for self and nearby teammates.
 ### Time
