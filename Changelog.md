@@ -90,7 +90,7 @@ Version | Release Date | Milestone
 	* **On Demoman**: 10% additional knockback resistance, gets still knocked off ground by explosions barely.
 	* **On Heavy**: 40% additional knockback resistance, enough not to get knocked off ground by explosions.
 	* **On Spy**: Does not have crits, but attacks stun enemies for 1s, allowing for backstabs when circled around.
-	* **Using Spy-Cicle**: Does not melt and grants full fire immunity when hit by flames, but with additional 20% slowdown.
+	* **Using Spy-cicle**: Does not melt and grants full fire immunity when hit by flames, but with additional 20% slowdown.
 
 ***
 
