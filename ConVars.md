@@ -1,6 +1,6 @@
 # Overview
 NAME = DEFAULT | VALUES | DESCRIPTION
--|:-:|-|-
+-|:-:|-
 ⚙️ **GENERAL**
 `sm_rtd2_version` | string | Current RTD version, do not change.
 `sm_rtd2_enabled` = `1` | `0`/`1` | Enable or disable RTD.
