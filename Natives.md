@@ -10,6 +10,7 @@ Name | Description
 -|-
 [RTD2_GetClientPerk](#rtd2_getclientperk-) | Returns player's current RTDPerk. Can be used to check if the player is in roll.
 [RTD2_GetClientPerkTime](#rtd2_getclientperktime-) | Returns time in seconds the player has left to the perk end.
+[RTD2_AddClientPerkTime](#rtd2_addclientperktime-) | Adds time to client's current roll.
 [RTD2_Force](#rtd2_force-) | Forces a perk on a player.
 [RTD2_Roll](#rtd2_roll-) | Rolls a perk with given data.
 [RTD2_Remove](#rtd2_remove-) | Removes current perk from the client.
@@ -82,6 +83,18 @@ int RTD2_GetClientPerkTime(int client)
 ### Parameters
 * `int client` — Client index.
 > Returns time in seconds if client is using RTD, -1 otherwise.
+
+***
+
+## RTD2_AddClientPerkTime [^](#client-interaction-)
+Adds time to client's current roll.
+```c++
+int RTD2_AddClientPerkTime(int client, int iAddedTime)
+```
+### Parameters
+* `int client` — Client index.
+* `int iAddedTime` — Additional time in seconds, can be negative to subtract.
+> Returns the new remaining perk time, or non-positive if client was not in roll or perk is about to be removed because of this call.
 
 ***
 
