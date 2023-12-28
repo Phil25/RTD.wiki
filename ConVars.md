@@ -29,11 +29,11 @@ NAME = DEFAULT VALUE | TYPE | DESCRIPTION
 💬 **MODES & RESTRICTIONS**
 `sm_rtd2_team` = `0` | `0`/`1`/`2` | Restrict teams, `0` — no team restriction, `1` — only BLU, `2` — only RED.
 `sm_rtd2_mode` = `0` | `0`/`1`/`2` | No restrain except the interval, `1` — limit by rollers, `2` — limit by rollers in team.
-`sm_rtd2_playerlimit` = `2` | number |  How many players could use RTD at once. Active only when RTD Mode is `1`.
-`sm_rtd2_teamlimit` = `2` | number | How many players in each team could use RTD at once. Active only when RTD Mode is `2`.
+`sm_rtd2_playerlimit` = `2` | integer |  How many players could use RTD at once. Active only when RTD Mode is `1`.
+`sm_rtd2_teamlimit` = `2` | integer | How many players in each team could use RTD at once. Active only when RTD Mode is `2`.
 `sm_rtd2_respawnstuck` = `1` | `0`/`1` | Should players who's been detected stuck be automatically respawed (e.g. after **Tiny Mann**)?
-`sm_rtd2_repeat_player` = `2` | number | How many perks are not allowed to repeat, per player.
-`sm_rtd2_repeat_perk` = `2` | number | How many perks are not allowed to repeat, globally.
+`sm_rtd2_repeat_player` = `2` | integer | How many perks are not allowed to repeat, per player.
+`sm_rtd2_repeat_perk` = `2` | integer | How many perks are not allowed to repeat, globally.
 ||
 💬 **RANDOMNESS**
 `sm_rtd2_chance` = `0.5` | `0.0`-`1.0` | Chance of rolling a good perk.
