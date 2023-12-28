@@ -1,12 +1,12 @@
 # Overview
-NAME | VALUES | DESCRIPTION | DEFAULT
+NAME = DEFAULT | VALUES | DESCRIPTION | DEFAULT
 -|:-:|-|-
 ⚙️ **GENERAL**
 `sm_rtd2_version` | string | Current RTD version, do not change. | based on version
-`sm_rtd2_enabled` | `0`/`1` | Enable or disable RTD. | `1`
+`sm_rtd2_enabled` = `1` | `0`/`1` | Enable or disable RTD. | `1`
 `sm_rtd2_autoupdate` | `0`/`1` | Enable or disable automatic updating of RTD when [Updater](https://forums.alliedmods.net/showthread.php?t=169095) is installed. | `1`
 `sm_rtd2_reloadupdate` | `0`/`1` | Enable or disable automatic RTD reloading when a new version has been downloaded. | `1`
-`sm_rtd2_custom_config` | string | Name of the custom config file for perk configuration. | `rtd2_perks.custom.cfg`
+`sm_rtd2_custom_config` = `rtd2_perks.custom.cfg` | string | Name of the custom config file for perk configuration. | `rtd2_perks.custom.cfg`
 ||
 💬 **MESSAGES**
 `sm_rtd2_log` | `0`/`1` | Should the plugin's actions be logged. | `1`
