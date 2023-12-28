@@ -47,7 +47,7 @@ Version | Release Date | Milestone
 
 #### Dynamic perk time handling
 * New command `sm_timertd` allows admins to check targets' perk time, and add or subtract seconds. [ [docs](https://github.com/Phil25/RTD/wiki/Commands) ]
-* New API function `RTD2_AddClientPerkTime` allows developers to add or subtract time from current roll.
+* New API function `RTD2_AddClientPerkTime` allows developers to add or subtract time from current roll. [ [docs](https://github.com/Phil25/RTD/wiki/Natives#rtd2_addclientperktime-) ]
 * Added/removed time is displayed in user's HUD.
 
 #### Localization and strings
