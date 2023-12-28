@@ -1,3 +1,7 @@
+# General info
+* RTD automatically generates the `/tf/cfg/sourcemod/plugin.rtd.cfg` file containing these ConVars and their documentation.
+* This file may safely be deleted and it will be regenerated with up-to-date values.
+
 # Overview
 NAME = DEFAULT VALUE | TYPE | DESCRIPTION
 -|:-:|-
