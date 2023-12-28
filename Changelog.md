@@ -101,7 +101,7 @@ Check out [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5U
 * **On Spy**: Does not have crits, but attacks stun enemies for 1s, allowing for backstabs when circled around.
 * **Using Spy-cicle**: Does not melt and grants full fire immunity when hit by flames, but with additional 20% slowdown.
 
-#### Settings allowing use of pre-2.4.0 effects
+#### Allowing use of pre-2.4.0 effects ([#72](https://github.com/Phil25/RTD/issues/72))
 * **PowerPlay**: Added `legacy` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-powerplay-) ]
 * **Godmode**: Added `fight_back` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-godmode-) ]
 * **Bat Swarm**: Added `legacy` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-bat-swarm-) ]
