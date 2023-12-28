@@ -51,6 +51,8 @@ Version | Release Date | Milestone
 	* Logging and chat messages have been more standardized throughout the plugin.
 	* Optional command arguments are now specified with square brackets, thanks [@Tiagoquix](https://github.com/Tiagoquix) ([#89](https://github.com/Phil25/RTD/pull/89))!
 	* Removed unused parameter from `sm_forcertd` usage docs ([#90](https://github.com/Phil25/RTD/issues/90)).
+* Removed class restriction from **Explosive Arrows** to allow use in Randomizer mode.
+* Reduced default duration of **Paranoia** from 60 to 45 seconds ([#91](https://github.com/Phil25/RTD/issues/91)).
 * **Blind**:
 	* Fixed being able to briefly unblind yourself on self-damage.
 	* Hitting cloaked Spies no longer triggers the brief unblind, thanks [@satanskitty](https://github.com/satanskitty) ([#78](https://github.com/Phil25/RTD/pull/78))!
