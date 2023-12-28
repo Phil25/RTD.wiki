@@ -46,7 +46,7 @@ Version | Release Date | Milestone
 * `/tf/cfg/sourcemod/plugin.rtd.cfg` may be deleted and RTD will regenerate an up-to-date file containing new ConVars.
 
 #### Dynamic perk time handling
-* New command `sm_timertd` allows admins to check targets' perk time, and add or subtract seconds.
+* New command `sm_timertd` allows admins to check targets' perk time, and add or subtract seconds. [ [docs](https://github.com/Phil25/RTD/wiki/Commands) ]
 * New API function `RTD2_AddClientPerkTime` allows developers to add or subtract time from current roll.
 * Added/removed time is displayed in user's HUD.
 
