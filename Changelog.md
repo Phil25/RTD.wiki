@@ -64,7 +64,7 @@ Version | Release Date | Milestone
 	* Fixed being able to briefly unblind yourself on self-damage.
 	* Hitting cloaked Spies no longer triggers the brief unblind, thanks [@satanskitty](https://github.com/satanskitty) ([#78](https://github.com/Phil25/RTD/pull/78))!
 * **Funny Feeling**:
-	* Fixed the effect getting removed upon teleporting.
+	* Fixed the effect getting removed upon using a Teleporter.
 	* Player now forcefully stops taunting on perk's start and end, otherwise the effect may, unintentionally, either not get applied or persist, depending on the taunt.
 
 #### PowerPlay knockback resistance
