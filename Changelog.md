@@ -101,6 +101,18 @@ Check out [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/1LH_-Lk5U
 * **On Spy**: Does not have crits, but attacks stun enemies for 1s, allowing for backstabs when circled around.
 * **Using Spy-cicle**: Does not melt and grants full fire immunity when hit by flames, but with additional 20% slowdown.
 
+#### Settings allowing use of pre-2.4.0 effects
+* **PowerPlay**: Added `legacy` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-powerplay-) ]
+* **Godmode**: Added `fight_back` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-godmode-) ]
+* **Bat Swarm**: Added `legacy` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-bat-swarm-) ]
+* **Blind**: Added `annotations` and `unblind` settings. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-blind-) ]
+* **Explode**: Setting `time` to `-1` instantly explodes the player. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-explode-) ]
+* **Firework**: Added `ignite` and `damage` settings. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-firework-) ]
+* **Smite**: Setting `time` to `-1` instantly kills the player. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-smite-) ]
+* **Strip to Melee**: Setting `time` to `-1` does not spawn cases. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-strip-to-melee-) ]
+* **Frozen**: Added `legacy` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-frozen-) ]
+* **Team Criticals**: Added `mark_death` setting. [ [docs](https://github.com/Phil25/RTD/wiki/perk-list#-team-criticals-) ]
+
 ***
 
 # 2.4.1 [^](#contents)
