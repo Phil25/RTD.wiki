@@ -654,8 +654,8 @@ Perk is **instant**, no timer is run.
 * `"damage" "-1"` — Explode the player.
 * `"damage" "0"` — Deal no damage. _(default)_
 * `"damage" "<integer>"` — Deal a custom damage value. _(default: `0`)_
-* `"ignite" "0"` — Ignite the player.
-* `"ignite" "1"` — Do not ignite the player. _(default)_
+* `"ignite" "0"` — Do not ignite the player.
+* `"ignite" "1"` — Ignite the player. _(default)_
 
 ***
 
