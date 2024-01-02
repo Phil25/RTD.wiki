@@ -38,6 +38,7 @@ Version | Release Date | Milestone
 
 # 2.5.2 [^](#contents)
 > ### in development
+* Fixed "Cannot convert" console spam related to **Sunlight Spear**.
 * **Sickness**:
 	* Coughing nearby enemies can now briefly infect them, as governed by the `infect` and `range` settings.
 	* Optimized the visual effect.
