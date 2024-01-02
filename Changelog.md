@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
+[2.5.2](#252-) | in development | -
 [2.5.1](#251-) | 29 Dec 2023 | -
 [2.5.0](#250-) | 28 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
 [2.4.1](#241-) | 18 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
@@ -33,6 +34,14 @@ Version | Release Date | Milestone
 [0.9](#09-) | 3 Feb 2016 | -
 
 ***
+***
+
+# 2.5.2 [^](#contents)
+> ### in development
+* **Sickness**:
+	* Coughing nearby enemies can now briefly infect them, as governed by the `infect` and `range` settings.
+	* Optimized the visual effect.
+
 ***
 
 # 2.5.1 [^](#contents)
