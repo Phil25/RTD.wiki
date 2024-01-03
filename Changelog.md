@@ -38,6 +38,7 @@ Version | Release Date | Milestone
 
 # 2.5.2 [^](#contents)
 > ### in development
+* Added ConVar `sm_rtd2_deathcam_perk`, which, if enabled, shows the killer's active perk over their head during Deathcam.
 * Fixed "Cannot convert" console spam when using **Sunlight Spear**.
 * **Sickness**:
 	* Coughing nearby enemies can now briefly infect them, as governed by the `infect` and `range` settings.
