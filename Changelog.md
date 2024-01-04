@@ -47,6 +47,9 @@ Version | Release Date | Milestone
 * **Sickness**:
 	* Coughing nearby enemies can now briefly infect them, as governed by the `infect` and `range` settings.
 	* Optimized the visual effect.
+* **Timebomb** and **Fire Timebomb**:
+	* Headshot damage now has custom resistance, instead of death prevention.
+	* Added `headshot` setting. (TODO: link docs)
 
 ***
 
