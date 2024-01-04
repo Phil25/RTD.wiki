@@ -132,12 +132,14 @@ RTDPerk RTD2_Roll(int client, int iRollFlags=ROLLFLAG_NONE, const char[] sFilter
 Removes current perk from the client.
 > [RTDPerk.Valid](https://github.com/Phil25/RTD/wiki/rtdperk-class#valid-) is false if client was not in roll.
 ```c++
-RTDPerk RTD2_Remove(int client, RTDRemoveReason reason=RTDRemove_WearOff, const char[] sReason="")
+RTDPerk RTD2_Remove(int client, RTDRemoveReason reason=RTDRemove_WearOff, const char[] sReason="", bool bForce=false, int iInitiator=0)
 ```
 ### Parameters
 * `int client` — Client index.
 * `RTDRemoveReason reason` — [RTDRemoveReason](https://github.com/Phil25/RTD/wiki/enums#rtdremovereason-) enum.
 * `const char[] sReason` — Print custom message if reason=RTDRemove_Custom.
+* `bool bForce` — Forced removals are treated as loggable actions, whereas non-forced are "natural" reasons. No distinction other than what is logged.
+* `int iInitiator` — Client who initiated the removal. Used only when bForce=true.
 > Returns [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object.
 
 ***
