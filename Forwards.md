@@ -45,7 +45,7 @@ Action RTD2_CanForcePerk(int client, int iTarget, RTDPerk perk)
 ### Parameters
 * `int client` — Admin client index.
 * `int iTarget` — Target client index.
-* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object being forced..
+* `RTDPerk perk` — [RTDPerk](https://github.com/Phil25/RTD/wiki/rtdperk-class) object being forced.
 > Return Plugin_Continue to allow, anything else denies the force.
 
 ***
