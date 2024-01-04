@@ -38,7 +38,7 @@ Version | Release Date | Milestone
 
 # 2.5.2 [^](#contents)
 > ### in development
-* When a player has a perk active, its removal when they disconnect, die, change classes or respawn upon round restart is no longer treated as a forced removal, and therefore won't be logged as an action when `sm_rtd2_logging` contains the `2` flag.
+* When a player has a perk active, its removal when they disconnect, die, change classes or respawn upon round restart is no longer treated as a forced removal, and therefore won't be logged as an action.
 * Added ConVar `sm_rtd2_deathcam_perk`, which, if enabled, shows the killer's active perk over their head during Deathcam. (TODO: link docs)
 * Added optional `bForce` and `iInitiator` parameters to `RTD2_Remove` API call. (TODO: link docs)
 * Fixed `RTD2_CanRemovePerk` not getting called from `RTD2_Remove` API call. (TODO: link docs)
