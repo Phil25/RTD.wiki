@@ -47,6 +47,7 @@ NAME = DEFAULT VALUE | TYPE | DESCRIPTION
 🖥️ **HUD**
 `sm_rtd2_timerpos_x` = `-1.0` | `0.0`-`1.0` | The X position of the perk HUD timer display. Use `-1.0` to center.
 `sm_rtd2_timerpos_y` = `0.55` | `0.0`-`1.0` | The Y position of the perk HUD timer display. Use `-1.0` to center.
+`sm_rtd2_deathcam_perk` = `0` | `0`/`1` | Show name of the killer's perk over their head during Deathcam.
 
 # `sm_rtd2_logging` [^](#overview)
 ### Usage
