@@ -43,6 +43,7 @@ Version | Release Date | Milestone
 * Added optional `bForce` and `iInitiator` parameters to `RTD2_Remove` API call. (TODO: link docs)
 * Fixed `RTD2_CanRemovePerk` not getting called from `RTD2_Remove` API call. (TODO: link docs)
 * Fixed "Cannot convert" console spam when using **Sunlight Spear**.
+* **Frozen**: Added `breakable`, `muffled` and `volume` settings. (TODO: link docs)
 * **Sickness**:
 	* Coughing nearby enemies can now briefly infect them, as governed by the `infect` and `range` settings.
 	* Optimized the visual effect.
