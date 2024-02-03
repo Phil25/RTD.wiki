@@ -24,6 +24,7 @@ NAME = DEFAULT VALUE | TYPE | DESCRIPTION
 `sm_rtd2_duration` = `25` | integer | Default time for the perk to last. This value can be overridden for any perk in `rtd2_perks.custom.cfg`
 `sm_rtd2_interval` = `60` | integer | Time in seconds a client has to wait to roll again after a perk has finished.
 `sm_rtd2_disabled` = `""` | string | Enter the effects you'd like to disable, separated by commas. You can use IDs, tokens or tags which occur in a single perk (ex. `0, toxic, sandvich` disables first 3).
+`sm_rtd2_emit_sound` = `1` | `0`/`1` | Emit custom perk sound when it's applied.
 ||
 ⌨️ **ACCESS & TRIGGERS**
 `sm_rtd2_accessflags` = `""` | string | Admin flags which are required to use RTD. If blank, all is assumed.
