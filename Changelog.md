@@ -1,7 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
-[2.5.3](#253-) | in development | -
+[2.5.3](#253-) | 3 Feb 2024 | -
 [2.5.2](#252-) | 4 Jan 2024 | -
 [2.5.1](#251-) | 29 Dec 2023 | -
 [2.5.0](#250-) | 28 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
@@ -38,7 +38,7 @@ Version | Release Date | Milestone
 ***
 
 # 2.5.3 [^](#contents)
-> ### in development
+> ### 3 Feb 2024
 * Added `sm_rtd2_emit_sound` ConVar. [ [docs](https://github.com/Phil25/RTD/wiki/ConVars) ]
 * Fixed potential crash with sound detection, thanks [@Jobggun](https://github.com/Jobggun) ([#99](https://github.com/Phil25/RTD/pull/99))!
 * Fixed spelling of English description of **Vampire**, thanks **el_Ubre**!
