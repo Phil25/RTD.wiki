@@ -1,7 +1,8 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
-[2.5.2](#252-) | in development | -
+[2.5.3](#253-) | in development | -
+[2.5.2](#252-) | 4 Jan 2024 | -
 [2.5.1](#251-) | 29 Dec 2023 | -
 [2.5.0](#250-) | 28 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/3)
 [2.4.1](#241-) | 18 Dec 2023 | [[ view ]](https://github.com/Phil25/RTD/milestone/1)
@@ -36,8 +37,22 @@ Version | Release Date | Milestone
 ***
 ***
 
-# 2.5.2 [^](#contents)
+# 2.5.3 [^](#contents)
 > ### in development
+* Added `sm_rtd2_emit_sound` ConVar. [ [docs](https://github.com/Phil25/RTD/wiki/ConVars) ]
+* Fixed potential crash with sound detection, thanks [@Jobggun](https://github.com/Jobggun) ([#99](https://github.com/Phil25/RTD/pull/99))!
+* Fixed spelling of English description of **Vampire**, thanks **el_Ubre**!
+* Community translations (authors ordered by scale of contribution):
+	* Updated German, by **Roofy**, **Ferade** and **el_Ubre**!
+	* Added Finnish, by **felix singh**!
+	* Added French, by **Lola Loala**, **Downloafy** and **el_Ubre**!
+	* Added Hungarian, by **Lord_Troll69**!
+	* Added Spanish, by **el_Ubre**, **Chas** and **Rodrigo Barraza**!
+
+***
+
+# 2.5.2 [^](#contents)
+> ### 4 Jan 2024
 * When a player has a perk active, its removal when they disconnect, die, change classes or respawn upon round restart is no longer treated as a forced removal, and therefore won't be logged as an action.
 * Added ConVar `sm_rtd2_deathcam_perk`, which shows the killer's active perk over their head during Deathcam. [ [docs](https://github.com/Phil25/RTD/wiki/ConVars) ]
 * Added optional `bForce` and `iInitiator` parameters to `RTD2_Remove` API call. [ [docs](https://github.com/Phil25/RTD/wiki/Natives#rtd2_remove-) ]
