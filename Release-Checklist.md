@@ -27,5 +27,3 @@ This checklist is for me so I won't forget anything when releasing a new version
 	* edit title,
 	* update download link,
 	* write release post.
-1. ???
-1. Profit.
