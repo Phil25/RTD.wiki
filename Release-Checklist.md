@@ -13,7 +13,7 @@ This checklist is for me so I won't forget anything when releasing a new version
 	* Bump both versions.
 	* Add new files if any.
 	* Grab `Patch` with: `git diff --stat --name-status <prev tag>`
-1. Package everything into a zip file using `makezip.sh`.
+1. Package everything into a zip file.
 1. Update `README.md`, increase the perk count if necessary.
 1. Update the wiki:
 	* [perk list](https://github.com/Phil25/RTD/wiki/perk-list),
