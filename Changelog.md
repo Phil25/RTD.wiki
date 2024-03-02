@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
+[2.5.4](#254-) | 2 Mar 2024 | -
 [2.5.3](#253-) | 3 Feb 2024 | -
 [2.5.2](#252-) | 4 Jan 2024 | -
 [2.5.1](#251-) | 29 Dec 2023 | -
@@ -35,6 +36,13 @@ Version | Release Date | Milestone
 [0.9](#09-) | 3 Feb 2016 | -
 
 ***
+***
+
+# 2.5.4 [^](#contents)
+> ### 2 Mar 2024
+* Fix `RTD2_Remove` backwards incompatibility with modules compiled with pre-2.5.2 RTD include file ([#105](https://github.com/Phil25/RTD/issues/105)).
+	* Note to devs: If you compiled your plugin on pre-2.5.2 RTD include file, [`RTD2_Remove`](https://github.com/Phil25/RTD/wiki/Natives#rtd2_remove-) will bug out on versions 2.5.2 and 2.5.3. If you use this native, please either recompile your plugin with the latest include file or use RTD 2.5.4 or higher.
+
 ***
 
 # 2.5.3 [^](#contents)
