@@ -1,6 +1,7 @@
 # Contents
 Version | Release Date | Milestone
 -:|-|:-:
+[2.5.5](#255-) | 1 May 2024 | -
 [2.5.4](#254-) | 2 Mar 2024 | -
 [2.5.3](#253-) | 3 Feb 2024 | -
 [2.5.2](#252-) | 4 Jan 2024 | -
@@ -36,6 +37,21 @@ Version | Release Date | Milestone
 [0.9](#09-) | 3 Feb 2016 | -
 
 ***
+***
+
+# 2.5.5 [^](#contents)
+> ### 1 May 2024
+* Disable hook bypassing for `SDKHooks_TakeDamage` calls. This allows other plugins to hook into and alter various perk damaging actions ([#113](https://github.com/Phil25/RTD/issues/113)).
+* Fixed infinite call loop in `RTDPerkList.Get()` from the include file ([#107](https://github.com/Phil25/RTD/issues/107)).
+* **Weapon Mixup** / **PowerPlay**: Fixed healing glitch when a MediGun is forcefully switched from when in use ([#109](https://github.com/Phil25/RTD/issues/109)).
+* **Full Rifle Charge**: Fixed the effect not working for The Bazaar Bargain ([#114](https://github.com/Phil25/RTD/issues/114)).
+* **Frozen**:
+	* Prevent potential errors when player model path is longer than 64 characters ([#115](https://github.com/Phil25/RTD/issues/115)).
+	* Fixed respawning with zero health when kill-binding during the effect ([#111](https://github.com/Phil25/RTD/issues/111)).
+* **Lag**:
+	* Added prevention to getting stuck when the perk runs out.
+	* Fixed sometimes teleporting the player out of bounds when initially applied ([#108](https://github.com/Phil25/RTD/issues/108)).
+
 ***
 
 # 2.5.4 [^](#contents)
